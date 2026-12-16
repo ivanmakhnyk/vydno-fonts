@@ -1,8 +1,8 @@
 <!doctype html>
-<html lang="uk">
+<html lang="en">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Vydno Pilot · Зразок шрифту</title>
+<title>Vydno Pilot · Type specimen</title>
 <style>
 @font-face{font-family:Pilot;src:url(data:font/woff2;base64,@FONT@) format("woff2")}
 *{box-sizing:border-box}
@@ -57,7 +57,7 @@ input[type=range]{width:clamp(110px,13vw,230px)}
 #notice{font-size:14px;margin:10px 0 24px;color:#535862}
 #notice.warn{color:#ab2811;font-weight:600}
 #hud{background:var(--ink);color:white;display:flex;align-items:center;justify-content:space-between;padding:24px 3%;gap:16px;flex-wrap:wrap}
-#hud span{display:block;font:18px Pilot;color:#b1bccb}
+#hud span{display:block;font:18px "Segoe UI",sans-serif;color:#b1bccb}
 #hud strong{font:clamp(30px,4vw,60px)/1.2 Pilot;white-space:nowrap}
 #hud button{background:#c9fc67;color:var(--ink);border:0;min-width:110px}
 #hud button:hover{background:white}
@@ -73,45 +73,45 @@ footer{padding:24px 0 40px;color:#535862}
 <main>
 <section class="top">
   <div class="lead">
-    <span class="tag">01 &nbsp; / &nbsp; Пробне накреслення</span>
-    <h1>Видно</h1>
-    <p class="intro">Шрифт для інтерфейсів та ігор. У першому наборі досліджуємо цифри, схожі символи й короткі підписи.</p>
+    <span class="tag">01 &nbsp; / &nbsp; First prototype</span>
+    <h1>Vydno</h1>
+    <p class="intro">A typeface for interfaces and games. This pilot explores digits, look-alike characters, and short labels.</p>
   </div>
   <div class="diagram">
     <div class="char" id="char" aria-live="polite">0</div>
     <div class="row"><span id="code" class="tag"></span><div class="opts">
-      <button id="prev" aria-label="Попередній символ">←</button><button id="next" aria-label="Наступний символ">→</button>
+      <button id="prev" aria-label="Previous character">←</button><button id="next" aria-label="Next character">→</button>
     </div></div>
     <small class="tag" id="index"></small>
   </div>
 </section>
 <section class="lab">
   <div class="row">
-    <h2>Порівняння</h2>
+    <h2>Compare fonts</h2>
     <div class="tools">
-      <input id="size" type="range" min="10" max="112" value="76" aria-label="Розмір шрифту"><output id="px" for="size"></output>
-      <select id="theme" aria-label="Тло"><option value="">Світле тло</option><option value="dark">Темне тло</option></select>
-      <label><input id="compare" type="checkbox" checked> <span id="refLabel">Системний</span></label>
+      <input id="size" type="range" min="10" max="112" value="76" aria-label="Font size"><output id="px" for="size"></output>
+      <select id="theme" aria-label="Background"><option value="">Light background</option><option value="dark">Dark background</option></select>
+      <label><input id="compare" type="checkbox" checked> <span id="refLabel">System font</span></label>
     </div>
   </div>
   <div class="samples" id="samples"></div>
   <div class="board" id="board">
     <div class="scroll">
       <span class="tag">Vydno Pilot</span>
-      <div id="entry" role="textbox" aria-label="Власний зразок" contenteditable="plaintext-only" spellcheck="false"></div>
-      <div id="reference"><span class="tag" id="refName">Системний</span><div id="comparison"></div></div>
+      <div id="entry" role="textbox" aria-label="Custom sample text" contenteditable="plaintext-only" spellcheck="false"></div>
+      <div id="reference"><span class="tag" id="refName">System font</span><div id="comparison"></div></div>
     </div>
   </div>
   <p id="notice" role="status"></p>
 </section>
-<section id="hud" aria-label="Ігрові показники">
-  <div><span>Час</span><strong id="clock">00:58</strong></div>
-  <div><span>Рахунок</span><strong id="score">009850</strong></div>
+<section id="hud" aria-label="Game HUD">
+  <div><span>Time</span><strong id="clock">00:58</strong></div>
+  <div><span>Score</span><strong id="score">009850</strong></div>
   <div><span>HP</span><strong>87/100</strong></div>
-  <button id="start" aria-pressed="false">Запустити</button>
+  <button id="start" aria-pressed="false">Start</button>
 </section>
   <details style="margin-top:24px">
-    <summary style="cursor:pointer">Ліцензія шрифту · SIL Open Font License 1.1</summary>
+    <summary style="cursor:pointer">Font license · SIL Open Font License 1.1</summary>
     <pre lang="en" style="white-space:pre-wrap;overflow-wrap:anywhere">@OFL@</pre>
   </details>
 </main>
@@ -134,15 +134,15 @@ function show(delta){
 $("prev").onclick=()=>show(-1);
 $("next").onclick=()=>show(1);
 show(0);
-$("count").textContent=ordered.length+" видимих символів + пробіл";
-const examples={"Цифри":"0123456789","Схожі знаки":"0Oo 1Ilі 8B","Кирилиця":"Видно  Час  Рахунок","Таймер":"01:18 / 23:59","Гра":"HP 87/100  +250","Усі знаки":chars.trim()};
+$("count").textContent=ordered.length+" visible characters + space";
+const examples={"Digits":"0123456789","Look-alikes":"0Oo 1Ilі 8B","Cyrillic":"Видно  Час  Рахунок","Timer":"01:18 / 23:59","Game":"HP 87/100  +250","All characters":chars.trim()};
 const buttons=[];
 function update(){
   const text=$("entry").textContent;
   $("comparison").textContent=text;
   const missing=[...new Set([...text].filter(c=>!chars.includes(c)))];
   $("notice").classList.toggle("warn",missing.length>0);
-  $("notice").textContent=missing.length?"Цих знаків у Pilot поки немає. Браузер підставляє інший шрифт для "+missing.join(" "):"Натисни на перший рядок, щоб змінити текст. Обидва зразки мають однаковий кегль.";
+  $("notice").textContent=missing.length?"Pilot lacks these characters, so the browser uses a fallback font for "+missing.join(" "):"Click the first line to edit the text. Both samples use the same font size.";
   buttons.forEach(([b,s])=>b.setAttribute("aria-pressed",String(text===s)));
 }
 for(const [name,text] of Object.entries(examples)){
@@ -172,7 +172,7 @@ $("start").onclick=()=>{
     $("clock").textContent=pad(Math.floor(seconds/60))+":"+pad(seconds%60);
     $("score").textContent=String(9850+(seconds-58)*25).padStart(6,"0");
   },1000);
-  $("start").textContent=timer===null?"Запустити":"Пауза";
+  $("start").textContent=timer===null?"Start":"Pause";
   $("start").setAttribute("aria-pressed",String(timer!==null));
 };
 </script>
