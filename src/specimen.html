@@ -154,7 +154,8 @@ for (const [i, font] of references.entries()) {
   const caption = document.createElement("span");
   caption.textContent = name;
   label.append(checkbox,caption);
-  $("fontList").append(label);
+  const beforeSystem = font.name.startsWith("Roboto");
+  $("fontList").insertBefore(label, beforeSystem ? $("compare").parentElement : null);
   const wrapper = document.createElement("div");
   const title = document.createElement("span");
   title.className = "tag";
@@ -163,7 +164,7 @@ for (const [i, font] of references.entries()) {
   line.className = "comparison";
   wrapper.append(title,line);
   wrapper.hidden = true;
-  $("reference").parentElement.append(wrapper);
+  $("reference").parentElement.insertBefore(wrapper, beforeSystem ? $("reference") : null);
   const face = new FontFace("Compare"+i, 'url("'+font.file+'")');
   checkbox.onchange = async () => {
     wrapper.hidden = !checkbox.checked;
