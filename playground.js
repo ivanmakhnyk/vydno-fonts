@@ -14,6 +14,13 @@ const presets = {
   English: "Sphinx of black quartz, judge my vow.",
   Symbols: "₴ € $ £ № × ÷ ± ≠ ≤ ≥ ↔ →",
   "Letter pairs": "АаБбВвГгДдЖжЗзІі",
+  Western: "Æsir, Straße, cœur, smørrebrød, Þingvellir, ação",
+  Math: "∀x ∈ A  ∑ ∏ ∫ ∮ √ ∛ ∜ ∞ α β π σ x² + y₂",
+  Keyboard: "⌘ ⌥ ⇧ ⌫ ⏎ ⎋ ⇥ ⇤ ⇪ ␣",
+  Interface: "▲ ▼ ◀ ▶ ● ◉ ◎ ◆ ★ ✓ ✕ ⚙ ⚡ ⏻ ⌂",
+  Games: "♔♕♖♗♘♙ ♚♛♜♝♞♟ ♥♦♣♠",
+  Boxes: "┌─┬─┐ ╔═╦═╗ ░▒▓█ ▏▎▍▌▋▊▉",
+  Operators: "!= == === !== <= >= => -> <- <-> :: ++ -- && || ?? ?. ** // /* */",
   Mixed: "Vydno  Видно  2026"
 };
 const rows = [];
@@ -96,7 +103,7 @@ function applyFace(row) {
   updateStatus(row);
   if (!row.faces.has(key)) {
     const family = "Sample" + row.index + "_" + row.faces.size;
-    const resource = new FontFace(family, 'url("' + key + (font.vydno ? "?v=10" : "") + '")', {
+    const resource = new FontFace(family, 'url("' + key + (font.vydno ? "?v=11" : "") + '")', {
       weight: face.variable ? "400 700" : (bold && !row.synthetic ? "700" : "400"),
       style: italic && !row.synthetic ? "italic" : "normal"
     });
@@ -216,6 +223,7 @@ function updateStyle() {
   byId("em").value = em + " em";
   board.style.setProperty("--size", px + "px");
   board.style.setProperty("--spacing", em + "em");
+  board.classList.toggle("ligatures", byId("ligatures").checked);
   board.classList.toggle("guides", byId("guides").checked);
 }
 
@@ -242,6 +250,7 @@ function reset() {
   sample.value = presets.Digits;
   byId("size").value = Math.min(96, Math.floor((byId("rows").clientWidth - 54) / 6.5));
   byId("tracking").value = 0;
+  byId("ligatures").checked = false;
   byId("guides").checked = false;
   rows.forEach(row => row.toggle.checked = true);
   setTheme("white");
@@ -264,7 +273,7 @@ for (const button of byId("themes").children) {
   button.onclick = () => setTheme(button.dataset.tone);
 }
 sample.oninput = updateText;
-for (const id of ["size", "tracking", "guides"]) byId(id).oninput = updateStyle;
+for (const id of ["size", "tracking", "guides", "ligatures"]) byId(id).oninput = updateStyle;
 byId("reset").onclick = reset;
 reset();
 const initial = new URLSearchParams(location.search).get("text");

@@ -17,7 +17,7 @@ for (const [label, letters] of groups) {
 let selected = "Ї";
 let shown = [];
 const tiles = new Map();
-const display = item => item.supported ? (space(item.ch) ? "Space" : item.ch) : "—";
+const display = item => item.supported ? (space(item.ch) ? "Space" : item.ch === "\u00ad" ? "-" : item.ch) : "—";
 
 function inspect(ch) {
   const item = chars.get(ch);
