@@ -1,4 +1,4 @@
-@font-face{font-family:Vydno;src:url(VydnoPilot-Regular.woff2?v=10)}
+@font-face{font-family:Vydno;src:url(VydnoPilot-Regular.woff2?v=11)}
 @font-face{font-family:Inter;src:url(reference/inter/regular.ttf);font-weight:100 900}
 :root{--accent:#2949e9;--ink:#131722;--muted:#565d6c;--rule:#d8dbe2;--paper:#f6f7fa}
 *{box-sizing:border-box}
@@ -54,6 +54,8 @@ article+article{border-top:1px solid color-mix(in srgb,var(--fg) 16%,transparent
 .badge.warn{background:#ffdf95;color:#3d2803;padding:2px 6px;border-radius:4px;overflow-wrap:anywhere;max-width:100%}
 .scroll{overflow-x:auto;scrollbar-width:thin}
 .preview{font-size:var(--size);letter-spacing:var(--spacing);font-weight:400;line-height:1.35;white-space:pre;width:max-content;min-width:100%;font-kerning:normal;font-optical-sizing:none}
+.ligatures .preview{font-feature-settings:"dlig" 1}
+.preview,#large,.tile{font-variant-emoji:text}
 .guides .preview:before{content:"";display:inline-block;width:100%;margin-right:-100%;border-top:1px dashed currentColor;opacity:.38;vertical-align:baseline}
 .note{font-size:13px;padding:14px 0}
 footer.wrap{flex-wrap:wrap;gap:15px;font-size:13px;margin:42px auto 0;padding:24px 0 36px;color:var(--muted);border-top:1px solid var(--rule)}
