@@ -1,4 +1,5 @@
 import base64
+import json
 from html import escape
 from pathlib import Path
 import unittest
@@ -13,6 +14,23 @@ REQUIRED = " +-./0123456789:BHIOPVacdilnoxyІВНОРЧадикносухії"
 
 
 class PilotChecks(unittest.TestCase):
+    def test_playground_catalog(self):
+        data = (OUT / "fonts.js").read_text(encoding="utf-8")
+        catalog = json.loads(data.removeprefix("const catalog = ").strip().removesuffix(";"))
+        self.assertEqual({row["file"] for row in catalog if row["vydno"]},
+                         {file.name for file in OUT.glob("Vydno*.woff2")})
+        references = [row["file"] for row in catalog if not row["vydno"]]
+        self.assertEqual(references[0], "reference/roboto/regular.ttf")
+        for family in ("roboto", "robotomono", "robotocondensed", "inter", "ptsans", "ibmplexmono"):
+            self.assertIn(f"reference/{family}/regular.ttf", references)
+        for row in catalog:
+            path = OUT / row["file"]
+            self.assertTrue(path.with_name("OFL.txt").is_file())
+            with TTFont(path) as font:
+                self.assertEqual(row["name"], font["name"].getDebugName(4))
+                points = {p for start, end in row["coverage"] for p in range(start, end + 1)}
+                self.assertEqual(points, set(font.getBestCmap()))
+
     def test_font_license(self):
         license_text = (OUT.parent / "OFL.txt").read_text(encoding="utf-8")
         notice, terms = license_text.split("\n\n", 1)
