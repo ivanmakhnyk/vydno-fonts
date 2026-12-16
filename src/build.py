@@ -1,0 +1,85 @@
+"""Build the pilot from hand-drawn quadratic contours, without system fonts."""
+from base64 import b64encode
+from html import escape
+from pathlib import Path
+import re
+
+from fontTools.fontBuilder import FontBuilder
+from fontTools.pens.areaPen import AreaPen
+from fontTools.pens.reverseContourPen import ReverseContourPen
+from fontTools.pens.ttGlyphPen import TTGlyphPen
+from fontTools.svgLib.path import parse_path
+
+from outlines import GLYPHS, CAP, X_HEIGHT
+
+ROOT = Path(__file__).resolve().parents[1]
+OUT = ROOT / "outputs"
+FAMILY = "Vydno Pilot"
+VERSION = "0.001"
+
+
+def compile_outline(data):
+    pen = TTGlyphPen(None)
+    # Each contour is tagged by role, so reflected paths keep the right winding.
+    for sign, path in re.findall(r"([+-]?)(M[^Z]+Z)", data):
+        measure = AreaPen(None)
+        parse_path(path, measure)
+        reverse = (measure.value > 0) != (sign == "-")
+        parse_path(path, ReverseContourPen(pen) if reverse else pen)
+    return pen.glyph()
+
+
+def build():
+    OUT.mkdir(exist_ok=True)
+    license_text = (ROOT / "OFL.txt").read_text(encoding="utf-8")
+    copyright_notice, terms = license_text.split("\n\n", 1)
+    glyphs, metrics, cmap = {}, {}, {}
+    fb = FontBuilder(1000, isTTF=True)
+    for chars, (advance, path) in GLYPHS.items():
+        name = ".notdef" if chars == ".notdef" else f"uni{ord(chars[0]):04X}"
+        glyph = compile_outline(path)
+        glyph.recalcBounds(glyphs)
+        glyphs[name] = glyph
+        metrics[name] = (advance, glyph.xMin)
+        if name != ".notdef":
+            for ch in chars:
+                assert ord(ch) not in cmap
+                cmap[ord(ch)] = name
+
+    fb.setupGlyphOrder(list(glyphs))
+    fb.setupCharacterMap(cmap)
+    fb.setupGlyf(glyphs)
+    fb.setupHorizontalMetrics(metrics)
+    fb.setupHorizontalHeader(ascent=900, descent=-250)
+    fb.setupNameTable(dict(familyName=FAMILY, styleName="Regular",
+                           uniqueFontIdentifier=f"{FAMILY} Regular {VERSION}",
+                           fullName=FAMILY + " Regular", psName="VydnoPilot-Regular",
+                           version="Version " + VERSION,
+                           copyright=copyright_notice,
+                           licenseDescription=terms,
+                           licenseInfoURL="https://openfontlicense.org"))
+    fb.setupOS2(sTypoAscender=900, sTypoDescender=-250, sTypoLineGap=0,
+                usWinAscent=900, usWinDescent=250, sxHeight=X_HEIGHT,
+                sCapHeight=CAP, fsSelection=0x40, fsType=0)
+    fb.setupPost()
+    font = fb.font
+    font.recalcTimestamp = False
+    font["head"].created = font["head"].modified = 3880224000
+    font["head"].fontRevision = float(VERSION)
+    font.save(OUT / "VydnoPilot-Regular.ttf")
+    font.flavor = "woff2"
+    web = OUT / "VydnoPilot-Regular.woff2"
+    font.save(web)
+    template = Path(__file__).with_name("specimen.html")
+    page = template.read_text(encoding="utf-8")
+    page = page.replace("@FONT@", b64encode(web.read_bytes()).decode())
+    page = page.replace("@CHARS@", "".join(map(chr, sorted(cmap))))
+    page = page.replace("@VERSION@", VERSION)
+    page = page.replace("@OFL@", escape(license_text))
+    (OUT / "OFL.txt").write_text(license_text, encoding="utf-8", newline="\n")
+    (OUT / "Vydno.html").write_text(page, encoding="utf-8", newline="\n")
+    print(f"{FAMILY} {VERSION} | {len(cmap)} code points | {len(glyphs)} glyphs")
+
+
+if __name__ == "__main__":
+    build()

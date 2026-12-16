@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="uk">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vydno Pilot · Зразок шрифту</title>
+<style>
+@font-face{font-family:Pilot;src:url(data:font/woff2;base64,@FONT@) format("woff2")}
+*{box-sizing:border-box}
+:root{--ink:#12161f;--blue:#233fea;--line:#c8cbd0;--paper:#f6f5f0;--px:76px}
+body{margin:0 auto;padding:0 5%;max-width:1540px;color:var(--ink);background:var(--paper);font:16px/1.45 "Segoe UI",sans-serif}
+button,input,select{font:inherit;color:inherit;accent-color:var(--blue)}
+button,select{cursor:pointer}
+button{border:1px solid var(--line);border-radius:4px;padding:7px 13px;background:transparent}
+button:hover,button[aria-pressed=true]{background:var(--ink);color:white;border-color:var(--ink)}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #ff903a;outline-offset:3px}
+header,footer,.row,.tools,.opts,.samples{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header,footer,.row{justify-content:space-between}
+header{height:82px;border-bottom:1px solid var(--ink)}
+.brand{display:flex;align-items:center;gap:10px;font:26px Pilot,sans-serif}
+.mark{width:26px;height:32px;background:var(--blue);border-radius:43%;display:grid;place-items:center}
+.mark:after{content:"";width:6px;height:8px;border:4px solid var(--paper);background:var(--blue);border-radius:45%}
+.tag,output,footer{font:13px/1.35 Consolas,monospace;letter-spacing:.04em}
+.tag{text-transform:uppercase}
+.top{display:grid;grid-template-columns:1.75fr 1fr;border-bottom:1px solid var(--ink)}
+.lead{padding:42px 18px 42px 0}
+.lead .tag,.blue{color:var(--blue)}
+h1{font:clamp(72px,12vw,182px)/1.08 Pilot,sans-serif;margin:12px 0 15px;letter-spacing:-.04em}
+p{margin:0}
+.intro{font-size:clamp(17px,1.58vw,24px);max-width:32em;line-height:1.36;letter-spacing:-.02em}
+.diagram{min-height:290px;position:relative;background:var(--blue);color:#fff;overflow:hidden;display:grid;place-items:center}
+.diagram:before{content:"";position:absolute;inset:0;background:linear-gradient(#ffffff12 1px,transparent 1px),linear-gradient(90deg,#ffffff12 1px,transparent 1px);background-size:27px 27px;background-position:center}
+.diagram .row{position:absolute;left:20px;right:20px;top:17px}
+.diagram button{border-color:#ffffff75;font-size:19px;padding:1px 9px;line-height:1.5}
+.diagram button:hover{background:#ffffff30}
+.diagram small{position:absolute;bottom:15px;left:20px}
+.char{position:relative;font:clamp(225px,20vw,306px)/1 Pilot;transform:translateY(.025em)}
+.char:after,.char:before{content:"";position:absolute;left:-100vw;width:200vw;border-top:1px dashed #ffffff80;top:.105em}
+.char:after{top:.825em}
+.lab{margin-top:30px}
+h2{font-weight:550;margin:0;font-size:24px;letter-spacing:-.03em}
+.tools{gap:16px}
+select{background:transparent;border:0;border-bottom:1px solid var(--ink);padding:6px 2px}
+output{min-width:50px}
+input[type=range]{width:clamp(110px,13vw,230px)}
+.samples{margin:17px 0;gap:6px;font-size:14px}
+.board{border-block:1px solid var(--line);padding:12px 0;overflow:hidden}
+.board.dark{background:var(--ink);color:white;padding-inline:16px}
+.scroll{overflow-x:auto}
+#entry,#comparison{min-width:100%;width:max-content;margin:0;line-height:1.28;white-space:pre}
+#entry{font-family:Pilot,sans-serif}
+#comparison{font-family:Reference,Arial,sans-serif}
+#entry,#comparison{font-size:var(--px)}
+#entry:focus{outline:none;box-shadow:inset 0 -2px var(--blue)}
+#entry::selection{background:#f9dd54;color:black}
+.board .tag{display:block;color:#626974;margin-top:8px}
+.dark .tag{color:#bdc6d6}
+#notice{font-size:14px;margin:10px 0 24px;color:#535862}
+#notice.warn{color:#ab2811;font-weight:600}
+#hud{background:var(--ink);color:white;display:flex;align-items:center;justify-content:space-between;padding:24px 3%;gap:16px;flex-wrap:wrap}
+#hud span{display:block;font:18px Pilot;color:#b1bccb}
+#hud strong{font:clamp(30px,4vw,60px)/1.2 Pilot;white-space:nowrap}
+#hud button{background:#c9fc67;color:var(--ink);border:0;min-width:110px}
+#hud button:hover{background:white}
+footer{padding:24px 0 40px;color:#535862}
+[hidden]{display:none!important}
+@media(max-width:850px){.top{grid-template-columns:1.3fr 1fr}.diagram{min-height:245px}.lead{padding:30px 12px 30px 0}.tools{gap:8px}.diagram .row{left:10px;right:10px}.diagram small{left:10px}}
+@media(max-width:620px){.top{grid-template-columns:1fr}.diagram{min-height:240px}header{height:62px}h1{font-size:22vw}.tag{font-size:12px}.lead{padding:22px 0 26px}.char{font-size:205px}.samples button{padding:6px 9px}#hud{display:grid;grid-template-columns:1fr 1fr;padding:20px}.tools{font-size:14px}}
+</style>
+<header>
+  <div class="brand"><i class="mark"></i> Vydno</div>
+  <span class="tag">Pilot &nbsp; / &nbsp; v@VERSION@</span>
+</header>
+<main>
+<section class="top">
+  <div class="lead">
+    <span class="tag">01 &nbsp; / &nbsp; Пробне накреслення</span>
+    <h1>Видно</h1>
+    <p class="intro">Шрифт для інтерфейсів та ігор. У першому наборі досліджуємо цифри, схожі символи й короткі підписи.</p>
+  </div>
+  <div class="diagram">
+    <div class="char" id="char" aria-live="polite">0</div>
+    <div class="row"><span id="code" class="tag"></span><div class="opts">
+      <button id="prev" aria-label="Попередній символ">←</button><button id="next" aria-label="Наступний символ">→</button>
+    </div></div>
+    <small class="tag" id="index"></small>
+  </div>
+</section>
+<section class="lab">
+  <div class="row">
+    <h2>Порівняння</h2>
+    <div class="tools">
+      <input id="size" type="range" min="10" max="112" value="76" aria-label="Розмір шрифту"><output id="px" for="size"></output>
+      <select id="theme" aria-label="Тло"><option value="">Світле тло</option><option value="dark">Темне тло</option></select>
+      <label><input id="compare" type="checkbox" checked> <span id="refLabel">Системний</span></label>
+    </div>
+  </div>
+  <div class="samples" id="samples"></div>
+  <div class="board" id="board">
+    <div class="scroll">
+      <span class="tag">Vydno Pilot</span>
+      <div id="entry" role="textbox" aria-label="Власний зразок" contenteditable="plaintext-only" spellcheck="false"></div>
+      <div id="reference"><span class="tag" id="refName">Системний</span><div id="comparison"></div></div>
+    </div>
+  </div>
+  <p id="notice" role="status"></p>
+</section>
+<section id="hud" aria-label="Ігрові показники">
+  <div><span>Час</span><strong id="clock">00:58</strong></div>
+  <div><span>Рахунок</span><strong id="score">009850</strong></div>
+  <div><span>HP</span><strong>87/100</strong></div>
+  <button id="start" aria-pressed="false">Запустити</button>
+</section>
+  <details style="margin-top:24px">
+    <summary style="cursor:pointer">Ліцензія шрифту · SIL Open Font License 1.1</summary>
+    <pre lang="en" style="white-space:pre-wrap;overflow-wrap:anywhere">@OFL@</pre>
+  </details>
+</main>
+<footer><span>Vydno Pilot Regular</span><span id="count"></span></footer>
+<script>
+const $ = id => document.getElementById(id);
+new FontFace("Reference",'local("Segoe UI")').load().then(face=>{
+  document.fonts.add(face);
+  $("refLabel").textContent=$("refName").textContent="Segoe UI";
+}).catch(()=>{}); // Fall back to the local sans-serif stack.
+const chars="@CHARS@", ordered=[...new Set("0123456789OoІIlіiї"+chars.trim())];
+let position=0;
+function show(delta){
+  position=(position+delta+ordered.length)%ordered.length;
+  const c=ordered[position];
+  $("char").textContent=c;
+  $("code").textContent="U+"+c.codePointAt(0).toString(16).padStart(4,"0").toUpperCase();
+  $("index").textContent=(position+1)+" / "+ordered.length;
+}
+$("prev").onclick=()=>show(-1);
+$("next").onclick=()=>show(1);
+show(0);
+$("count").textContent=ordered.length+" видимих символів + пробіл";
+const examples={"Цифри":"0123456789","Схожі знаки":"0Oo 1Ilі 8B","Кирилиця":"Видно  Час  Рахунок","Таймер":"01:18 / 23:59","Гра":"HP 87/100  +250","Усі знаки":chars.trim()};
+const buttons=[];
+function update(){
+  const text=$("entry").textContent;
+  $("comparison").textContent=text;
+  const missing=[...new Set([...text].filter(c=>!chars.includes(c)))];
+  $("notice").classList.toggle("warn",missing.length>0);
+  $("notice").textContent=missing.length?"Цих знаків у Pilot поки немає. Браузер підставляє інший шрифт для "+missing.join(" "):"Натисни на перший рядок, щоб змінити текст. Обидва зразки мають однаковий кегль.";
+  buttons.forEach(([b,s])=>b.setAttribute("aria-pressed",String(text===s)));
+}
+for(const [name,text] of Object.entries(examples)){
+  const b=document.createElement("button");
+  b.textContent=name;
+  b.onclick=()=>{$("entry").textContent=text;update();document.querySelector(".scroll").scrollLeft=0};
+  $("samples").append(b);
+  buttons.push([b,text]);
+}
+buttons[0][0].click();
+$("entry").oninput=update;
+$("entry").onkeydown=e=>{if(e.key==="Enter")e.preventDefault()};
+$("size").oninput=()=>{
+  $("px").textContent=$("size").value+" px";
+  document.documentElement.style.setProperty("--px",$("size").value+"px");
+};
+$("size").value=innerWidth<620?Math.floor(innerWidth*.123):Math.min(96,Math.floor(innerWidth*.061));
+$("size").oninput();
+$("theme").onchange=()=>$("board").classList.toggle("dark",$("theme").value==="dark");
+$("compare").onchange=()=>$("reference").hidden=!$("compare").checked;
+let seconds=58, timer=null;
+const pad=n=>String(n).padStart(2,"0");
+$("start").onclick=()=>{
+  if(timer!==null){clearInterval(timer);timer=null}
+  else timer=setInterval(()=>{
+    seconds=(seconds+1)%3600;
+    $("clock").textContent=pad(Math.floor(seconds/60))+":"+pad(seconds%60);
+    $("score").textContent=String(9850+(seconds-58)*25).padStart(6,"0");
+  },1000);
+  $("start").textContent=timer===null?"Запустити":"Пауза";
+  $("start").setAttribute("aria-pressed",String(timer!==null));
+};
+</script>
+</html>

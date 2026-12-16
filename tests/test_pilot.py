@@ -1,0 +1,71 @@
+import base64
+from html import escape
+from pathlib import Path
+import unittest
+
+from fontTools.ttLib import TTFont
+from PIL import ImageFont
+
+OUT = Path(__file__).resolve().parents[1] / "outputs"
+TTF = OUT / "VydnoPilot-Regular.ttf"
+WOFF = TTF.with_suffix(".woff2")
+REQUIRED = " +-./0123456789:BHIOPVacdilnoxyІВНОРЧадикносухії"
+
+
+class PilotChecks(unittest.TestCase):
+    def test_font_license(self):
+        license_text = (OUT.parent / "OFL.txt").read_text(encoding="utf-8")
+        notice, terms = license_text.split("\n\n", 1)
+        self.assertIn("SIL OPEN FONT LICENSE Version 1.1", terms)
+        self.assertEqual((OUT / "OFL.txt").read_text(encoding="utf-8"), license_text)
+        self.assertIn(escape(license_text), (OUT / "Vydno.html").read_text(encoding="utf-8"))
+        for file in (TTF, WOFF):
+            with self.subTest(format=file.suffix), TTFont(file) as font:
+                self.assertEqual(font["name"].getDebugName(0), notice)
+                self.assertEqual(font["name"].getDebugName(13), terms)
+                self.assertEqual(font["name"].getDebugName(14), "https://openfontlicense.org")
+                self.assertEqual(font["OS/2"].fsType, 0)
+
+    def test_coverage_and_dimensions(self):
+        for file in (TTF, WOFF):
+            with self.subTest(format=file.suffix), TTFont(file) as font:
+                cmap = font.getBestCmap()
+                self.assertTrue(set(map(ord, REQUIRED)) <= cmap.keys())
+                self.assertEqual(font.getGlyphOrder()[0], ".notdef")
+                self.assertEqual(font["name"].getDebugName(1), "Vydno Pilot")
+                for code, name in cmap.items():
+                    glyph = font["glyf"][name]
+                    if code == 32:
+                        self.assertEqual(glyph.numberOfContours, 0)
+                        continue
+                    self.assertGreater(glyph.numberOfContours, 0)
+                    width, left = font["hmtx"][name]
+                    self.assertGreaterEqual(left, 0, name)
+                    self.assertLessEqual(glyph.xMax, width, name)
+                    self.assertGreaterEqual(glyph.yMin, font["hhea"].descent)
+                    self.assertLessEqual(glyph.yMax, font["hhea"].ascent)
+                widths = {font["hmtx"][cmap[ord(d)]][0] for d in "0123456789"}
+                self.assertEqual(len(widths), 1)
+
+    def test_matching_web_outlines(self):
+        with TTFont(TTF) as desktop, TTFont(WOFF) as web:
+            self.assertEqual(desktop.getBestCmap(), web.getBestCmap())
+            self.assertEqual(desktop["hmtx"].metrics, web["hmtx"].metrics)
+            for name in desktop.getGlyphOrder():
+                for field in ("coordinates", "endPtsOfContours", "flags"):
+                    self.assertEqual(getattr(desktop["glyf"][name], field, None),
+                                     getattr(web["glyf"][name], field, None), name)
+
+    def test_small_rasters(self):
+        for size in (12, 16, 20, 28):
+            font = ImageFont.truetype(str(TTF), size)
+            for group in ("0123456789", "0Oo", "1lIi", "ії", "8B"):
+                masks = [font.getmask(c, mode="L") for c in group]
+                self.assertTrue(all(m.getbbox() for m in masks))
+                self.assertEqual(len({(m.size, bytes(m)) for m in masks}), len(group))
+
+    def test_offline_specimen(self):
+        page = (OUT / "Vydno.html").read_text(encoding="utf-8")
+        self.assertIn(base64.b64encode(WOFF.read_bytes()).decode(), page)
+        with TTFont(TTF) as font:
+            self.assertIn("".join(map(chr, sorted(font.getBestCmap()))), page)
