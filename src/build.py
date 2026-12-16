@@ -1,10 +1,13 @@
 """Build the pilot from hand-drawn quadratic contours, without system fonts."""
 from base64 import b64encode
 from html import escape
+from itertools import groupby
+import json
 from pathlib import Path
 import re
 
 from fontTools.fontBuilder import FontBuilder
+from fontTools.ttLib import TTFont
 from fontTools.pens.areaPen import AreaPen
 from fontTools.pens.reverseContourPen import ReverseContourPen
 from fontTools.pens.ttGlyphPen import TTGlyphPen
@@ -27,6 +30,24 @@ def compile_outline(data):
         reverse = (measure.value > 0) != (sign == "-")
         parse_path(path, ReverseContourPen(pen) if reverse else pen)
     return pen.glyph()
+
+
+def build_catalog():
+    """Include every built Vydno face and the locally hosted comparison fonts."""
+    catalog = []
+    for path in [*sorted(OUT.glob("Vydno*.woff2")), *sorted(OUT.glob("reference/*/*.ttf"))]:
+        with TTFont(path) as font:
+            ranges = []
+            for _, group in groupby(enumerate(sorted(font.getBestCmap())),
+                                    key=lambda item: item[1] - item[0]):
+                points = [code for _, code in group]
+                ranges.append([points[0], points[-1]])
+            own = path.parent == OUT
+            catalog.append(dict(name=font["name"].getDebugName(4),
+                                file=path.relative_to(OUT).as_posix(), vydno=own,
+                                coverage=ranges))
+    data = json.dumps(catalog, separators=(",", ":"))
+    (OUT / "fonts.js").write_text(f"const catalog = {data};\n", encoding="utf-8", newline="\n")
 
 
 def build():
@@ -78,6 +99,7 @@ def build():
     page = page.replace("@OFL@", escape(license_text))
     (OUT / "OFL.txt").write_text(license_text, encoding="utf-8", newline="\n")
     (OUT / "Vydno.html").write_text(page, encoding="utf-8", newline="\n")
+    build_catalog()
     print(f"{FAMILY} {VERSION} | {len(cmap)} code points | {len(glyphs)} glyphs")
 
 

@@ -1,0 +1,3 @@
+outputs/reference/** -text
+*.ttf binary
+*.woff2 binary

@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vydno · Type playground</title>
+<meta name="description" content="Compare Vydno Pilot with open fonts for interface labels, timers and scores. Test size, spacing and contrast in your browser.">
+<link rel="stylesheet" href="playground.css">
+<script defer src="fonts.js"></script>
+<script defer src="playground.js"></script>
+</head>
+<body>
+<header class="wrap">
+  <a class="brand" href="./"><span>0</span>Vydno</a>
+  <nav><a href="Vydno.html">Specimen</a><a href="https://github.com/ivanmakhnyk/vydno-fonts">GitHub ↗</a>
+  <a class="download" href="VydnoPilot-Regular.ttf" download>↓ Download TTF</a></nav>
+</header>
+<main class="wrap">
+  <section class="intro">
+    <div><h1>Type playground</h1>
+    <p>Compare Vydno with open fonts for interfaces and games. <br>Try a timer, a score, or your own text.</p></div>
+    <div class="art" aria-hidden="true"><span>0Oo</span></div>
+  </section>
+  <div class="layout">
+    <aside aria-label="Comparison settings">
+      <div class="line"><label for="sample">Sample text</label><button id="reset">↺ Reset</button></div>
+      <input id="sample" value="0123456789" maxlength="160" spellcheck="false" autocomplete="off">
+      <div id="presets"></div>
+      <div class="controls">
+        <div><div class="line"><label for="size">Font size</label><output id="px" for="size"></output></div>
+        <input id="size" type="range" min="10" max="140" value="80"></div>
+        <div><div class="line"><label for="tracking">Letter spacing</label><output id="em" for="tracking"></output></div>
+        <input id="tracking" type="range" min="-5" max="20" value="0"></div>
+      </div>
+      <div class="line"><span>Background</span>
+        <div id="themes" role="group" aria-label="Sample background">
+          <button aria-label="White" data-tone="white" aria-pressed="true"></button>
+          <button aria-label="Dark" data-tone="dark" aria-pressed="false"></button>
+          <button aria-label="Blue" data-tone="blue" aria-pressed="false"></button>
+        </div>
+      </div>
+      <label class="line" for="guides">Baseline guides<input type="checkbox" id="guides"></label>
+      <details open><summary>Fonts</summary><div id="choices"></div></details>
+    </aside>
+    <section aria-label="Font comparison" id="board" data-tone="white">
+      <div id="rows"></div>
+      <p class="note">Each row uses the same font size. Scroll long lines sideways to move all rows together.</p>
+    </section>
+  </div>
+</main>
+<footer class="wrap">
+  <div><strong>Vydno Pilot</strong> · 0.001 · 48 characters including space</div>
+  <a href="Vydno.html">Interactive specimen</a>
+  <a href="VydnoPilot-Regular.woff2" download>WOFF2 ↓</a>
+  <a href="OFL.txt">Vydno license</a>
+  <a href="reference/inter/OFL.txt">Inter</a>
+  <a href="reference/ptsans/OFL.txt">PT Sans</a>
+  <a href="reference/ibmplexmono/OFL.txt">IBM Plex Mono</a>
+</footer>
+</body>
+</html>
