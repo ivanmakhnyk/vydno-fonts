@@ -32,24 +32,40 @@ def compile_outline(data):
     return pen.glyph()
 
 
+def face_info(path):
+    with TTFont(path) as font:
+        ranges = []
+        for _, group in groupby(enumerate(sorted(font.getBestCmap())),
+                                key=lambda item: item[1] - item[0]):
+            points = [code for _, code in group]
+            ranges.append([points[0], points[-1]])
+        axes = font["fvar"].axes if "fvar" in font else []
+        variable = any(a.axisTag == "wght" and a.minValue <= 400 and a.maxValue >= 700
+                       for a in axes)
+        return dict(name=font["name"].getDebugName(4), file=path.relative_to(OUT).as_posix(),
+                    coverage=ranges, variable=variable)
+
+
 def build_catalog():
-    """Include every built Vydno face and the locally hosted comparison fonts."""
+    """Group each reference family's style files into one comparison row."""
     catalog = []
-    references = sorted(OUT.glob("reference/*/*.ttf"),
+    references = sorted(OUT.glob("reference/*/regular.ttf"),
                         key=lambda p: (not p.parent.name.startswith("roboto"), p))
     for path in [*sorted(OUT.glob("Vydno*.woff2")), *references]:
-        with TTFont(path) as font:
-            ranges = []
-            for _, group in groupby(enumerate(sorted(font.getBestCmap())),
-                                    key=lambda item: item[1] - item[0]):
-                points = [code for _, code in group]
-                ranges.append([points[0], points[-1]])
-            own = path.parent == OUT
-            catalog.append(dict(name=font["name"].getDebugName(4),
-                                file=path.relative_to(OUT).as_posix(), vydno=own,
-                                coverage=ranges))
+        row = face_info(path)
+        row.update(vydno=path.parent == OUT, styles={})
+        if not row["vydno"]:
+            for key in ("italic", "bold", "bolditalic"):
+                variant = path.with_name(key + ".ttf")
+                if variant.exists():
+                    info = face_info(variant)
+                    if info["coverage"] == row["coverage"]:
+                        del info["coverage"]
+                    row["styles"][key] = info
+        catalog.append(row)
     data = json.dumps(catalog, separators=(",", ":"))
     (OUT / "fonts.js").write_text(f"const catalog = {data};\n", encoding="utf-8", newline="\n")
+    return catalog
 
 
 def build():
@@ -98,10 +114,12 @@ def build():
     page = page.replace("@FONT@", b64encode(web.read_bytes()).decode())
     page = page.replace("@CHARS@", "".join(map(chr, sorted(cmap))))
     page = page.replace("@VERSION@", VERSION)
+    references = [dict(name=f["name"], file=f["file"]) for f in build_catalog() if f["file"] != web.name]
+    page = page.replace("@REFERENCES@", json.dumps(references))
     page = page.replace("@OFL@", escape(license_text))
     (OUT / "OFL.txt").write_text(license_text, encoding="utf-8", newline="\n")
     (OUT / "Vydno.html").write_text(page, encoding="utf-8", newline="\n")
-    build_catalog()
+
     print(f"{FAMILY} {VERSION} | {len(cmap)} code points | {len(glyphs)} glyphs")
 
 

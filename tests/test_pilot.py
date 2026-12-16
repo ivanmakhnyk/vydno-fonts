@@ -31,6 +31,21 @@ class PilotChecks(unittest.TestCase):
                 points = {p for start, end in row["coverage"] for p in range(start, end + 1)}
                 self.assertEqual(points, set(font.getBestCmap()))
 
+    def test_reference_styles(self):
+        data = (OUT / "fonts.js").read_text(encoding="utf-8")
+        for row in json.loads(data.removeprefix("const catalog = ").strip().removesuffix(";")):
+            if row["vydno"]:
+                continue
+            for key in ("italic", "bold", "bolditalic"):
+                base = row["styles"]["italic"] if "italic" in key else row
+                face = row["styles"].get(key, base)
+                with TTFont(OUT / face["file"]) as font:
+                    self.assertEqual(bool(font["head"].macStyle & 2), "italic" in key)
+                    if "bold" in key:
+                        self.assertTrue(face["variable"] or font["OS/2"].usWeightClass == 700)
+                    ranges = face.get("coverage", row["coverage"])
+                    self.assertEqual({n for a,b in ranges for n in range(a,b+1)}, set(font.getBestCmap()))
+
     def test_font_license(self):
         license_text = (OUT.parent / "OFL.txt").read_text(encoding="utf-8")
         notice, terms = license_text.split("\n\n", 1)

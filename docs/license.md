@@ -17,11 +17,11 @@ The [full license](../OFL.txt) governs the font. The build scripts, tests, OCR t
 
 The playground serves unmodified font files from [Google Fonts](https://github.com/google/fonts/tree/214da10a99e5a6d390cb7465c4bd217f4d3f41ce/ofl). Each family has its own copyright notice and license.
 
-| Family | Original file | License |
+| Family | Source directory | License |
 | --- | --- | --- |
-| Roboto | [Roboto variable](https://github.com/google/fonts/tree/214da10a99e5a6d390cb7465c4bd217f4d3f41ce/ofl/roboto) | [Roboto OFL](../outputs/reference/roboto/OFL.txt) |
-| Roboto Mono | [Roboto Mono variable](https://github.com/google/fonts/tree/214da10a99e5a6d390cb7465c4bd217f4d3f41ce/ofl/robotomono) | [Roboto Mono OFL](../outputs/reference/robotomono/OFL.txt) |
-| Roboto Condensed | [Roboto Condensed variable](https://github.com/google/fonts/tree/214da10a99e5a6d390cb7465c4bd217f4d3f41ce/ofl/robotocondensed) | [Roboto Condensed OFL](../outputs/reference/robotocondensed/OFL.txt) |
-| Inter | [Inter variable](https://github.com/google/fonts/tree/214da10a99e5a6d390cb7465c4bd217f4d3f41ce/ofl/inter) | [Inter OFL](../outputs/reference/inter/OFL.txt) |
-| PT Sans | [PT Sans Web Regular](https://github.com/google/fonts/tree/214da10a99e5a6d390cb7465c4bd217f4d3f41ce/ofl/ptsans) | [PT Sans OFL](../outputs/reference/ptsans/OFL.txt) |
-| IBM Plex Mono | [IBM Plex Mono Regular](https://github.com/google/fonts/tree/214da10a99e5a6d390cb7465c4bd217f4d3f41ce/ofl/ibmplexmono) | [IBM Plex Mono OFL](../outputs/reference/ibmplexmono/OFL.txt) |
+| Roboto | [Roboto upright and italic](https://github.com/google/fonts/tree/214da10a99e5a6d390cb7465c4bd217f4d3f41ce/ofl/roboto) | [Roboto OFL](../outputs/reference/roboto/OFL.txt) |
+| Roboto Mono | [Roboto Mono upright and italic](https://github.com/google/fonts/tree/214da10a99e5a6d390cb7465c4bd217f4d3f41ce/ofl/robotomono) | [Roboto Mono OFL](../outputs/reference/robotomono/OFL.txt) |
+| Roboto Condensed | [Roboto Condensed upright and italic](https://github.com/google/fonts/tree/214da10a99e5a6d390cb7465c4bd217f4d3f41ce/ofl/robotocondensed) | [Roboto Condensed OFL](../outputs/reference/robotocondensed/OFL.txt) |
+| Inter | [Inter upright and italic](https://github.com/google/fonts/tree/214da10a99e5a6d390cb7465c4bd217f4d3f41ce/ofl/inter) | [Inter OFL](../outputs/reference/inter/OFL.txt) |
+| PT Sans | [PT Sans Web styles](https://github.com/google/fonts/tree/214da10a99e5a6d390cb7465c4bd217f4d3f41ce/ofl/ptsans) | [PT Sans OFL](../outputs/reference/ptsans/OFL.txt) |
+| IBM Plex Mono | [IBM Plex Mono styles](https://github.com/google/fonts/tree/214da10a99e5a6d390cb7465c4bd217f4d3f41ce/ofl/ibmplexmono) | [IBM Plex Mono OFL](../outputs/reference/ibmplexmono/OFL.txt) |

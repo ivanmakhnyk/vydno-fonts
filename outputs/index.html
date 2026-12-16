@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Vydno · Type playground</title>
 <meta name="description" content="Compare Vydno Pilot with open fonts for interface labels, timers and scores. Test size, spacing and contrast in your browser.">
-<link rel="stylesheet" href="playground.css">
-<script defer src="fonts.js"></script>
-<script defer src="playground.js"></script>
+<link rel="stylesheet" href="playground.css?v=2">
+<script defer src="fonts.js?v=2"></script>
+<script defer src="playground.js?v=2"></script>
 </head>
 <body>
 <header class="wrap">
@@ -26,6 +26,11 @@
       <div class="line"><label for="sample">Sample text</label><button id="reset">↺ Reset</button></div>
       <input id="sample" value="0123456789" maxlength="160" spellcheck="false" autocomplete="off">
       <div id="presets"></div>
+      <div id="styles" role="group" aria-label="Text style">
+        <button id="bold" aria-pressed="false"><b>B</b> Bold</button>
+        <button id="italic" aria-pressed="false"><i>I</i> Italic</button>
+        <button id="underline" aria-pressed="false"><u>U</u> Underline</button>
+      </div>
       <div class="controls">
         <div><div class="line"><label for="size">Font size</label><output id="px" for="size"></output></div>
         <input id="size" type="range" min="10" max="140" value="80"></div>
@@ -40,7 +45,11 @@
         </div>
       </div>
       <label class="line" for="guides">Baseline guides<input type="checkbox" id="guides"></label>
-      <details open><summary>Fonts</summary><div id="choices"></div></details>
+      <details open><summary>Fonts</summary>
+        <p class="note" id="hint">Drag a grip or focus it and press ↑ or ↓ to reorder fonts.</p>
+        <div id="choices"></div>
+      </details>
+      <div class="sr" id="announcement" role="status"></div>
     </aside>
     <section aria-label="Font comparison" id="board" data-tone="white">
       <div id="rows"></div>
