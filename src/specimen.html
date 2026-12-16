@@ -46,10 +46,15 @@ input[type=range]{width:clamp(110px,13vw,230px)}
 .board{border-block:1px solid var(--line);padding:12px 0;overflow:hidden}
 .board.dark{background:var(--ink);color:white;padding-inline:16px}
 .scroll{overflow-x:auto}
-#entry,#comparison{min-width:100%;width:max-content;margin:0;line-height:1.28;white-space:pre}
+#entry,.comparison{min-width:100%;width:max-content;margin:0;line-height:1.28;white-space:pre}
 #entry{font-family:Pilot,sans-serif}
 #comparison{font-family:Reference,Arial,sans-serif}
-#entry,#comparison{font-size:var(--px)}
+#fontList{display:flex;gap:8px 17px;flex-wrap:wrap;margin:12px 0;font-size:14px}
+#fontList label{cursor:pointer;display:flex;align-items:center;gap:5px}
+#fontList input{width:16px;height:16px}
+#fontList a{color:var(--blue)}
+#fontList input:checked+span{font-weight:600}
+#entry,.comparison{font-size:var(--px)}
 #entry:focus{outline:none;box-shadow:inset 0 -2px var(--blue)}
 #entry::selection{background:#f9dd54;color:black}
 .board .tag{display:block;color:#626974;margin-top:8px}
@@ -91,15 +96,18 @@ footer{padding:24px 0 40px;color:#535862}
     <div class="tools">
       <input id="size" type="range" min="10" max="112" value="76" aria-label="Font size"><output id="px" for="size"></output>
       <select id="theme" aria-label="Background"><option value="">Light background</option><option value="dark">Dark background</option></select>
-      <label><input id="compare" type="checkbox" checked> <span id="refLabel">System font</span></label>
+
     </div>
+  </div>
+  <div id="fontList" role="group" aria-label="Compare with Vydno Pilot">
+    <label><input id="compare" type="checkbox" checked> <span id="refLabel">System font</span></label>
   </div>
   <div class="samples" id="samples"></div>
   <div class="board" id="board">
     <div class="scroll">
       <span class="tag">Vydno Pilot</span>
       <div id="entry" role="textbox" aria-label="Custom sample text" contenteditable="plaintext-only" spellcheck="false"></div>
-      <div id="reference"><span class="tag" id="refName">System font</span><div id="comparison"></div></div>
+      <div id="reference"><span class="tag" id="refName">System font</span><div id="comparison" class="comparison"></div></div>
     </div>
   </div>
   <p id="notice" role="status"></p>
@@ -115,7 +123,7 @@ footer{padding:24px 0 40px;color:#535862}
     <pre lang="en" style="white-space:pre-wrap;overflow-wrap:anywhere">@OFL@</pre>
   </details>
 </main>
-<footer><span>Vydno Pilot Regular</span><span id="count"></span></footer>
+<footer><a href="./index.html">Type playground</a><span>Vydno Pilot Regular</span><span id="count"></span></footer>
 <script>
 const $ = id => document.getElementById(id);
 new FontFace("Reference",'local("Segoe UI")').load().then(face=>{
@@ -137,12 +145,47 @@ show(0);
 $("count").textContent=ordered.length+" visible characters + space";
 const examples={"Digits":"0123456789","Look-alikes":"0Oo 1Ilі 8B","Cyrillic":"Видно  Час  Рахунок","Timer":"01:18 / 23:59","Game":"HP 87/100  +250","All characters":chars.trim()};
 const buttons=[];
+const references = @REFERENCES@;
+for (const [i, font] of references.entries()) {
+  const name = font.name.replace(/ Regular$/, "");
+  const label = document.createElement("label");
+  const checkbox = document.createElement("input");
+  checkbox.type = "checkbox";
+  const caption = document.createElement("span");
+  caption.textContent = name;
+  label.append(checkbox,caption);
+  $("fontList").append(label);
+  const wrapper = document.createElement("div");
+  const title = document.createElement("span");
+  title.className = "tag";
+  title.textContent = name;
+  const line = document.createElement("div");
+  line.className = "comparison";
+  wrapper.append(title,line);
+  wrapper.hidden = true;
+  $("reference").parentElement.append(wrapper);
+  const face = new FontFace("Compare"+i, 'url("'+font.file+'")');
+  checkbox.onchange = async () => {
+    wrapper.hidden = !checkbox.checked;
+    if (!checkbox.checked || face.status === "loaded") return;
+    title.textContent = name+" · Loading…";
+    line.hidden = true;
+    try {
+      document.fonts.add(await face.load());
+      line.style.fontFamily = face.family + ", sans-serif";
+      title.textContent = name;
+      line.hidden = false;
+    } catch {
+      title.textContent = name+" · Unavailable. Open the hosted specimen or keep the font files alongside this page.";
+    }
+  };
+}
 function update(){
   const text=$("entry").textContent;
-  $("comparison").textContent=text;
+  document.querySelectorAll(".comparison").forEach(line => line.textContent = text);
   const missing=[...new Set([...text].filter(c=>!chars.includes(c)))];
   $("notice").classList.toggle("warn",missing.length>0);
-  $("notice").textContent=missing.length?"Pilot lacks these characters, so the browser uses a fallback font for "+missing.join(" "):"Click the first line to edit the text. Both samples use the same font size.";
+  $("notice").textContent=missing.length?"Pilot lacks these characters, so the browser uses a fallback font for "+missing.join(" "):"Click the first line to edit the text. All selected fonts use the same size.";
   buttons.forEach(([b,s])=>b.setAttribute("aria-pressed",String(text===s)));
 }
 for(const [name,text] of Object.entries(examples)){
