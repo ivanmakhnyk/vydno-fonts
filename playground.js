@@ -26,12 +26,15 @@ function element(tag, parent, className = "", text = "") {
 function updateStatus(row) {
   const missing = [...new Set([...sample.value].filter(ch => {
     const code = ch.codePointAt(0);
-    return !row.font.coverage.some(([lo, hi]) => code >= lo && code <= hi);
+    return !row.coverage.some(([lo, hi]) => code >= lo && code <= hi);
   }))];
   row.badge.classList.toggle("warn", row.failed || missing.length > 0);
   row.badge.textContent = row.failed ? "Font unavailable" :
     missing.length ? "Fallback for " + missing.join(" ") :
     row.loaded ? (row.font.vydno ? "Vydno" : "Reference") : "Loading…";
+  if (row.synthetic && !row.failed) {
+    row.badge.textContent = "Simulated style · " + row.badge.textContent;
+  }
 }
 
 function syncScroll(source) {
@@ -46,37 +49,143 @@ function syncScroll(source) {
 }
 
 function addFont(font, index) {
-  const label = element("label", byId("choices"));
+  const choice = element("div", byId("choices"), "choice");
+  const label = element("label", choice);
   const toggle = element("input", label);
   toggle.type = "checkbox";
   toggle.checked = true;
   label.append(font.name);
   const article = element("article", byId("rows"));
   const head = element("div", article, "rowHead");
-  element("span", head, "number", String(index + 1).padStart(2,"0"));
-  element("span", head, "", font.name);
+  const number = element("span", head, "number", String(index + 1).padStart(2,"0"));
+  const name = element("span", head, "", font.name);
   const badge = element("span", head, "badge");
   const scroll = element("div", article, "scroll");
   const preview = element("div", scroll, "preview");
-  const row = {font, toggle, article, badge, scroll, preview};
+  const row = {font, toggle, article, badge, scroll, preview, name, number, choice,
+               index, coverage:font.coverage, faces:new Map()};
+  addGrip(row, head, "article");
+  addGrip(row, choice, "choice");
   rows.push(row);
   scroll.onscroll = () => syncScroll(scroll);
   toggle.onchange = updateVisibility;
-  const face = new FontFace("Sample" + index, 'url("' + font.file + '")');
-  face.load().then(loaded => {
-    document.fonts.add(loaded);
-    preview.style.fontFamily = loaded.family + ", sans-serif";
+}
+
+function applyFace(row) {
+  const {font, preview} = row;
+  const bold = pressed("bold"), italic = pressed("italic");
+  const style = (bold ? "bold" : "") + (italic ? "italic" : "");
+  const face = font.styles[style] || (italic && font.styles.italic) || font;
+  const key = face.file;
+  row.synthetic = (italic && face === font) || (bold && !face.variable && face !== font.styles[style]);
+  row.name.textContent = row.synthetic ? font.name :
+    font.name.replace(/ Regular$/, "") + (style ? (bold ? " Bold" : "") + (italic ? " Italic" : "") : "");
+  row.coverage = face.coverage || font.coverage;
+  preview.style.fontWeight = bold ? 700 : 400;
+  preview.style.fontStyle = italic ? "italic" : "normal";
+  preview.style.fontSynthesis = row.synthetic ? "weight style" : "none";
+  if (row.key === key) return updateStatus(row);
+  row.key = key;
+  row.loaded = row.failed = false;
+  preview.hidden = true;
+  updateStatus(row);
+  if (!row.faces.has(key)) {
+    const family = "Sample" + row.index + "_" + row.faces.size;
+    const resource = new FontFace(family, 'url("' + key + '")', {
+      weight: face.variable ? "400 700" : (bold && !row.synthetic ? "700" : "400"),
+      style: italic && !row.synthetic ? "italic" : "normal"
+    });
+    row.faces.set(key, resource.load().then(loaded => {
+      document.fonts.add(loaded);
+      return loaded.family;
+    }));
+  }
+  row.faces.get(key).then(family => {
+    if (row.key !== key) return;
+    preview.style.fontFamily = family + ", sans-serif";
+    preview.hidden = false;
     row.loaded = true;
     updateStatus(row);
   }).catch(() => {
+    row.faces.delete(key);
+    if (row.key !== key) return;
     row.failed = true;
-    preview.hidden = true;
     updateStatus(row);
   });
 }
 
+function renderOrder() {
+  for (const row of rows) {
+    byId("rows").append(row.article);
+    byId("choices").append(row.choice);
+  }
+  updateVisibility();
+}
+
+function addGrip(row, parent, field) {
+  const handle = element("button", parent, "grip", "⠿");
+  parent.prepend(handle);
+  handle.setAttribute("aria-label", "Reorder " + row.font.name);
+  handle.setAttribute("aria-describedby", "hint");
+  handle.title = "Drag or use ↑ and ↓ to move";
+  const candidates = () => rows.filter(r => field === "choice" || r.toggle.checked);
+  function move(target) {
+    if (!target || target === row) return;
+    const destination = rows.indexOf(target);
+    rows.splice(rows.indexOf(row), 1);
+    rows.splice(destination, 0, row);
+    renderOrder();
+    byId("announcement").textContent = row.font.name + " moved to position " + (candidates().indexOf(row)+1);
+  }
+  handle.onkeydown = event => {
+    if (!["ArrowUp","ArrowDown"].includes(event.key)) return;
+    event.preventDefault();
+    const list = candidates();
+    move(list[list.indexOf(row) + (event.key === "ArrowUp" ? -1 : 1)]);
+    handle.focus();
+  };
+  handle.onpointerdown = event => {
+    if (!event.isPrimary || event.button !== 0) return;
+    const id = event.pointerId;
+    handle.setPointerCapture(id);
+    const list = candidates();
+    const start = list.indexOf(row);
+    let y = event.clientY, frame, target = row;
+    row[field].classList.add("dragging");
+    function locate() {
+      target[field].classList.remove("before","after");
+      target = row;
+      list.forEach((item, i) => {
+        const rect = item[field].getBoundingClientRect();
+        const margin = Math.min(12, rect.height / 3);
+        if ((i < start && y <= rect.bottom - margin && target === row) ||
+            (i > start && y >= rect.top + margin)) target = item;
+      });
+      if (target !== row) target[field].classList.add(list.indexOf(target) < start ? "before" : "after");
+    }
+    function tick() {
+      if (y < 45 || y > innerHeight - 45) window.scrollBy(0, y < 45 ? -12 : 12);
+      locate();
+      frame = requestAnimationFrame(tick);
+    }
+    handle.onpointermove = e => { if (e.pointerId === id) y = e.clientY };
+    handle.onpointerup = handle.onlostpointercapture = e => {
+      if (e.pointerId !== id) return;
+      cancelAnimationFrame(frame);
+      handle.onpointermove = handle.onpointerup = handle.onlostpointercapture = null;
+      const drop = e.type === "pointerup";
+      if (drop) { y = e.clientY; locate() }
+      target[field].classList.remove("before","after");
+      row[field].classList.remove("dragging");
+      if (drop) move(target);
+    };
+    frame = requestAnimationFrame(tick);
+  };
+}
+
 function updateVisibility() {
   const visible = rows.filter(row => row.toggle.checked);
+  visible.forEach((r,i) => r.number.textContent = String(i+1).padStart(2,"0"));
   for (const row of rows) {
     row.toggle.disabled = visible.length === 1 && row.toggle.checked;
     row.article.hidden = !row.toggle.checked;
@@ -112,6 +221,18 @@ function setTheme(tone) {
   }
 }
 
+const pressed = id => byId(id).getAttribute("aria-pressed") === "true";
+function setStyles() {
+  board.classList.toggle("underline", pressed("underline"));
+  rows.forEach(applyFace);
+}
+for (const button of byId("styles").children) {
+  button.onclick = () => {
+    button.setAttribute("aria-pressed", String(!pressed(button.id)));
+    setStyles();
+  };
+}
+
 function reset() {
   sample.value = presets.Digits;
   byId("size").value = Math.min(96, Math.floor((byId("rows").clientWidth - 54) / 6.5));
@@ -120,8 +241,11 @@ function reset() {
   rows.forEach(row => row.toggle.checked = true);
   setTheme("white");
   updateStyle();
+  rows.sort((a,b) => a.index - b.index);
+  for (const button of byId("styles").children) button.setAttribute("aria-pressed","false");
+  renderOrder();
+  setStyles();
   updateText();
-  updateVisibility();
 }
 
 catalog.forEach(addFont);
