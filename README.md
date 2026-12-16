@@ -15,7 +15,9 @@ Pilot Regular is the first prototype. It covers 48 characters including the spac
 | Look-alikes | `0Oo 1Ilі 8B` | Compare the dotted zero, capital O, and lowercase o. |
 | Ukrainian labels | `Видно  Час  Рахунок` | See the Cyrillic outlines at interface sizes. |
 
-The [playground](https://ivanmakhnyk.github.io/vydno-fonts/) shows your text in Vydno, Inter, PT Sans, and IBM Plex Mono. Adjust size, spacing, and background together. Each row flags unsupported characters. Some Latin and Cyrillic letters share outlines, so identical pixels alone cannot identify the script.
+The [playground](https://ivanmakhnyk.github.io/vydno-fonts/) shows Roboto directly below Vydno as a reference for UI text. Compare compact labels with Roboto Condensed and fixed-width text with Roboto Mono or IBM Plex Mono. Inter and PT Sans are also available.
+
+Adjust size, spacing, and background together. Each row flags unsupported characters. Some Latin and Cyrillic letters share outlines, so identical pixels alone cannot identify the script.
 
 ## Use it in a project
 

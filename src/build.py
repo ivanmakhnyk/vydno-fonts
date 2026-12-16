@@ -35,7 +35,9 @@ def compile_outline(data):
 def build_catalog():
     """Include every built Vydno face and the locally hosted comparison fonts."""
     catalog = []
-    for path in [*sorted(OUT.glob("Vydno*.woff2")), *sorted(OUT.glob("reference/*/*.ttf"))]:
+    references = sorted(OUT.glob("reference/*/*.ttf"),
+                        key=lambda p: (not p.parent.name.startswith("roboto"), p))
+    for path in [*sorted(OUT.glob("Vydno*.woff2")), *references]:
         with TTFont(path) as font:
             ranges = []
             for _, group in groupby(enumerate(sorted(font.getBestCmap())),

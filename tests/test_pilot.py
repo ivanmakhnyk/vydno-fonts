@@ -19,7 +19,10 @@ class PilotChecks(unittest.TestCase):
         catalog = json.loads(data.removeprefix("const catalog = ").strip().removesuffix(";"))
         self.assertEqual({row["file"] for row in catalog if row["vydno"]},
                          {file.name for file in OUT.glob("Vydno*.woff2")})
-        self.assertGreaterEqual(sum(not row["vydno"] for row in catalog), 3)
+        references = [row["file"] for row in catalog if not row["vydno"]]
+        self.assertEqual(references[0], "reference/roboto/regular.ttf")
+        for family in ("roboto", "robotomono", "robotocondensed", "inter", "ptsans", "ibmplexmono"):
+            self.assertIn(f"reference/{family}/regular.ttf", references)
         for row in catalog:
             path = OUT / row["file"]
             self.assertTrue(path.with_name("OFL.txt").is_file())
