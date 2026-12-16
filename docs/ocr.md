@@ -12,7 +12,7 @@ On December 16, 2026, we collected [192 readings](ocr-0.001.csv). Each cell coun
 
 ## Reproduce the benchmark
 
-You need Windows PowerShell 5.1, [Windows OCR](https://learn.microsoft.com/en-us/uwp/api/windows.media.ocr.ocrengine) with the en-US language pack, and Segoe UI Regular. After [building the font](../README.md#build-and-test), run this command from the repository root.
+You need Windows PowerShell 5.1, [Windows OCR](https://learn.microsoft.com/en-us/uwp/api/windows.media.ocr.ocrengine) with the en-US language pack, and Segoe UI Regular. After [building the font](development.md#build-and-test), run this command from the repository root.
 
 ```powershell
 .\.venv\Scripts\python.exe bench/run.py
