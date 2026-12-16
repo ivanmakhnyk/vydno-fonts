@@ -1,35 +1,35 @@
-# Проба розпізнавання цифр · 0.001
+# Digit recognition benchmark · 0.001
 
-16 грудня 2026 року. [Сирі результати](ocr-0.001.csv) містять 192 рядки. Бали показують кількість повних збігів із 12 для кожної умови. Порожня відповідь, пропущений роздільник чи зайвий пробіл вважаються помилкою.
+On December 16, 2026, we collected [192 readings](ocr-0.001.csv). Each cell counts exact matches out of 12 attempts per condition. A blank response, missing separator, or extra space counts as an error.
 
-| Кегль перед обробкою | Vydno Pilot | Segoe UI | Vydno після зменшення | Segoe UI після зменшення |
+| Original font size | Vydno Pilot | Segoe UI | Vydno Pilot resized | Segoe UI resized |
 | --- | ---: | ---: | ---: | ---: |
 | 12 px | 12 | 12 | 0 | 0 |
 | 16 px | 12 | 12 | 8 | 4 |
 | 20 px | 12 | 12 | 12 | 12 |
 | 28 px | 12 | 12 | 10 | 10 |
-| Разом із 48 | 48 | 48 | 30 | 26 |
+| Total out of 48 | 48 | 48 | 30 | 26 |
 
-## Умови й відтворення
+## Reproduce the benchmark
 
-На Windows потрібні Windows PowerShell 5.1, [Windows OCR](https://learn.microsoft.com/en-us/uwp/api/windows.media.ocr.ocrengine) із мовним пакетом en-US та встановлений Segoe UI Regular. Після [збірки](../README.md) виконай із кореня проєкту
+You need Windows PowerShell 5.1, [Windows OCR](https://learn.microsoft.com/en-us/uwp/api/windows.media.ocr.ocrengine) with the en-US language pack, and Segoe UI Regular. After [building the font](../README.md#build-and-test), run this command from the repository root.
 
 ```powershell
 .\.venv\Scripts\python.exe bench/run.py
 ```
 
-Сценарій записує свіжий результат у `work/ocr.csv`. Збережена таблиця версії 0.001 лишається без змін. Для кодів з початковими нулями під час імпорту CSV використовуй текстовий формат полів `expected` і `read`.
+The script writes new results to `work/ocr.csv` and leaves the 0.001 baseline intact. Import the `expected` and `read` columns as text to preserve leading zeros.
 
-Pillow рендерить кожен рядок окремо білим на чорному і чорним на білому. Розмір PNG становить 240 × 64 px. Другий варіант масштабується до 160 × 43 px білінійним фільтром. Це імітація зміни розміру без відеокодека. OCR отримує кожне зображення окремо, без словника допустимих відповідей і корекції.
+Pillow renders each string in white on black and black on white as a 240 × 64 px PNG. It also creates a 160 × 43 px copy using bilinear resampling. This simulates resizing without video compression. Windows OCR processes each image independently without an answer list or post-processing.
 
 ```text
 0123456789   110080   398652   00:17   12:56   87/100
 ```
 
-## Що перевірити далі
+## Findings and next steps
 
-Уся різниця між шрифтами припала на два рядки на обох фонах при початкових 16 px після зменшення. Це `398652` та `00:17`. При 28 px після зменшення Vydno дав `1256` замість `12:56`, а Segoe UI — `12.56`. На 12 px після зменшення обидва набори отримали нуль повних збігів.
+Two strings, `398652` and `00:17`, accounted for the entire difference between the fonts. Both appeared on both backgrounds at 16 px before resizing. At 28 px, OCR read the resized `12:56` as `1256` in Vydno and `12.56` in Segoe UI. Neither font produced an exact match at 12 px after resizing.
 
-Перший експеримент для 0.002 — підняти нижню крапку двокрапки, потім окремо змінити відстані з обох боків. Залишити старі рядки як перевірку на погіршення. Додати нові випадкові таймери та позиції на піксельній сітці для незалежної оцінки.
+For 0.002, first raise the lower dot of the colon. Then test spacing on either side separately. Keep the existing strings for regression testing and add random timer values and pixel offsets for an independent evaluation.
 
-Це лише шість унікальних прикладів в одному рушії з однаковим номінальним кеглем. Зміна тла не створює незалежного тексту. Висновків про загальну перевагу, український текст, читання людьми або мультимодальні моделі за цим тестом робити не можна.
+The benchmark covers six unique strings, one OCR engine, and equal nominal font sizes. Reversing the colors repeats the same text. These results cannot establish overall superiority or predict performance on Ukrainian text, human reading tasks, or multimodal models.

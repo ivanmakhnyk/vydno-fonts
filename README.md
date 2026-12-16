@@ -1,14 +1,14 @@
-# Vydno · Видно
+# Vydno
 
-Шрифт для інтерфейсів та ігор. Мета проєкту — щоб людина швидко зчитувала значення з екрана, а OCR і моделі комп’ютерного зору точно відтворювали їх зі скриншотів. Кожну з цих властивостей перевіряємо окремо.
+Vydno is a typeface for user interfaces and games. We want players to read a timer at a glance and OCR engines and vision models to recover the exact value from a screenshot. We test each goal separately.
 
-**Vydno Pilot 0.001** — перша проба форм. [Відкрити інтерактивний зразок](outputs/Vydno.html) можна локально в браузері. Файл містить шрифт, працює без сервера та мережі. Введи свій текст у перший рядок або запусти таймер унизу. Якщо на комп’ютері є Segoe UI і браузер надає до нього доступ, другий рядок показує цей шрифт.
+**Vydno Pilot 0.001** is the first prototype. Download the [interactive specimen](outputs/Vydno.html) and open it in a browser. The font is embedded, so the page works offline. Edit the first line or start the timer at the bottom. The comparison line uses Segoe UI when the browser can access it.
 
-## Що вже є
+## What's included
 
-- [TTF](outputs/VydnoPilot-Regular.ttf) для локальної перевірки й [WOFF2](outputs/VydnoPilot-Regular.woff2) для вебу. Одне пряме накреслення Regular.
-- 48 кодових позицій з пробілом. Цифри мають однакову ширину. Для коротких підписів є частина української кирилиці та латиниці.
-- [Перший тест Windows OCR](docs/ocr.md) і [розпізнані рядки](docs/ocr-0.001.csv).
+- Regular in [TTF](outputs/VydnoPilot-Regular.ttf) for desktop use and [WOFF2](outputs/VydnoPilot-Regular.woff2) for the web.
+- 48 code points including the space, with tabular digits and a subset of Latin and Ukrainian Cyrillic letters for short labels.
+- A [Windows OCR benchmark](docs/ocr.md) and [raw results](docs/ocr-0.001.csv).
 
 ```text
 0123456789  +-./:
@@ -16,19 +16,19 @@
 B H I O P V a c d i l n o x y
 ```
 
-Деякі латинські та кириличні символи мають спільні контури. За однаковими пікселями неможливо однозначно відновити абетку. Власного кернінгу й ручного хінтингу ще немає.
+Some Latin and Cyrillic letters share outlines. Identical pixels alone cannot tell you which script a character belongs to. The pilot has no custom kerning or manual hinting yet.
 
-## Ліцензія
+## License
 
-Шрифти Vydno у форматах TTF і WOFF2, зокрема вбудована в демосторінку копія, та вихідні контури в [src/outlines.py](src/outlines.py) поширюються за [SIL Open Font License 1.1](OFL.txt). Зарезервованих назв шрифту немає.
+The [SIL Open Font License 1.1](OFL.txt) covers the TTF and WOFF2 fonts, the font embedded in the specimen, and the source outlines in [src/outlines.py](src/outlines.py). There are no Reserved Font Names.
 
-Шрифт можна використовувати в комерційних іграх і застосунках. При поширенні файлів шрифту додавай [OFL.txt](outputs/OFL.txt) з повідомленням про авторські права. Модифіковані версії шрифту також поширюються за OFL 1.1. Продавати шрифт окремо за цією ліцензією не можна.
+You can use Vydno in commercial games and apps. When redistributing the font files, include [OFL.txt](outputs/OFL.txt) with the copyright notice. Distribute modified fonts under the same license. The OFL prohibits selling the font on its own.
 
-Ця ліцензія охоплює лише зазначені компоненти. Для коду збірки, тестів, інструментів OCR і самої демосторінки окремої ліцензії поки не обрано.
+The OFL applies only to the components listed above. The build scripts, tests, OCR tools, and specimen page code have no separate license yet.
 
-## Збірка
+## Build and test
 
-Перевірено з Python 3.13 на Windows. З кореня проєкту в PowerShell
+Tested on Windows with Python 3.13. Run these commands in PowerShell from the repository root.
 
 ```powershell
 python -m venv .venv
@@ -37,18 +37,20 @@ python -m venv .venv
 .\.venv\Scripts\python.exe -m unittest discover -s tests -v
 ```
 
-Файли в `outputs/` генеруються заново. Контури редагуємо в [src/outlines.py](src/outlines.py), метрики й версію в [src/build.py](src/build.py), сторінку у [src/specimen.html](src/specimen.html). Координати відносно базової лінії, вісь Y спрямована вгору. На 1000 одиниць em припадає 720 одиниць висоти великих літер, 532 — малих. Ширина комірки цифри становить 614. Префікс `-` позначає отвір, `+` — додатковий заповнений контур.
+The build regenerates `outputs/`. Edit [src/outlines.py](src/outlines.py) for outlines, [src/build.py](src/build.py) for metrics and version information, and [src/specimen.html](src/specimen.html) for the interactive page.
 
-Автоматичні тести перевіряють покриття, межі й метрики, відповідність TTF та WOFF2, відмінність растрових масок вибраних символів і вбудований шрифт. Відмінність масок не дає оцінки зручності читання.
+Coordinates start at the baseline, with positive Y pointing up. The font uses 1,000 units per em, a cap height of 720, an x-height of 532, and a digit advance of 614. A `-` prefix marks a hole and `+` marks an additional filled contour.
 
-## План роботи
+Tests check character coverage, bounds, metrics, licensing, TTF and WOFF2 consistency, and the embedded font. They also verify that selected characters rasterize differently. Distinct raster masks alone cannot establish legibility.
 
-| Етап | Що робимо | Як перевіряємо |
+## Roadmap
+
+| Stage | Design work | Evaluation |
 | --- | --- | --- |
-| 0.001 · готово | Цифри та підписи для першої проби | Збірка, сторінка, базовий тест OCR |
-| 0.002 · далі | Двокрапка, нуль і проміжки біля цифр | Порівняння з 0.001 на таймерах і раніше не використаних значеннях |
-| Український UI | Завершити 33 великі та 33 малі літери, апострофи, пунктуацію й інтервали | Кнопки, налаштування, сповіщення без підміни шрифту |
-| Латиниця | Базова латиниця, польські знаки, змішані ідентифікатори | Окремі набори слів та кодів, порівняння за групами помилок |
-| Ігрові показники | Перевірити насиченість, фон, відеостиснення й розмір | Час відповіді та помилки людей, точність OCR і візуальної моделі окремо |
+| 0.001 · complete | Digits and short labels | Build, specimen, and baseline OCR results |
+| 0.002 · next | Colon, zero, and spacing around digits | Compare with 0.001 on timers and previously unseen values |
+| Ukrainian UI | All 33 uppercase and 33 lowercase letters, apostrophes, punctuation, and spacing | Check buttons, settings, and notifications for font fallback |
+| Latin | Basic Latin, Polish letters, and mixed-script identifiers | Test words and codes separately and group errors by character pair |
+| Game HUD | Weight, background, video compression, and size | Measure human response time and errors separately from OCR and vision model accuracy |
 
-Для перевірки людьми показуємо випадкові значення на короткий час, чергуємо шрифти без назв та фіксуємо точність і час відповіді. Порівнюємо також при однаковій видимій висоті цифр. Наступні накреслення UI й HUD виділимо, якщо випробування покажуть потребу. Mono та змінне накреслення поки залишаються ідеями.
+For human testing, we plan to show random values briefly, alternate between unlabeled fonts, and record accuracy and response time. We will also compare digits at equal visible heights. Test results will guide whether to develop separate UI and HUD styles. Monospaced and variable versions are still under consideration.
