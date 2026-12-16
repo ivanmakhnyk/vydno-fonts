@@ -32,13 +32,13 @@ Coordinates start at the baseline, with positive Y pointing up. The font uses 1,
 Tests check character coverage, bounds, metrics, licensing, TTF and WOFF2 consistency, and the embedded font. They also verify that selected characters rasterize differently. Distinct raster masks alone cannot establish legibility. The catalog test compares the character ranges against each font's Unicode map and checks for license files.
 
 1. Run the build and tests above. Review changes in `outputs/` and commit rebuilt files with their sources.
-2. Open `outputs/index.html` in a browser. Try the timer and Cyrillic samples, switch backgrounds, and check the smallest size. Type `Hello!` to see the Pilot fallback warning. Confirm that Reset restores all fonts.
-3. Open `outputs/Vydno.html` offline and start the timer. The digit positions should stay fixed as values change.
+2. Open `outputs/index.html` in a browser. Try the timer and Cyrillic samples, switch backgrounds, and check the smallest size. Type `Hello!` to see the Pilot fallback warning. Move a row by dragging and using the arrow keys. Check bold and italic together, then confirm that Reset restores all fonts and their order.
+3. Open `outputs/Vydno.html` and select several comparison fonts. Confirm that edits update every visible line, then start the timer. The digit positions should stay fixed as values change.
 4. For changes to digits or spacing, follow the [Windows OCR procedure](ocr.md). Compare `work/ocr.csv` with the [original baseline](ocr-0.001.csv) and [Roboto reference](ocr-roboto-0.001.csv). Keep both files for regression checks.
 
 ## Add a typeface
 
-The catalog discovers every `outputs/Vydno*.woff2` file. Build one web font per Vydno face, with a unique full name. For reference fonts, place a TTF in a dedicated subdirectory under `outputs/reference/`, include its OFL.txt, and update the footer links and [credits](license.md). Run the build again.
+The catalog discovers every `outputs/Vydno*.woff2` file. Build one web font per Vydno face, with a unique full name. For reference fonts, use `regular.ttf` and `italic.ttf` in a dedicated subdirectory under `outputs/reference/`. If the files lack a variable weight axis covering 400 and 700, also provide `bold.ttf` and `bolditalic.ttf`. Include the family's OFL.txt and update the footer links and [credits](license.md). Run the build again.
 
 ## Publish the playground
 

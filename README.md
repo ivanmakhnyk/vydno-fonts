@@ -17,6 +17,12 @@ Pilot Regular is the first prototype. It covers 48 characters including the spac
 
 The [playground](https://ivanmakhnyk.github.io/vydno-fonts/) shows Roboto directly below Vydno as a reference for UI text. Compare compact labels with Roboto Condensed and fixed-width text with Roboto Mono or IBM Plex Mono. Inter and PT Sans are also available.
 
+Drag the grip on a row or in the font list to reorder it. With a grip focused, use the up and down arrow keys. Reset restores the default order and settings.
+
+Try bold, italic, and underline together or separately. Reference fonts use their original static or variable styles. Vydno Pilot has only a Regular face, so the browser simulates its bold and italic previews. The row flags these simulations.
+
+In the [specimen](https://ivanmakhnyk.github.io/vydno-fonts/Vydno.html), select any combination of comparison fonts and edit the Vydno line to update them together. The embedded Pilot and system font work offline. For the other families, keep the reference directory beside the HTML file or use the hosted page.
+
 Adjust size, spacing, and background together. Each row flags unsupported characters. Some Latin and Cyrillic letters share outlines, so identical pixels alone cannot identify the script.
 
 ## Use it in a project
