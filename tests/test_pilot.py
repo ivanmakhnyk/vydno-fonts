@@ -5,7 +5,7 @@ from pathlib import Path
 import unittest
 
 from fontTools.ttLib import TTFont
-from PIL import ImageFont
+from PIL import Image, ImageDraw, ImageFont
 
 OUT = Path(__file__).resolve().parents[1] / "outputs"
 TTF = OUT / "VydnoPilot-Regular.ttf"
@@ -63,12 +63,12 @@ class PilotChecks(unittest.TestCase):
         for file in (TTF, WOFF):
             with self.subTest(format=file.suffix), TTFont(file) as font:
                 cmap = font.getBestCmap()
-                self.assertTrue(set(map(ord, REQUIRED)) <= cmap.keys())
+                self.assertTrue(set(map(ord, REQUIRED + "АаБбВвГгДдЖжЗзІі")) <= cmap.keys())
                 self.assertEqual(font.getGlyphOrder()[0], ".notdef")
                 self.assertEqual(font["name"].getDebugName(1), "Vydno Pilot")
                 for code, name in cmap.items():
                     glyph = font["glyf"][name]
-                    if code == 32:
+                    if chr(code).isspace():
                         self.assertEqual(glyph.numberOfContours, 0)
                         continue
                     self.assertGreater(glyph.numberOfContours, 0)
@@ -79,6 +79,20 @@ class PilotChecks(unittest.TestCase):
                     self.assertLessEqual(glyph.yMax, font["hhea"].ascent)
                 widths = {font["hmtx"][cmap[ord(d)]][0] for d in "0123456789"}
                 self.assertEqual(len(widths), 1)
+
+    def test_cyrillic_stem_weights(self):
+        # Measure straight verticals in font units, away from joins and crossbars.
+        face = ImageFont.truetype(str(TTF), 1000)
+        for ch, height, x, expected in [
+            ("Б", 520, 134, 115), ("В", 520, 134, 114), ("Г", 520, 134, 115),
+            ("Д", 520, 600, 115), ("Ж", 540, 533, 114), ("І", 520, 223, 114),
+            ("в", 370, 134, 108), ("г", 370, 134, 109), ("д", 370, 500, 109),
+            ("ж", 390, 440, 107), ("і", 370, 134, 109),
+        ]:
+            with self.subTest(letter=ch):
+                strip = Image.new("L", (180, 1))
+                ImageDraw.Draw(strip).text((90-x, height), ch, font=face, anchor="ls", fill=255)
+                self.assertAlmostEqual(sum(strip.tobytes()) / 255, expected, delta=1)
 
     def test_matching_web_outlines(self):
         with TTFont(TTF) as desktop, TTFont(WOFF) as web:
@@ -101,4 +115,4 @@ class PilotChecks(unittest.TestCase):
         page = (OUT / "Vydno.html").read_text(encoding="utf-8")
         self.assertIn(base64.b64encode(WOFF.read_bytes()).decode(), page)
         with TTFont(TTF) as font:
-            self.assertIn("".join(map(chr, sorted(font.getBestCmap()))), page)
+            self.assertIn(json.dumps("".join(map(chr, sorted(font.getBestCmap()))), ensure_ascii=False), page)

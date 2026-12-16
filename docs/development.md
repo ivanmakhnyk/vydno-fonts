@@ -13,13 +13,17 @@ python -m venv .venv
 .\.venv\Scripts\python.exe -m unittest discover -s tests -v
 ```
 
-The build writes the Pilot TTF and WOFF2, copies the license, embeds the WOFF2 in `outputs/Vydno.html`, and generates the playground catalog in `outputs/fonts.js`. It leaves the static site source files and reference fonts in place.
+The build writes the Pilot TTF and WOFF2, copies the license, embeds the WOFF2 in `outputs/Vydno.html`, and generates the playground catalog in `outputs/fonts.js`. It reads the final WOFF2 to build `outputs/glyph-data.js` for the [Glyphs page](https://ivanmakhnyk.github.io/vydno-fonts/glyphs.html). It leaves the static site source files and reference fonts in place.
 
 ## Where to make changes
 
 | File | Purpose |
 | --- | --- |
 | [src/outlines.py](../src/outlines.py) | Character mapping, advances, and outlines |
+| [src/letters.py](../src/letters.py), [src/cyrillic.py](../src/cyrillic.py), [src/symbols.py](../src/symbols.py) | Additional outlines, shared geometry, and diacritics |
+| [src/charset.py](../src/charset.py) | Required release characters by group |
+| [tests/test_repertoire.py](../tests/test_repertoire.py) | Alphabet coverage, catalog, and stroke checks |
+| [outputs/glyphs.html](../outputs/glyphs.html), [glyphs.js](../outputs/glyphs.js), [glyphs.css](../outputs/glyphs.css) | Searchable Unicode inventory |
 | [src/build.py](../src/build.py) | Metrics, version, font output, and catalog |
 | [src/specimen.html](../src/specimen.html) | Template for the standalone specimen |
 | [outputs/index.html](../outputs/index.html), [playground.css](../outputs/playground.css), [playground.js](../outputs/playground.js) | Editable playground layout, styles, and controls |
@@ -32,9 +36,15 @@ Coordinates start at the baseline, with positive Y pointing up. The font uses 1,
 Tests check character coverage, bounds, metrics, licensing, TTF and WOFF2 consistency, and the embedded font. They also verify that selected characters rasterize differently. Distinct raster masks alone cannot establish legibility. The catalog test compares the character ranges against each font's Unicode map and checks for license files.
 
 1. Run the build and tests above. Review changes in `outputs/` and commit rebuilt files with their sources.
-2. Open `outputs/index.html` in a browser. Try the timer and Cyrillic samples, switch backgrounds, and check the smallest size. Type `Hello!` to see the Pilot fallback warning. Move a row by dragging and using the arrow keys. Check bold and italic together, then confirm that Reset restores all fonts and their order.
+2. Open `outputs/index.html` in a browser. Try the timer and Cyrillic samples, switch backgrounds, and check the smallest size. Type `漢` to see the Pilot fallback warning. Move a row by dragging and using the arrow keys. Check bold and italic together, then confirm that Reset restores all fonts and their order.
 3. Open `outputs/Vydno.html` and select several comparison fonts. Confirm that edits update every visible line, then start the timer. The digit positions should stay fixed as values change.
 4. For changes to digits or spacing, follow the [Windows OCR procedure](ocr.md). Compare `work/ocr.csv` with the [original baseline](ocr-0.001.csv) and [Roboto reference](ocr-roboto-0.001.csv). Keep both files for regression checks.
+
+## Coverage and weight
+
+Version 0.010 maps 268 code points to 247 glyphs including the missing-glyph placeholder. Several code points share a glyph. Spaces have nonzero advances and no visible outline. The Ukrainian, English, and Polish sets contain 66, 52, and 64 precomposed letters, respectively, with 136 distinct letters across the sets.
+
+The stroke test rasterizes at 1,000 pixels per em, then measures a scanline through a representative stroke of every letter. Probe coordinates avoid joins and terminals. The test corrects diagonal widths by slope. The targets are 114 units for capitals and 109 for lowercase letters with a 13-unit tolerance. Review the probe location whenever the skeleton changes. This test catches weight regressions at sampled positions. It cannot assess optical balance or readability by itself.
 
 ## Add a typeface
 
@@ -55,9 +65,11 @@ Check the [live playground](https://ivanmakhnyk.github.io/vydno-fonts/) after th
 | Stage | Design work | Evaluation |
 | --- | --- | --- |
 | 0.001 · complete | Digits and short labels | Build, specimen, and baseline OCR results |
-| 0.002 · next | Colon, zero, and spacing around digits | Compare with 0.001 on timers and previously unseen values |
-| Ukrainian UI | All 33 uppercase and 33 lowercase letters, apostrophes, punctuation, and spacing | Check buttons, settings, and notifications for font fallback |
-| Latin | Basic Latin, Polish letters, and mixed-script identifiers | Test words and codes separately and group errors by character pair |
+| 0.002 · prototype | Eleven additional Cyrillic letters | Check letter pairs, stem weights, and fallback |
+| 0.010 · complete | Ukrainian, English, Polish, printable ASCII, and symbols | Coverage and stroke checks, glyph inventory, and browser previews |
+| Next | Colon, zero, and spacing around digits | Compare with 0.001 on timers and previously unseen values |
+| Ukrainian UI | Review spacing and punctuation in context | Check buttons, settings, and notifications for font fallback |
+| Latin | Review Polish accents and mixed-script identifiers | Test words and codes separately and group errors by character pair |
 | Game HUD | Weight, background, video compression, and size | Measure human response time and errors separately from OCR and vision model accuracy |
 
 For human testing, we plan to show random values briefly, alternate between unlabeled fonts, and record accuracy and response time. We will also compare digits at equal visible heights. Test results will guide whether to develop separate UI and HUD styles. Monospaced and variable versions are still under consideration.

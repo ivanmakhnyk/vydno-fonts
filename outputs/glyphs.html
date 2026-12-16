@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Glyphs · Vydno Pilot</title>
+<meta name="description" content="Explore Vydno Pilot by character, Unicode code point, or language and check text for missing glyphs.">
+<link rel="stylesheet" href="playground.css?v=10">
+<link rel="stylesheet" href="glyphs.css">
+<script defer src="glyph-data.js"></script>
+<script defer src="glyphs.js"></script>
+</head>
+<body>
+<header class="wrap">
+  <a class="brand" href="./"><span>0</span>Vydno</a>
+  <nav><a href="./">Playground</a><a href="Vydno.html">Specimen</a><a class="download" href="VydnoPilot-Regular.ttf" download>↓ Download TTF</a></nav>
+</header>
+<main class="wrap">
+  <section class="intro">
+    <div><h1>Glyphs</h1><p id="subtitle"></p></div>
+    <div class="checker">
+      <label for="check">Check your text</label>
+      <input id="check" maxlength="500" placeholder="Paste text to check font coverage" spellcheck="false">
+      <p id="result" role="status">Checks each character, including punctuation and spaces.</p>
+    </div>
+  </section>
+  <div class="filters">
+    <label>Group<select id="group"><option value="">All characters</option></select></label>
+    <label>Status<select id="status"><option value="">Any status</option><option>Supported</option><option>Missing</option></select></label>
+    <label class="search">Search<input id="search" type="search" placeholder="Letter, name or U+0407" spellcheck="false"></label>
+    <button id="clear">↺ Reset</button>
+  </div>
+  <div class="workspace">
+    <section class="inspector" aria-label="Character details">
+      <div class="plate">
+        <div class="line"><span id="code"></span><div><button id="prev" aria-label="Previous character">←</button><button id="next" aria-label="Next character">→</button></div></div>
+        <div id="large"></div><span id="state"></span>
+      </div>
+      <div class="info">
+        <h2 id="name"></h2>
+        <p id="members"></p><p id="width"></p>
+        <button id="copy">Copy character</button>
+        <a id="try" href="./">Try in playground ↗</a>
+        <span id="feedback" role="status"></span>
+      </div>
+    </section>
+    <section class="collection" aria-label="Character inventory">
+      <div class="line"><span id="count" role="status"></span><span class="legend">✓ Supported &nbsp; × Missing</span></div>
+      <div id="grid"></div>
+      <p id="empty" hidden>No characters match these filters.</p>
+    </section>
+  </div>
+</main>
+<footer class="wrap"><div>Vydno Pilot Regular</div><a href="./">Playground</a><a href="Vydno.html">Specimen</a><a href="OFL.txt">SIL Open Font License 1.1</a></footer>
+</body>
+</html>

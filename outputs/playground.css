@@ -1,4 +1,4 @@
-@font-face{font-family:Vydno;src:url(VydnoPilot-Regular.woff2)}
+@font-face{font-family:Vydno;src:url(VydnoPilot-Regular.woff2?v=10)}
 @font-face{font-family:Inter;src:url(reference/inter/regular.ttf);font-weight:100 900}
 :root{--accent:#2949e9;--ink:#131722;--muted:#565d6c;--rule:#d8dbe2;--paper:#f6f7fa}
 *{box-sizing:border-box}
@@ -86,4 +86,5 @@ footer a{text-decoration:underline;text-underline-offset:3px}
 #hint{padding-bottom:4px}
 @media(max-width:480px){nav a:nth-child(2){display:none}nav{white-space:nowrap;gap:12px}}
 @media(max-width:350px){.brand span{display:none}nav{gap:7px}}
+@media(max-width:600px){nav a:nth-child(2){display:inline}nav a:nth-child(3){display:none}nav a.download{display:none}}
 @media(min-width:761px) and (max-width:940px){#styles b,#styles i,#styles u{display:none}}
