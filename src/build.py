@@ -5,6 +5,7 @@ from itertools import groupby
 import json
 from pathlib import Path
 import re
+import unicodedata
 
 from fontTools.fontBuilder import FontBuilder
 from fontTools.ttLib import TTFont
@@ -14,11 +15,14 @@ from fontTools.pens.ttGlyphPen import TTGlyphPen
 from fontTools.svgLib.path import parse_path
 
 from outlines import GLYPHS, CAP, X_HEIGHT
+import cyrillic
+import symbols
+from charset import GROUPS, REPERTOIRE
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "outputs"
 FAMILY = "Vydno Pilot"
-VERSION = "0.001"
+VERSION = "0.010"
 
 
 def compile_outline(data):
@@ -68,6 +72,20 @@ def build_catalog():
     return catalog
 
 
+def build_inventory(web):
+    with TTFont(web) as font:
+        mapped = font.getBestCmap()
+        chars = REPERTOIRE | set(map(chr, mapped))
+        data = dict(version=VERSION, groups=GROUPS, characters=[])
+        for ch in sorted(chars):
+            name = mapped.get(ord(ch))
+            advance = font["hmtx"][name][0] if name else None
+            data["characters"].append([ch, unicodedata.name(ch), advance])
+    encoded = json.dumps(data, ensure_ascii=False, separators=(",", ":"))
+    (OUT / "glyph-data.js").write_text(f"const inventory = {encoded};\n",
+                                       encoding="utf-8", newline="\n")
+
+
 def build():
     OUT.mkdir(exist_ok=True)
     license_text = (ROOT / "OFL.txt").read_text(encoding="utf-8")
@@ -85,6 +103,9 @@ def build():
                 assert ord(ch) not in cmap
                 cmap[ord(ch)] = name
 
+    missing = REPERTOIRE - set(map(chr, cmap))
+    if missing:
+        raise ValueError(f"Missing characters: {ascii(sorted(missing))}")
     fb.setupGlyphOrder(list(glyphs))
     fb.setupCharacterMap(cmap)
     fb.setupGlyf(glyphs)
@@ -109,10 +130,11 @@ def build():
     font.flavor = "woff2"
     web = OUT / "VydnoPilot-Regular.woff2"
     font.save(web)
+    build_inventory(web)
     template = Path(__file__).with_name("specimen.html")
     page = template.read_text(encoding="utf-8")
     page = page.replace("@FONT@", b64encode(web.read_bytes()).decode())
-    page = page.replace("@CHARS@", "".join(map(chr, sorted(cmap))))
+    page = page.replace('"@CHARS@"', json.dumps("".join(map(chr, sorted(cmap))), ensure_ascii=False))
     page = page.replace("@VERSION@", VERSION)
     references = [dict(name=f["name"], file=f["file"]) for f in build_catalog() if f["file"] != web.name]
     page = page.replace("@REFERENCES@", json.dumps(references))

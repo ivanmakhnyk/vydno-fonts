@@ -2,17 +2,22 @@
 
 Vydno is a typeface for interfaces and games. It explores two questions. Can a player read a changing score at a glance? Can OCR and vision models recover that same score from a screenshot? We evaluate these goals separately.
 
-**[Try the font playground](https://ivanmakhnyk.github.io/vydno-fonts/)** · [Download TTF](https://ivanmakhnyk.github.io/vydno-fonts/VydnoPilot-Regular.ttf) · [Download WOFF2](https://ivanmakhnyk.github.io/vydno-fonts/VydnoPilot-Regular.woff2)
+**[Try the font playground](https://ivanmakhnyk.github.io/vydno-fonts/)** · [Browse glyphs](https://ivanmakhnyk.github.io/vydno-fonts/glyphs.html) · [Download TTF](https://ivanmakhnyk.github.io/vydno-fonts/VydnoPilot-Regular.ttf) · [Download WOFF2](https://ivanmakhnyk.github.io/vydno-fonts/VydnoPilot-Regular.woff2)
 
-## Try Vydno Pilot 0.001
+## Try Vydno Pilot 0.010
 
-Pilot Regular is the first prototype. It covers 48 characters including the space, all ten digits, and selected Latin and Ukrainian Cyrillic letters. Use it for numbers and short labels. Keep a fallback font for longer text.
+Pilot Regular covers 268 Unicode code points. It includes all uppercase and lowercase letters in the Ukrainian, English, and Polish alphabets, the 95 printable ASCII characters, and selected punctuation, currencies, math symbols, and arrows.
+
+[Check your text](https://ivanmakhnyk.github.io/vydno-fonts/glyphs.html) for missing characters, filter by language, or look up a code point such as `U+0407`. The catalog lists precomposed letters. Use NFC text for accented characters and keep a fallback font for characters outside this set.
 
 | Try this | Sample | What to look for |
 | --- | --- | --- |
 | Countdown | `01:00` → `00:59` | All digits have the same width, so the timer stays in place. |
 | Game HUD | `HP 87/100` | Check whether the slash stays visible at small sizes. |
 | Look-alikes | `0Oo 1Ilі 8B` | Compare the dotted zero, capital O, and lowercase o. |
+| Letter pairs | `АаБбВвГгДдЖжЗзІі` | Compare upper- and lowercase strokes without switching fonts. |
+| Polish | `Zażółć gęślą jaźń` | Check accents and ogoneks. |
+| Symbols | `₴ € $ £ № × ÷ ± ≠ ≤ ≥ ↔ →` | Check operators and arrows at small sizes. |
 | Ukrainian labels | `Видно  Час  Рахунок` | See the Cyrillic outlines at interface sizes. |
 
 The [playground](https://ivanmakhnyk.github.io/vydno-fonts/) shows Roboto directly below Vydno as a reference for UI text. Compare compact labels with Roboto Condensed and fixed-width text with Roboto Mono or IBM Plex Mono. Inter and PT Sans are also available.

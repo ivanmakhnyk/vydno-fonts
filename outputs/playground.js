@@ -9,6 +9,11 @@ const presets = {
   Timer: "01:18 / 23:59",
   HUD: "HP 87/100  +250",
   Cyrillic: "Видно  Час  Рахунок",
+  Ukrainian: "Їжак і ґедзь. Єдність, щастя й любов.",
+  Polish: "Zażółć gęślą jaźń. Źródło światła.",
+  English: "Sphinx of black quartz, judge my vow.",
+  Symbols: "₴ € $ £ № × ÷ ± ≠ ≤ ≥ ↔ →",
+  "Letter pairs": "АаБбВвГгДдЖжЗзІі",
   Mixed: "Vydno  Видно  2026"
 };
 const rows = [];
@@ -91,7 +96,7 @@ function applyFace(row) {
   updateStatus(row);
   if (!row.faces.has(key)) {
     const family = "Sample" + row.index + "_" + row.faces.size;
-    const resource = new FontFace(family, 'url("' + key + '")', {
+    const resource = new FontFace(family, 'url("' + key + (font.vydno ? "?v=10" : "") + '")', {
       weight: face.variable ? "400 700" : (bold && !row.synthetic ? "700" : "400"),
       style: italic && !row.synthetic ? "italic" : "normal"
     });
@@ -262,3 +267,8 @@ sample.oninput = updateText;
 for (const id of ["size", "tracking", "guides"]) byId(id).oninput = updateStyle;
 byId("reset").onclick = reset;
 reset();
+const initial = new URLSearchParams(location.search).get("text");
+if (initial) {
+  sample.value = initial.slice(0, sample.maxLength);
+  updateText();
+}

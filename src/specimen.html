@@ -73,14 +73,15 @@ footer{padding:24px 0 40px;color:#535862}
 </style>
 <header>
   <div class="brand"><i class="mark"></i> Vydno</div>
+  <a href="./glyphs.html">Glyphs</a>
   <span class="tag">Pilot &nbsp; / &nbsp; v@VERSION@</span>
 </header>
 <main>
 <section class="top">
   <div class="lead">
-    <span class="tag">01 &nbsp; / &nbsp; First prototype</span>
+    <span class="tag">01 &nbsp; / &nbsp; Language specimen</span>
     <h1>Vydno</h1>
-    <p class="intro">A typeface for interfaces and games. This pilot explores digits, look-alike characters, and short labels.</p>
+    <p class="intro">A typeface for interfaces and games. Try Ukrainian, English, Polish, and tabular digits.</p>
   </div>
   <div class="diagram">
     <div class="char" id="char" aria-live="polite">0</div>
@@ -130,7 +131,7 @@ new FontFace("Reference",'local("Segoe UI")').load().then(face=>{
   document.fonts.add(face);
   $("refLabel").textContent=$("refName").textContent="Segoe UI";
 }).catch(()=>{}); // Fall back to the local sans-serif stack.
-const chars="@CHARS@", ordered=[...new Set("0123456789OoІIlіiї"+chars.trim())];
+const chars="@CHARS@", ordered=[...new Set("0123456789OoІIlіiї"+chars.replace(/\s/g,""))];
 let position=0;
 function show(delta){
   position=(position+delta+ordered.length)%ordered.length;
@@ -142,8 +143,8 @@ function show(delta){
 $("prev").onclick=()=>show(-1);
 $("next").onclick=()=>show(1);
 show(0);
-$("count").textContent=ordered.length+" visible characters + space";
-const examples={"Digits":"0123456789","Look-alikes":"0Oo 1Ilі 8B","Cyrillic":"Видно  Час  Рахунок","Timer":"01:18 / 23:59","Game":"HP 87/100  +250","All characters":chars.trim()};
+$("count").textContent=ordered.length+" visible characters + "+(chars.length-ordered.length)+" spaces";
+const examples={"Digits":"0123456789","Look-alikes":"0Oo 1Ilі 8B","Cyrillic":"Видно  Час  Рахунок","Letter pairs":"АаБбВвГгДдЖжЗзІі","Timer":"01:18 / 23:59","Game":"HP 87/100  +250","Ukrainian":"Ґанок, їжак, єдність, щастя.","Polish":"Zażółć gęślą jaźń.","English":"Sphinx of black quartz, judge my vow.","All characters":chars.trim()};
 const buttons=[];
 const references = @REFERENCES@;
 for (const [i, font] of references.entries()) {
