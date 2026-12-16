@@ -2,7 +2,7 @@
 
 [Project overview](../README.md) · [Full license](../OFL.txt) · [Official OFL FAQ](https://openfontlicense.org/ofl-faq/)
 
-The SIL Open Font License 1.1 covers Vydno's TTF and WOFF2 files, the font embedded in the specimen, and the source outlines in [outlines.py](../src/outlines.py), [letters.py](../src/letters.py), [cyrillic.py](../src/cyrillic.py), and [symbols.py](../src/symbols.py). Vydno has no Reserved Font Names.
+The SIL Open Font License 1.1 covers Vydno's TTF and WOFF2 files, the font embedded in the specimen, and the source outlines in [outlines.py](../src/outlines.py), [letters.py](../src/letters.py), [cyrillic.py](../src/cyrillic.py), [symbols.py](../src/symbols.py), [western.py](../src/western.py), [terminal.py](../src/terminal.py), [technical.py](../src/technical.py), [icons.py](../src/icons.py), and [operators.py](../src/operators.py). Vydno has no Reserved Font Names.
 
 | What you want to do | What to include |
 | --- | --- |

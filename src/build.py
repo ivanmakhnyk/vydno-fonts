@@ -8,6 +8,7 @@ import re
 import unicodedata
 
 from fontTools.fontBuilder import FontBuilder
+from fontTools.feaLib.builder import addOpenTypeFeaturesFromString
 from fontTools.ttLib import TTFont
 from fontTools.pens.areaPen import AreaPen
 from fontTools.pens.reverseContourPen import ReverseContourPen
@@ -17,12 +18,17 @@ from fontTools.svgLib.path import parse_path
 from outlines import GLYPHS, CAP, X_HEIGHT
 import cyrillic
 import symbols
+import western
+import terminal
+import technical
+import icons
 from charset import GROUPS, REPERTOIRE
+from operators import TOKENS, operator
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "outputs"
 FAMILY = "Vydno Pilot"
-VERSION = "0.010"
+VERSION = "0.011"
 
 
 def compile_outline(data):
@@ -106,6 +112,16 @@ def build():
     missing = REPERTOIRE - set(map(chr, cmap))
     if missing:
         raise ValueError(f"Missing characters: {ascii(sorted(missing))}")
+    rules = []
+    for token in TOKENS:
+        name = "op_" + "_".join(f"{ord(c):02X}" for c in token)
+        advance, contour = operator(token)
+        glyph = compile_outline(contour)
+        glyph.recalcBounds(glyphs)
+        glyphs[name] = glyph
+        metrics[name] = (advance, glyph.xMin)
+        sequence = " ".join(cmap[ord(c)] for c in token)
+        rules.append(f"sub {sequence} by {name};")
     fb.setupGlyphOrder(list(glyphs))
     fb.setupCharacterMap(cmap)
     fb.setupGlyf(glyphs)
@@ -123,6 +139,7 @@ def build():
                 sCapHeight=CAP, fsSelection=0x40, fsType=0)
     fb.setupPost()
     font = fb.font
+    addOpenTypeFeaturesFromString(font, "feature dlig { " + " ".join(rules) + " } dlig;")
     font.recalcTimestamp = False
     font["head"].created = font["head"].modified = 3880224000
     font["head"].fontRevision = float(VERSION)

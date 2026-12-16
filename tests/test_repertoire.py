@@ -2,6 +2,7 @@
 import json
 import sys
 import unittest
+import unicodedata
 from math import hypot
 from pathlib import Path
 from string import printable
@@ -70,6 +71,65 @@ class RepertoireChecks(unittest.TestCase):
                     self.assertGreater(font.getGlyphID(name), 0)
                     self.assertEqual(bool(font["glyf"][name].numberOfContours),
                                      not chr(code).isspace(), name)
+
+    def test_extensions(self):
+        for start, end in [(0xA0, 0x180), (0x2500, 0x25A0)]:
+            self.assertFalse(set(map(chr, range(start, end))) - REPERTOIRE)
+        symbols = "ẞẀẂẄỲ▲▼◀▶●○◉◎◆◇★☆✓✕⚙⚡⏻⌂⌘⌥⇧⌫⏎⎋⇥♔♕♖♗♘♙♚♛♜♝♞♟"
+        symbols += "∑∏∫∮∞√∛∜∀∃∄∈∉⊂⊃⊆⊇∧∨¬⊕⊗≈≡≠αβγδεθλμπσφω"
+        self.assertFalse(set(symbols) - REPERTOIRE)
+
+    def test_grid(self):
+        face = ImageFont.truetype(str(PILOT), 1000)
+        for ch in GROUPS["Box drawing"] + GROUPS["Block elements"]:
+            self.assertEqual(face.getlength(ch), 614, ch)
+
+        def cell(ch):
+            image = Image.new("L", (614, 1150))
+            ImageDraw.Draw(image).text((0, 900), ch, font=face, anchor="ls", fill=255)
+            return image
+
+        self.assertEqual(cell("█").getextrema(), (255, 255))
+        for corner, horizontal, vertical in [("┌", "─", "│"), ("┏", "━", "┃"), ("╔", "═", "║")]:
+            right = cell(corner).crop((613, 0, 614, 1150))
+            bottom = cell(corner).crop((0, 1149, 614, 1150))
+            self.assertIsNotNone(right.getbbox())
+            self.assertIsNotNone(bottom.getbbox())
+            self.assertEqual(right, cell(horizontal).crop((0, 0, 1, 1150)))
+            self.assertEqual(bottom, cell(vertical).crop((0, 0, 614, 1)))
+
+    def test_operator_ligatures(self):
+        tokens = "!= == === !== <= >= => -> <- <-> :: ++ -- && || ?? ?. ** // /* */".split()
+        for file in (PILOT, PILOT.with_suffix(".woff2")):
+            with TTFont(file) as font:
+                cmap = font.getBestCmap()
+                widths = font["hmtx"]
+                table = font["GSUB"].table
+                features = {r.FeatureTag: r.Feature for r in table.FeatureList.FeatureRecord}
+                self.assertEqual(set(features), {"dlig"})
+                rules = {}
+                for index in features["dlig"].LookupListIndex:
+                    for sub in table.LookupList.Lookup[index].SubTable:
+                        for first, forms in sub.ligatures.items():
+                            for form in forms:
+                                rules[(first, *form.Component)] = form.LigGlyph
+                for token in tokens:
+                    parts = tuple(cmap[ord(ch)] for ch in token)
+                    self.assertEqual(widths[rules[parts]][0], sum(widths[g][0] for g in parts))
+
+    def test_latin_strokes(self):
+        face = ImageFont.truetype(str(PILOT), 1000)
+        probes = {ch: (x, y, slope) for chars, x, y, slope in PROBES for ch in chars}
+        for ch in REPERTOIRE - LETTERS:
+            parts = unicodedata.normalize("NFD", ch)
+            if len(parts) != 2 or parts[0] not in probes:
+                continue
+            x, y, slope = probes[parts[0]]
+            if parts[0] in "ij" and ch != "į":
+                x += 60
+            with self.subTest(letter=ascii(ch)):
+                self.assertAlmostEqual(measure(face, ch, x, y, slope),
+                                       114 if ch.isupper() else 109, delta=13)
 
     def test_inventory(self):
         js = (ROOT / "outputs/glyph-data.js").read_text(encoding="utf-8")

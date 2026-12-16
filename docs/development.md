@@ -21,6 +21,10 @@ The build writes the Pilot TTF and WOFF2, copies the license, embeds the WOFF2 i
 | --- | --- |
 | [src/outlines.py](../src/outlines.py) | Character mapping, advances, and outlines |
 | [src/letters.py](../src/letters.py), [src/cyrillic.py](../src/cyrillic.py), [src/symbols.py](../src/symbols.py) | Additional outlines, shared geometry, and diacritics |
+| [western.py](../src/western.py) | Latin letter construction and accents |
+| [terminal.py](../src/terminal.py) | Box drawing and block geometry |
+| [technical.py](../src/technical.py), [icons.py](../src/icons.py) | Math, Greek variables, keyboard, UI, and games |
+| [operators.py](../src/operators.py) | Optional operator glyphs for the OpenType `dlig` feature |
 | [src/charset.py](../src/charset.py) | Required release characters by group |
 | [tests/test_repertoire.py](../tests/test_repertoire.py) | Alphabet coverage, catalog, and stroke checks |
 | [outputs/glyphs.html](../outputs/glyphs.html), [glyphs.js](../outputs/glyphs.js), [glyphs.css](../outputs/glyphs.css) | Searchable Unicode inventory |
@@ -42,9 +46,11 @@ Tests check character coverage, bounds, metrics, licensing, TTF and WOFF2 consis
 
 ## Coverage and weight
 
-Version 0.010 maps 268 code points to 247 glyphs including the missing-glyph placeholder. Several code points share a glyph. Spaces have nonzero advances and no visible outline. The Ukrainian, English, and Polish sets contain 66, 52, and 64 precomposed letters, respectively, with 136 distinct letters across the sets.
+Version 0.011 maps 798 code points to 775 encoded glyphs. The font has 797 glyphs including 21 discretionary ligatures and the missing-glyph placeholder. Several code points share a glyph. Spaces have nonzero advances and no visible outline. The Ukrainian, English, and Polish sets contain 66, 52, and 64 precomposed letters, respectively, with 136 distinct letters across the sets.
 
-The stroke test rasterizes at 1,000 pixels per em, then measures a scanline through a representative stroke of every letter. Probe coordinates avoid joins and terminals. The test corrects diagonal widths by slope. The targets are 114 units for capitals and 109 for lowercase letters with a 13-unit tolerance. Review the probe location whenever the skeleton changes. This test catches weight regressions at sampled positions. It cannot assess optical balance or readability by itself.
+The stroke test rasterizes at 1,000 pixels per em, then measures a scanline through a representative stroke of each letter in those three alphabets. Latin letters with a canonical base and accent reuse the base probes. Probe coordinates avoid joins and terminals. The test corrects diagonal widths by slope. The targets are 114 units for capitals and 109 for lowercase letters with a 13-unit tolerance. Review the probe location whenever the skeleton changes. This test catches weight regressions at sampled positions. It cannot assess optical balance or readability by itself.
+
+Grid tests compare edge pixels at 1,000 ppem for light, heavy, and double joins in a 614 × 1,150 cell. The operator tests check the substitution table and advances in both font formats. Try the Operators preset with Code ligatures on and off at zero tracking. Greek letters are intended for variables. The font has no OpenType MATH table or full Greek orthography.
 
 ## Add a typeface
 
@@ -67,6 +73,7 @@ Check the [live playground](https://ivanmakhnyk.github.io/vydno-fonts/) after th
 | 0.001 · complete | Digits and short labels | Build, specimen, and baseline OCR results |
 | 0.002 · prototype | Eleven additional Cyrillic letters | Check letter pairs, stem weights, and fallback |
 | 0.010 · complete | Ukrainian, English, Polish, printable ASCII, and symbols | Coverage and stroke checks, glyph inventory, and browser previews |
+| 0.011 · complete | Extended Latin, grid cells, icons, formulas, and optional code ligatures | Check stroke weights, joins, substitutions, and presets |
 | Next | Colon, zero, and spacing around digits | Compare with 0.001 on timers and previously unseen values |
 | Ukrainian UI | Review spacing and punctuation in context | Check buttons, settings, and notifications for font fallback |
 | Latin | Review Polish accents and mixed-script identifiers | Test words and codes separately and group errors by character pair |

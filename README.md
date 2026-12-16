@@ -4,9 +4,9 @@ Vydno is a typeface for interfaces and games. It explores two questions. Can a p
 
 **[Try the font playground](https://ivanmakhnyk.github.io/vydno-fonts/)** · [Browse glyphs](https://ivanmakhnyk.github.io/vydno-fonts/glyphs.html) · [Download TTF](https://ivanmakhnyk.github.io/vydno-fonts/VydnoPilot-Regular.ttf) · [Download WOFF2](https://ivanmakhnyk.github.io/vydno-fonts/VydnoPilot-Regular.woff2)
 
-## Try Vydno Pilot 0.010
+## Try Vydno Pilot 0.011
 
-Pilot Regular covers 268 Unicode code points. It includes all uppercase and lowercase letters in the Ukrainian, English, and Polish alphabets, the 95 printable ASCII characters, and selected punctuation, currencies, math symbols, and arrows.
+Pilot Regular covers 798 Unicode code points. It includes Ukrainian, English, Polish, printable ASCII, all of Latin-1 Supplement and Latin Extended-A, and additional letters such as ẞ. The complete Box Drawing and Block Elements ranges sit alongside selected interface icons, keyboard symbols, game pieces, and mathematical notation.
 
 [Check your text](https://ivanmakhnyk.github.io/vydno-fonts/glyphs.html) for missing characters, filter by language, or look up a code point such as `U+0407`. The catalog lists precomposed letters. Use NFC text for accented characters and keep a fallback font for characters outside this set.
 
@@ -18,9 +18,16 @@ Pilot Regular covers 268 Unicode code points. It includes all uppercase and lowe
 | Letter pairs | `АаБбВвГгДдЖжЗзІі` | Compare upper- and lowercase strokes without switching fonts. |
 | Polish | `Zażółć gęślą jaźń` | Check accents and ogoneks. |
 | Symbols | `₴ € $ £ № × ÷ ± ≠ ≤ ≥ ↔ →` | Check operators and arrows at small sizes. |
+| Western Latin | `Straße, cœur, smørrebrød, Þingvellir` | Compare strokes and accents across languages. |
+| Keyboard and games | `⌘ ⇧ ⏎ ⚙ ⚡ ♞ ♕ ♥` | Check silhouettes at icon size. |
+| Math | `∑ ∫ ∮ √ ∞ π x² + y₂` | Check indices and Greek variables in plain text. |
 | Ukrainian labels | `Видно  Час  Рахунок` | See the Cyrillic outlines at interface sizes. |
 
 The [playground](https://ivanmakhnyk.github.io/vydno-fonts/) shows Roboto directly below Vydno as a reference for UI text. Compare compact labels with Roboto Condensed and fixed-width text with Roboto Mono or IBM Plex Mono. Inter and PT Sans are also available.
+
+Select **Operators** and toggle **Code ligatures** to compare 21 operator sequences such as `!=`, `===`, and `<->`. These optional forms preserve the original text and width. On the web, enable them with `font-variant-ligatures: discretionary-ligatures`.
+
+For joined frames like `╔═╦═╗`, use zero letter spacing and a line height of 1.15. Box and block characters share the width of the digits. Ordinary text remains proportional.
 
 Drag the grip on a row or in the font list to reorder it. With a grip focused, use the up and down arrow keys. Reset restores the default order and settings.
 

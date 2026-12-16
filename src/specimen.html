@@ -144,7 +144,7 @@ $("prev").onclick=()=>show(-1);
 $("next").onclick=()=>show(1);
 show(0);
 $("count").textContent=ordered.length+" visible characters + "+(chars.length-ordered.length)+" spaces";
-const examples={"Digits":"0123456789","Look-alikes":"0Oo 1Ilі 8B","Cyrillic":"Видно  Час  Рахунок","Letter pairs":"АаБбВвГгДдЖжЗзІі","Timer":"01:18 / 23:59","Game":"HP 87/100  +250","Ukrainian":"Ґанок, їжак, єдність, щастя.","Polish":"Zażółć gęślą jaźń.","English":"Sphinx of black quartz, judge my vow.","All characters":chars.trim()};
+const examples={"Digits":"0123456789","Look-alikes":"0Oo 1Ilі 8B","Cyrillic":"Видно  Час  Рахунок","Letter pairs":"АаБбВвГгДдЖжЗзІі","Timer":"01:18 / 23:59","Game":"HP 87/100  +250","Ukrainian":"Ґанок, їжак, єдність, щастя.","Polish":"Zażółć gęślą jaźń.","English":"Sphinx of black quartz, judge my vow.","Western":"Æsir, Straße, cœur, smørrebrød, Þingvellir, ação","Math":"∀x ∈ A  ∑ ∏ ∫ ∮ √ ∛ ∜ ∞ α β π σ x² + y₂","Keyboard":"⌘ ⌥ ⇧ ⌫ ⏎ ⎋ ⇥ ⇤ ⇪ ␣","Interface":"▲ ▼ ◀ ▶ ● ◉ ◎ ◆ ★ ✓ ✕ ⚙ ⚡ ⏻ ⌂","Games":"♔♕♖♗♘♙ ♚♛♜♝♞♟ ♥♦♣♠","Boxes":"┌─┬─┐ ╔═╦═╗ ░▒▓█ ▏▎▍▌▋▊▉","Operators":"!= == === !== <= >= => -> <- <-> :: ++ -- && || ?? ?. ** // /* */","All characters":chars.trim()};
 const buttons=[];
 const references = @REFERENCES@;
 for (const [i, font] of references.entries()) {
