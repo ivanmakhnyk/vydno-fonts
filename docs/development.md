@@ -34,7 +34,7 @@ Tests check character coverage, bounds, metrics, licensing, TTF and WOFF2 consis
 1. Run the build and tests above. Review changes in `outputs/` and commit rebuilt files with their sources.
 2. Open `outputs/index.html` in a browser. Try the timer and Cyrillic samples, switch backgrounds, and check the smallest size. Type `Hello!` to see the Pilot fallback warning. Confirm that Reset restores all fonts.
 3. Open `outputs/Vydno.html` offline and start the timer. The digit positions should stay fixed as values change.
-4. For changes to digits or spacing, follow the [Windows OCR procedure](ocr.md). Compare `work/ocr.csv` with the [saved baseline](ocr-0.001.csv). Keep the original data for regression checks.
+4. For changes to digits or spacing, follow the [Windows OCR procedure](ocr.md). Compare `work/ocr.csv` with the [original baseline](ocr-0.001.csv) and [Roboto reference](ocr-roboto-0.001.csv). Keep both files for regression checks.
 
 ## Add a typeface
 
