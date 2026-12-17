@@ -1,0 +1,769 @@
+engine,font,group,px,effect,expected,read,exact,edits,accepted,adjusted_edits
+paddle,Vydno Pilot Regular,ukr,12,clean,Їжак і ґедзь,Їжак і ґедзь,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,12,small,Їжак і ґедзь,Їжак і гедзь,0,1,1,0
+paddle,Vydno Pilot Regular,ukr,12,blur,Їжак і ґедзь,Їжак і ґедзь,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,12,dark,Їжак і ґедзь,Їжак і ґедзь,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,12,clean,Єдність України,Єдність України,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,12,small,Єдність України,Єдність України,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,12,blur,Єдність України,Єдність Украіни,0,1,0,1
+paddle,Vydno Pilot Regular,ukr,12,dark,Єдність України,Єдність України,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,12,clean,Київ і Львів,Київ і Львів,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,12,small,Київ і Львів,Киів і Львів,0,1,0,1
+paddle,Vydno Pilot Regular,ukr,12,blur,Київ і Львів,Київ і Львів,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,12,dark,Київ і Львів,Київ і Львів,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,12,clean,Ще одна спроба,Ще  одна спроба,0,1,0,1
+paddle,Vydno Pilot Regular,ukr,12,small,Ще одна спроба,Ще одна спроба,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,12,blur,Ще одна спроба,Ще одна спроба,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,12,dark,Ще одна спроба,Ще одна спроба,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,12,clean,Зберегти зміни,Зберегти зміни,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,12,small,Зберегти зміни,Зберегти зміни,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,12,blur,Зберегти зміни,Зберегти зміни,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,12,dark,Зберегти зміни,Зберегти зміни,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,12,clean,Ігровий рахунок,Ігровий рахунок,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,12,small,Ігровий рахунок,1гровий рахунок,0,1,0,1
+paddle,Vydno Pilot Regular,ukr,12,blur,Ігровий рахунок,Ігровий рахунок,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,12,dark,Ігровий рахунок,Їгровий рахунок,0,1,0,1
+paddle,Vydno Pilot Regular,ukr,12,clean,Ґанок,Ґанок,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,12,small,Ґанок,Ґанок,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,12,blur,Ґанок,Ґанок,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,12,dark,Ґанок,Ґанок,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,12,clean,Ганок,Ганок,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,12,small,Ганок,Ганок,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,12,blur,Ганок,Ганок,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,12,dark,Ганок,Ганок,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,12,clean,ґрати,ґрати,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,12,small,ґрати,ґрати,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,12,blur,ґрати,ґрати,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,12,dark,ґрати,ґрати,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,12,clean,грати,грати,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,12,small,грати,рпати,0,2,0,2
+paddle,Vydno Pilot Regular,ukr,12,blur,грати,гпати,0,1,0,1
+paddle,Vydno Pilot Regular,ukr,12,dark,грати,грати,1,0,1,0
+paddle,Vydno Pilot Regular,eng,12,clean,Little,Little,1,0,1,0
+paddle,Vydno Pilot Regular,eng,12,small,Little,Little,1,0,1,0
+paddle,Vydno Pilot Regular,eng,12,blur,Little,Little,1,0,1,0
+paddle,Vydno Pilot Regular,eng,12,dark,Little,Little,1,0,1,0
+paddle,Vydno Pilot Regular,eng,12,clean,Library,Library,1,0,1,0
+paddle,Vydno Pilot Regular,eng,12,small,Library,Library,1,0,1,0
+paddle,Vydno Pilot Regular,eng,12,blur,Library,Library,1,0,1,0
+paddle,Vydno Pilot Regular,eng,12,dark,Library,Library,1,0,1,0
+paddle,Vydno Pilot Regular,eng,12,clean,Clock,clock,0,1,0,1
+paddle,Vydno Pilot Regular,eng,12,small,Clock,Clock,1,0,1,0
+paddle,Vydno Pilot Regular,eng,12,blur,Clock,Clock,1,0,1,0
+paddle,Vydno Pilot Regular,eng,12,dark,Clock,clock,0,1,0,1
+paddle,Vydno Pilot Regular,eng,12,clean,Full,Full,1,0,1,0
+paddle,Vydno Pilot Regular,eng,12,small,Full,Full,1,0,1,0
+paddle,Vydno Pilot Regular,eng,12,blur,Full,Full,1,0,1,0
+paddle,Vydno Pilot Regular,eng,12,dark,Full,Full,1,0,1,0
+paddle,Vydno Pilot Regular,eng,12,clean,Classic,Classic,1,0,1,0
+paddle,Vydno Pilot Regular,eng,12,small,Classic,Classic,1,0,1,0
+paddle,Vydno Pilot Regular,eng,12,blur,Classic,Classic,1,0,1,0
+paddle,Vydno Pilot Regular,eng,12,dark,Classic,Classic,1,0,1,0
+paddle,Vydno Pilot Regular,eng,12,clean,Clear,Clear,1,0,1,0
+paddle,Vydno Pilot Regular,eng,12,small,Clear,Clear,1,0,1,0
+paddle,Vydno Pilot Regular,eng,12,blur,Clear,Clear,1,0,1,0
+paddle,Vydno Pilot Regular,eng,12,dark,Clear,Clear,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,16,clean,Їжак і ґедзь,Їжак і ґедзь,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,16,small,Їжак і ґедзь,Їжак і ґедзь,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,16,blur,Їжак і ґедзь,Їжак і ґедзь,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,16,dark,Їжак і ґедзь,Їжак і ґедзь,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,16,clean,Єдність України,Єдність України,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,16,small,Єдність України,Єдність України,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,16,blur,Єдність України,Єдність України,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,16,dark,Єдність України,Єдність України,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,16,clean,Київ і Львів,Київ і Львів,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,16,small,Київ і Львів,Київ і Львів,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,16,blur,Київ і Львів,Київ і Львів,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,16,dark,Київ і Львів,Київ і Львів,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,16,clean,Ще одна спроба,Ще одна спроба,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,16,small,Ще одна спроба,Ще одна спроба,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,16,blur,Ще одна спроба,Ще одна спроба,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,16,dark,Ще одна спроба,Ще одна спроба,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,16,clean,Зберегти зміни,Зберегти зміни,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,16,small,Зберегти зміни,Зберегти зміни,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,16,blur,Зберегти зміни,Зберегти зміни,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,16,dark,Зберегти зміни,Зберегти зміни,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,16,clean,Ігровий рахунок,Ігровий рахунок,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,16,small,Ігровий рахунок,Їгровий рахунок,0,1,0,1
+paddle,Vydno Pilot Regular,ukr,16,blur,Ігровий рахунок,Ігровий рахунок,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,16,dark,Ігровий рахунок,Ігровий рахунок,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,16,clean,Ґанок,Ґанок,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,16,small,Ґанок,Ґанок,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,16,blur,Ґанок,Ґанок,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,16,dark,Ґанок,Ґанок,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,16,clean,Ганок,Ганок,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,16,small,Ганок,Ганок,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,16,blur,Ганок,Ганок,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,16,dark,Ганок,Ганок,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,16,clean,ґрати,ґрати,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,16,small,ґрати,ґрати,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,16,blur,ґрати,ґрати,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,16,dark,ґрати,ґрати,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,16,clean,грати,грати,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,16,small,грати,грати,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,16,blur,грати,гпати,0,1,0,1
+paddle,Vydno Pilot Regular,ukr,16,dark,грати,грати,1,0,1,0
+paddle,Vydno Pilot Regular,eng,16,clean,Little,Little,1,0,1,0
+paddle,Vydno Pilot Regular,eng,16,small,Little,Little,1,0,1,0
+paddle,Vydno Pilot Regular,eng,16,blur,Little,Little,1,0,1,0
+paddle,Vydno Pilot Regular,eng,16,dark,Little,Little,1,0,1,0
+paddle,Vydno Pilot Regular,eng,16,clean,Library,Library,1,0,1,0
+paddle,Vydno Pilot Regular,eng,16,small,Library,Library,1,0,1,0
+paddle,Vydno Pilot Regular,eng,16,blur,Library,Library,1,0,1,0
+paddle,Vydno Pilot Regular,eng,16,dark,Library,Library,1,0,1,0
+paddle,Vydno Pilot Regular,eng,16,clean,Clock,Clock,1,0,1,0
+paddle,Vydno Pilot Regular,eng,16,small,Clock,Clock,1,0,1,0
+paddle,Vydno Pilot Regular,eng,16,blur,Clock,Clock,1,0,1,0
+paddle,Vydno Pilot Regular,eng,16,dark,Clock,Clock,1,0,1,0
+paddle,Vydno Pilot Regular,eng,16,clean,Full,Full,1,0,1,0
+paddle,Vydno Pilot Regular,eng,16,small,Full,Full,1,0,1,0
+paddle,Vydno Pilot Regular,eng,16,blur,Full,Full,1,0,1,0
+paddle,Vydno Pilot Regular,eng,16,dark,Full,Full,1,0,1,0
+paddle,Vydno Pilot Regular,eng,16,clean,Classic,Classic,1,0,1,0
+paddle,Vydno Pilot Regular,eng,16,small,Classic,Classic,1,0,1,0
+paddle,Vydno Pilot Regular,eng,16,blur,Classic,Classic,1,0,1,0
+paddle,Vydno Pilot Regular,eng,16,dark,Classic,Classic,1,0,1,0
+paddle,Vydno Pilot Regular,eng,16,clean,Clear,Clear,1,0,1,0
+paddle,Vydno Pilot Regular,eng,16,small,Clear,Clear,1,0,1,0
+paddle,Vydno Pilot Regular,eng,16,blur,Clear,Clear,1,0,1,0
+paddle,Vydno Pilot Regular,eng,16,dark,Clear,Clear,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,20,clean,Їжак і ґедзь,Їжак і ґедзь,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,20,small,Їжак і ґедзь,Їжак і ґедзь,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,20,blur,Їжак і ґедзь,Їжак і ґедзь,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,20,dark,Їжак і ґедзь,Їжак і ґедзь,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,20,clean,Єдність України,Єдність України,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,20,small,Єдність України,Єдність України,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,20,blur,Єдність України,Єдність України,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,20,dark,Єдність України,Єдність України,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,20,clean,Київ і Львів,Київ і Львів,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,20,small,Київ і Львів,Київ і Львів,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,20,blur,Київ і Львів,Київ і Львів,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,20,dark,Київ і Львів,Київ і Львів,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,20,clean,Ще одна спроба,Ще одна спроба,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,20,small,Ще одна спроба,Ще одна спроба,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,20,blur,Ще одна спроба,Ще одна спроба,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,20,dark,Ще одна спроба,Ще одна спроба,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,20,clean,Зберегти зміни,Зберегти зміни,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,20,small,Зберегти зміни,Зберегти зміни,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,20,blur,Зберегти зміни,Зберегти зміни,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,20,dark,Зберегти зміни,Зберегти зміни,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,20,clean,Ігровий рахунок,Їгровий рахунок,0,1,0,1
+paddle,Vydno Pilot Regular,ukr,20,small,Ігровий рахунок,Їгровий рахунок,0,1,0,1
+paddle,Vydno Pilot Regular,ukr,20,blur,Ігровий рахунок,Ігровий рахунок,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,20,dark,Ігровий рахунок,Ігровий рахунок,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,20,clean,Ґанок,Ґанок,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,20,small,Ґанок,Ґанок,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,20,blur,Ґанок,Ґанок,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,20,dark,Ґанок,Ґанок,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,20,clean,Ганок,Ганок,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,20,small,Ганок,Ганок,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,20,blur,Ганок,Ганок,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,20,dark,Ганок,Ганок,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,20,clean,ґрати,ґрати,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,20,small,ґрати,ґрати,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,20,blur,ґрати,ґрати,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,20,dark,ґрати,ґрати,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,20,clean,грати,рпати,0,2,0,2
+paddle,Vydno Pilot Regular,ukr,20,small,грати,грати,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,20,blur,грати,рпати,0,2,0,2
+paddle,Vydno Pilot Regular,ukr,20,dark,грати,рпати,0,2,0,2
+paddle,Vydno Pilot Regular,eng,20,clean,Little,Little,1,0,1,0
+paddle,Vydno Pilot Regular,eng,20,small,Little,Little,1,0,1,0
+paddle,Vydno Pilot Regular,eng,20,blur,Little,Little,1,0,1,0
+paddle,Vydno Pilot Regular,eng,20,dark,Little,Little,1,0,1,0
+paddle,Vydno Pilot Regular,eng,20,clean,Library,Library,1,0,1,0
+paddle,Vydno Pilot Regular,eng,20,small,Library,Library,1,0,1,0
+paddle,Vydno Pilot Regular,eng,20,blur,Library,Library,1,0,1,0
+paddle,Vydno Pilot Regular,eng,20,dark,Library,Library,1,0,1,0
+paddle,Vydno Pilot Regular,eng,20,clean,Clock,Clock,1,0,1,0
+paddle,Vydno Pilot Regular,eng,20,small,Clock,Clock,1,0,1,0
+paddle,Vydno Pilot Regular,eng,20,blur,Clock,Clock,1,0,1,0
+paddle,Vydno Pilot Regular,eng,20,dark,Clock,Clock,1,0,1,0
+paddle,Vydno Pilot Regular,eng,20,clean,Full,Full,1,0,1,0
+paddle,Vydno Pilot Regular,eng,20,small,Full,Full,1,0,1,0
+paddle,Vydno Pilot Regular,eng,20,blur,Full,Full,1,0,1,0
+paddle,Vydno Pilot Regular,eng,20,dark,Full,Full,1,0,1,0
+paddle,Vydno Pilot Regular,eng,20,clean,Classic,Classic,1,0,1,0
+paddle,Vydno Pilot Regular,eng,20,small,Classic,Classic,1,0,1,0
+paddle,Vydno Pilot Regular,eng,20,blur,Classic,Classic,1,0,1,0
+paddle,Vydno Pilot Regular,eng,20,dark,Classic,Classic,1,0,1,0
+paddle,Vydno Pilot Regular,eng,20,clean,Clear,Clear,1,0,1,0
+paddle,Vydno Pilot Regular,eng,20,small,Clear,Clear,1,0,1,0
+paddle,Vydno Pilot Regular,eng,20,blur,Clear,Clear,1,0,1,0
+paddle,Vydno Pilot Regular,eng,20,dark,Clear,Clear,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,28,clean,Їжак і ґедзь,Їжак і ґедзь,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,28,small,Їжак і ґедзь,Їжак і ґедзь,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,28,blur,Їжак і ґедзь,Їжак і ґедзь,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,28,dark,Їжак і ґедзь,Їжак і ґедзь,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,28,clean,Єдність України,Єдність України,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,28,small,Єдність України,Єдність України,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,28,blur,Єдність України,Єдність України,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,28,dark,Єдність України,Єдність України,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,28,clean,Київ і Львів,Київ i Львів,0,1,0,1
+paddle,Vydno Pilot Regular,ukr,28,small,Київ і Львів,Київ і Львів,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,28,blur,Київ і Львів,Київ і Львів,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,28,dark,Київ і Львів,Київ i Львів,0,1,0,1
+paddle,Vydno Pilot Regular,ukr,28,clean,Ще одна спроба,Ще одна спроба,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,28,small,Ще одна спроба,Ще одна спроба,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,28,blur,Ще одна спроба,Ще одна спроба,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,28,dark,Ще одна спроба,Ще одна спроба,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,28,clean,Зберегти зміни,Зберегти зміни,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,28,small,Зберегти зміни,Зберегти зміни,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,28,blur,Зберегти зміни,Зберегти зміни,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,28,dark,Зберегти зміни,Зберегти зміни,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,28,clean,Ігровий рахунок,Ігровий рахунок,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,28,small,Ігровий рахунок,Ігровий рахунок,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,28,blur,Ігровий рахунок,Ігровий рахунок,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,28,dark,Ігровий рахунок,Ігровий рахунок,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,28,clean,Ґанок,Ґанок,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,28,small,Ґанок,Ґанок,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,28,blur,Ґанок,Ґанок,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,28,dark,Ґанок,Ґанок,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,28,clean,Ганок,Ганок,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,28,small,Ганок,Ганок,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,28,blur,Ганок,Ганок,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,28,dark,Ганок,Ганок,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,28,clean,ґрати,ґпати,0,1,0,1
+paddle,Vydno Pilot Regular,ukr,28,small,ґрати,ґрати,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,28,blur,ґрати,ґпати,0,1,0,1
+paddle,Vydno Pilot Regular,ukr,28,dark,ґрати,ґпати,0,1,0,1
+paddle,Vydno Pilot Regular,ukr,28,clean,грати,рпати,0,2,0,2
+paddle,Vydno Pilot Regular,ukr,28,small,грати,грати,1,0,1,0
+paddle,Vydno Pilot Regular,ukr,28,blur,грати,рпати,0,2,0,2
+paddle,Vydno Pilot Regular,ukr,28,dark,грати,рпати,0,2,0,2
+paddle,Vydno Pilot Regular,eng,28,clean,Little,Little,1,0,1,0
+paddle,Vydno Pilot Regular,eng,28,small,Little,Little,1,0,1,0
+paddle,Vydno Pilot Regular,eng,28,blur,Little,Little,1,0,1,0
+paddle,Vydno Pilot Regular,eng,28,dark,Little,Little,1,0,1,0
+paddle,Vydno Pilot Regular,eng,28,clean,Library,Library,1,0,1,0
+paddle,Vydno Pilot Regular,eng,28,small,Library,Library,1,0,1,0
+paddle,Vydno Pilot Regular,eng,28,blur,Library,Library,1,0,1,0
+paddle,Vydno Pilot Regular,eng,28,dark,Library,Library,1,0,1,0
+paddle,Vydno Pilot Regular,eng,28,clean,Clock,Clock,1,0,1,0
+paddle,Vydno Pilot Regular,eng,28,small,Clock,Clock,1,0,1,0
+paddle,Vydno Pilot Regular,eng,28,blur,Clock,Clock,1,0,1,0
+paddle,Vydno Pilot Regular,eng,28,dark,Clock,Clock,1,0,1,0
+paddle,Vydno Pilot Regular,eng,28,clean,Full,Full,1,0,1,0
+paddle,Vydno Pilot Regular,eng,28,small,Full,Full,1,0,1,0
+paddle,Vydno Pilot Regular,eng,28,blur,Full,Full,1,0,1,0
+paddle,Vydno Pilot Regular,eng,28,dark,Full,Full,1,0,1,0
+paddle,Vydno Pilot Regular,eng,28,clean,Classic,Classic,1,0,1,0
+paddle,Vydno Pilot Regular,eng,28,small,Classic,Classic,1,0,1,0
+paddle,Vydno Pilot Regular,eng,28,blur,Classic,Classic,1,0,1,0
+paddle,Vydno Pilot Regular,eng,28,dark,Classic,Classic,1,0,1,0
+paddle,Vydno Pilot Regular,eng,28,clean,Clear,Clear,1,0,1,0
+paddle,Vydno Pilot Regular,eng,28,small,Clear,Clear,1,0,1,0
+paddle,Vydno Pilot Regular,eng,28,blur,Clear,Clear,1,0,1,0
+paddle,Vydno Pilot Regular,eng,28,dark,Clear,Clear,1,0,1,0
+easy,Vydno Pilot Regular,ukr,12,clean,Їжак і ґедзь,іжак і ґедзь,0,1,0,1
+easy,Vydno Pilot Regular,ukr,12,small,Їжак і ґедзь,Ідак і гедзь,0,3,0,2
+easy,Vydno Pilot Regular,ukr,12,blur,Їжак і ґедзь,Іжак 1 гедзь,0,3,0,2
+easy,Vydno Pilot Regular,ukr,12,dark,Їжак і ґедзь,Іжак і ґедзь,0,1,0,1
+easy,Vydno Pilot Regular,ukr,12,clean,Єдність України,Єдність Украіни,0,1,0,1
+easy,Vydno Pilot Regular,ukr,12,small,Єдність України,Єдні ста Украіня,0,4,0,4
+easy,Vydno Pilot Regular,ukr,12,blur,Єдність України,Єдність   Украіни,0,3,0,3
+easy,Vydno Pilot Regular,ukr,12,dark,Єдність України,Єдність Украіни,0,1,0,1
+easy,Vydno Pilot Regular,ukr,12,clean,Київ і Львів,Киів і Львів,0,1,0,1
+easy,Vydno Pilot Regular,ukr,12,small,Київ і Львів,КиІв і Говів,0,3,0,3
+easy,Vydno Pilot Regular,ukr,12,blur,Київ і Львів,Кмів 1 Львів,0,3,0,3
+easy,Vydno Pilot Regular,ukr,12,dark,Київ і Львів,Киів і Львів,0,1,0,1
+easy,Vydno Pilot Regular,ukr,12,clean,Ще одна спроба,Ще одна спроба,1,0,1,0
+easy,Vydno Pilot Regular,ukr,12,small,Ще одна спроба,Ще сдна арім,0,6,0,6
+easy,Vydno Pilot Regular,ukr,12,blur,Ще одна спроба,Ще одна спроба,1,0,1,0
+easy,Vydno Pilot Regular,ukr,12,dark,Ще одна спроба,Ще одна спроба,1,0,1,0
+easy,Vydno Pilot Regular,ukr,12,clean,Зберегти зміни,зберегти зміни,0,1,0,1
+easy,Vydno Pilot Regular,ukr,12,small,Зберегти зміни,зберегти  Ііни,0,3,0,3
+easy,Vydno Pilot Regular,ukr,12,blur,Зберегти зміни,зберегти іміни,0,2,0,2
+easy,Vydno Pilot Regular,ukr,12,dark,Зберегти зміни,зберегти зміни,0,1,0,1
+easy,Vydno Pilot Regular,ukr,12,clean,Ігровий рахунок,Ігровий рахунок,1,0,1,0
+easy,Vydno Pilot Regular,ukr,12,small,Ігровий рахунок,Іголий   рахунак,0,5,0,5
+easy,Vydno Pilot Regular,ukr,12,blur,Ігровий рахунок,Іговий рахунок,0,1,0,1
+easy,Vydno Pilot Regular,ukr,12,dark,Ігровий рахунок,Ігровий рахунок,1,0,1,0
+easy,Vydno Pilot Regular,ukr,12,clean,Ґанок,Ґанок,1,0,1,0
+easy,Vydno Pilot Regular,ukr,12,small,Ґанок,Ґано,0,1,0,1
+easy,Vydno Pilot Regular,ukr,12,blur,Ґанок,Ґанон,0,1,0,1
+easy,Vydno Pilot Regular,ukr,12,dark,Ґанок,Ґанок,1,0,1,0
+easy,Vydno Pilot Regular,ukr,12,clean,Ганок,Ганок,1,0,1,0
+easy,Vydno Pilot Regular,ukr,12,small,Ганок,Ганон,0,1,0,1
+easy,Vydno Pilot Regular,ukr,12,blur,Ганок,Ганон,0,1,0,1
+easy,Vydno Pilot Regular,ukr,12,dark,Ганок,Ганок,1,0,1,0
+easy,Vydno Pilot Regular,ukr,12,clean,ґрати,ґрати,1,0,1,0
+easy,Vydno Pilot Regular,ukr,12,small,ґрати,Грати,0,1,0,1
+easy,Vydno Pilot Regular,ukr,12,blur,ґрати,грати,0,1,1,0
+easy,Vydno Pilot Regular,ukr,12,dark,ґрати,ґрати,1,0,1,0
+easy,Vydno Pilot Regular,ukr,12,clean,грати,грати,1,0,1,0
+easy,Vydno Pilot Regular,ukr,12,small,грати,гратн,0,1,0,1
+easy,Vydno Pilot Regular,ukr,12,blur,грати,грати,1,0,1,0
+easy,Vydno Pilot Regular,ukr,12,dark,грати,грати,1,0,1,0
+easy,Vydno Pilot Regular,eng,12,clean,Little,Little,1,0,1,0
+easy,Vydno Pilot Regular,eng,12,small,Little,Little,1,0,1,0
+easy,Vydno Pilot Regular,eng,12,blur,Little,Litde,0,2,0,2
+easy,Vydno Pilot Regular,eng,12,dark,Little,Little,1,0,1,0
+easy,Vydno Pilot Regular,eng,12,clean,Library,Library,1,0,1,0
+easy,Vydno Pilot Regular,eng,12,small,Library,Library,1,0,1,0
+easy,Vydno Pilot Regular,eng,12,blur,Library,Library,1,0,1,0
+easy,Vydno Pilot Regular,eng,12,dark,Library,Library,1,0,1,0
+easy,Vydno Pilot Regular,eng,12,clean,Clock,Clock,1,0,1,0
+easy,Vydno Pilot Regular,eng,12,small,Clock,dlock,0,1,0,1
+easy,Vydno Pilot Regular,eng,12,blur,Clock,clock,0,1,0,1
+easy,Vydno Pilot Regular,eng,12,dark,Clock,Clock,1,0,1,0
+easy,Vydno Pilot Regular,eng,12,clean,Full,Full,1,0,1,0
+easy,Vydno Pilot Regular,eng,12,small,Full,Full,1,0,1,0
+easy,Vydno Pilot Regular,eng,12,blur,Full,Full,1,0,1,0
+easy,Vydno Pilot Regular,eng,12,dark,Full,Full,1,0,1,0
+easy,Vydno Pilot Regular,eng,12,clean,Classic,Classic,1,0,1,0
+easy,Vydno Pilot Regular,eng,12,small,Classic,Clasc,0,2,0,2
+easy,Vydno Pilot Regular,eng,12,blur,Classic,classic,0,1,0,1
+easy,Vydno Pilot Regular,eng,12,dark,Classic,Classic,1,0,1,0
+easy,Vydno Pilot Regular,eng,12,clean,Clear,Clear,1,0,1,0
+easy,Vydno Pilot Regular,eng,12,small,Clear,dear,0,2,0,2
+easy,Vydno Pilot Regular,eng,12,blur,Clear,cllear,0,2,0,2
+easy,Vydno Pilot Regular,eng,12,dark,Clear,Clear,1,0,1,0
+easy,Vydno Pilot Regular,ukr,16,clean,Їжак і ґедзь,іжак і ґедзь,0,1,0,1
+easy,Vydno Pilot Regular,ukr,16,small,Їжак і ґедзь,Іжак 1 ґедзь,0,2,0,2
+easy,Vydno Pilot Regular,ukr,16,blur,Їжак і ґедзь,Іжак 1 ґедзь,0,2,0,2
+easy,Vydno Pilot Regular,ukr,16,dark,Їжак і ґедзь,Іжак і ґедзь,0,1,0,1
+easy,Vydno Pilot Regular,ukr,16,clean,Єдність України,Єдність Украіни,0,1,0,1
+easy,Vydno Pilot Regular,ukr,16,small,Єдність України,ЄднІсть Украінм,0,3,0,3
+easy,Vydno Pilot Regular,ukr,16,blur,Єдність України,Єдність Украіни,0,1,0,1
+easy,Vydno Pilot Regular,ukr,16,dark,Єдність України,Єдність Украіни,0,1,0,1
+easy,Vydno Pilot Regular,ukr,16,clean,Київ і Львів,Киів і Львів,0,1,0,1
+easy,Vydno Pilot Regular,ukr,16,small,Київ і Львів,Киів 1 Львв,0,3,0,3
+easy,Vydno Pilot Regular,ukr,16,blur,Київ і Львів,Кмів 1 Львів,0,3,0,3
+easy,Vydno Pilot Regular,ukr,16,dark,Київ і Львів,Киів і Львів,0,1,0,1
+easy,Vydno Pilot Regular,ukr,16,clean,Ще одна спроба,Ще одна спроба,1,0,1,0
+easy,Vydno Pilot Regular,ukr,16,small,Ще одна спроба,Ще одна спроба,1,0,1,0
+easy,Vydno Pilot Regular,ukr,16,blur,Ще одна спроба,Ще одна спроба,1,0,1,0
+easy,Vydno Pilot Regular,ukr,16,dark,Ще одна спроба,Ще одна спроба,1,0,1,0
+easy,Vydno Pilot Regular,ukr,16,clean,Зберегти зміни,Зберегти   зміни,0,2,0,2
+easy,Vydno Pilot Regular,ukr,16,small,Зберегти зміни,Зберегти   змінм,0,3,0,3
+easy,Vydno Pilot Regular,ukr,16,blur,Зберегти зміни,Зберегти   зміни,0,2,0,2
+easy,Vydno Pilot Regular,ukr,16,dark,Зберегти зміни,Зберегти   зміни,0,2,0,2
+easy,Vydno Pilot Regular,ukr,16,clean,Ігровий рахунок,Ігровий рахунок,1,0,1,0
+easy,Vydno Pilot Regular,ukr,16,small,Ігровий рахунок,Ігровий рахунок,1,0,1,0
+easy,Vydno Pilot Regular,ukr,16,blur,Ігровий рахунок,Ігровий рахунок,1,0,1,0
+easy,Vydno Pilot Regular,ukr,16,dark,Ігровий рахунок,Ігровий рахунок,1,0,1,0
+easy,Vydno Pilot Regular,ukr,16,clean,Ґанок,Ґанок,1,0,1,0
+easy,Vydno Pilot Regular,ukr,16,small,Ґанок,Ґанок,1,0,1,0
+easy,Vydno Pilot Regular,ukr,16,blur,Ґанок,Ґанок,1,0,1,0
+easy,Vydno Pilot Regular,ukr,16,dark,Ґанок,Ґанок,1,0,1,0
+easy,Vydno Pilot Regular,ukr,16,clean,Ганок,Ганок,1,0,1,0
+easy,Vydno Pilot Regular,ukr,16,small,Ганок,Ганак,0,1,0,1
+easy,Vydno Pilot Regular,ukr,16,blur,Ганок,Ганок,1,0,1,0
+easy,Vydno Pilot Regular,ukr,16,dark,Ганок,Ганок,1,0,1,0
+easy,Vydno Pilot Regular,ukr,16,clean,ґрати,ґрати,1,0,1,0
+easy,Vydno Pilot Regular,ukr,16,small,ґрати,ґрати,1,0,1,0
+easy,Vydno Pilot Regular,ukr,16,blur,ґрати,ґрати,1,0,1,0
+easy,Vydno Pilot Regular,ukr,16,dark,ґрати,рати,0,1,0,1
+easy,Vydno Pilot Regular,ukr,16,clean,грати,грати,1,0,1,0
+easy,Vydno Pilot Regular,ukr,16,small,грати,грати,1,0,1,0
+easy,Vydno Pilot Regular,ukr,16,blur,грати,грати,1,0,1,0
+easy,Vydno Pilot Regular,ukr,16,dark,грати,грати,1,0,1,0
+easy,Vydno Pilot Regular,eng,16,clean,Little,Little,1,0,1,0
+easy,Vydno Pilot Regular,eng,16,small,Little,Little,1,0,1,0
+easy,Vydno Pilot Regular,eng,16,blur,Little,Little,1,0,1,0
+easy,Vydno Pilot Regular,eng,16,dark,Little,Little,1,0,1,0
+easy,Vydno Pilot Regular,eng,16,clean,Library,Library,1,0,1,0
+easy,Vydno Pilot Regular,eng,16,small,Library,Library,1,0,1,0
+easy,Vydno Pilot Regular,eng,16,blur,Library,Library,1,0,1,0
+easy,Vydno Pilot Regular,eng,16,dark,Library,Library,1,0,1,0
+easy,Vydno Pilot Regular,eng,16,clean,Clock,Clock,1,0,1,0
+easy,Vydno Pilot Regular,eng,16,small,Clock,Clock,1,0,1,0
+easy,Vydno Pilot Regular,eng,16,blur,Clock,Clock,1,0,1,0
+easy,Vydno Pilot Regular,eng,16,dark,Clock,Clock,1,0,1,0
+easy,Vydno Pilot Regular,eng,16,clean,Full,Full,1,0,1,0
+easy,Vydno Pilot Regular,eng,16,small,Full,Full,1,0,1,0
+easy,Vydno Pilot Regular,eng,16,blur,Full,Full,1,0,1,0
+easy,Vydno Pilot Regular,eng,16,dark,Full,Full,1,0,1,0
+easy,Vydno Pilot Regular,eng,16,clean,Classic,Classic,1,0,1,0
+easy,Vydno Pilot Regular,eng,16,small,Classic,Classic,1,0,1,0
+easy,Vydno Pilot Regular,eng,16,blur,Classic,Classic,1,0,1,0
+easy,Vydno Pilot Regular,eng,16,dark,Classic,Classic,1,0,1,0
+easy,Vydno Pilot Regular,eng,16,clean,Clear,Clear,1,0,1,0
+easy,Vydno Pilot Regular,eng,16,small,Clear,Clear,1,0,1,0
+easy,Vydno Pilot Regular,eng,16,blur,Clear,Clear,1,0,1,0
+easy,Vydno Pilot Regular,eng,16,dark,Clear,Clear,1,0,1,0
+easy,Vydno Pilot Regular,ukr,20,clean,Їжак і ґедзь,іжак і ґедзь,0,1,0,1
+easy,Vydno Pilot Regular,ukr,20,small,Їжак і ґедзь,Іжак і ґедзь,0,1,0,1
+easy,Vydno Pilot Regular,ukr,20,blur,Їжак і ґедзь,Іжак і ґедзь,0,1,0,1
+easy,Vydno Pilot Regular,ukr,20,dark,Їжак і ґедзь,Іжак і ґедзь,0,1,0,1
+easy,Vydno Pilot Regular,ukr,20,clean,Єдність України,Єдність Украіни,0,1,0,1
+easy,Vydno Pilot Regular,ukr,20,small,Єдність України,Єдність Украіни,0,1,0,1
+easy,Vydno Pilot Regular,ukr,20,blur,Єдність України,Єдність Украіни,0,1,0,1
+easy,Vydno Pilot Regular,ukr,20,dark,Єдність України,Єдність Украіни,0,1,0,1
+easy,Vydno Pilot Regular,ukr,20,clean,Київ і Львів,Киів і Львів,0,1,0,1
+easy,Vydno Pilot Regular,ukr,20,small,Київ і Львів,Киів і Львів,0,1,0,1
+easy,Vydno Pilot Regular,ukr,20,blur,Київ і Львів,Киів і Львів,0,1,0,1
+easy,Vydno Pilot Regular,ukr,20,dark,Київ і Львів,Киів і Львів,0,1,0,1
+easy,Vydno Pilot Regular,ukr,20,clean,Ще одна спроба,Ще одна спроба,1,0,1,0
+easy,Vydno Pilot Regular,ukr,20,small,Ще одна спроба,Ще одна спроба,1,0,1,0
+easy,Vydno Pilot Regular,ukr,20,blur,Ще одна спроба,Ще одна спроба,1,0,1,0
+easy,Vydno Pilot Regular,ukr,20,dark,Ще одна спроба,Ще одна спроба,1,0,1,0
+easy,Vydno Pilot Regular,ukr,20,clean,Зберегти зміни,Зберегти зміни,1,0,1,0
+easy,Vydno Pilot Regular,ukr,20,small,Зберегти зміни,Зберегти зміни,1,0,1,0
+easy,Vydno Pilot Regular,ukr,20,blur,Зберегти зміни,Зберегти зміни,1,0,1,0
+easy,Vydno Pilot Regular,ukr,20,dark,Зберегти зміни,Зберегти зміни,1,0,1,0
+easy,Vydno Pilot Regular,ukr,20,clean,Ігровий рахунок,Ігровий рахунок,1,0,1,0
+easy,Vydno Pilot Regular,ukr,20,small,Ігровий рахунок,Ігровий рахунок,1,0,1,0
+easy,Vydno Pilot Regular,ukr,20,blur,Ігровий рахунок,Ігровий рахунок,1,0,1,0
+easy,Vydno Pilot Regular,ukr,20,dark,Ігровий рахунок,Ігровий рахунок,1,0,1,0
+easy,Vydno Pilot Regular,ukr,20,clean,Ґанок,Ґанок,1,0,1,0
+easy,Vydno Pilot Regular,ukr,20,small,Ґанок,Ґанок,1,0,1,0
+easy,Vydno Pilot Regular,ukr,20,blur,Ґанок,Ґанок,1,0,1,0
+easy,Vydno Pilot Regular,ukr,20,dark,Ґанок,Ґанок,1,0,1,0
+easy,Vydno Pilot Regular,ukr,20,clean,Ганок,Ганок,1,0,1,0
+easy,Vydno Pilot Regular,ukr,20,small,Ганок,Ганок,1,0,1,0
+easy,Vydno Pilot Regular,ukr,20,blur,Ганок,Ганок,1,0,1,0
+easy,Vydno Pilot Regular,ukr,20,dark,Ганок,Ганок,1,0,1,0
+easy,Vydno Pilot Regular,ukr,20,clean,ґрати,ґрати,1,0,1,0
+easy,Vydno Pilot Regular,ukr,20,small,ґрати,ґрати,1,0,1,0
+easy,Vydno Pilot Regular,ukr,20,blur,ґрати,ґрати,1,0,1,0
+easy,Vydno Pilot Regular,ukr,20,dark,ґрати,ґрати,1,0,1,0
+easy,Vydno Pilot Regular,ukr,20,clean,грати,грати,1,0,1,0
+easy,Vydno Pilot Regular,ukr,20,small,грати,грати,1,0,1,0
+easy,Vydno Pilot Regular,ukr,20,blur,грати,грати,1,0,1,0
+easy,Vydno Pilot Regular,ukr,20,dark,грати,грати,1,0,1,0
+easy,Vydno Pilot Regular,eng,20,clean,Little,Little,1,0,1,0
+easy,Vydno Pilot Regular,eng,20,small,Little,Little,1,0,1,0
+easy,Vydno Pilot Regular,eng,20,blur,Little,Little,1,0,1,0
+easy,Vydno Pilot Regular,eng,20,dark,Little,Little,1,0,1,0
+easy,Vydno Pilot Regular,eng,20,clean,Library,Library,1,0,1,0
+easy,Vydno Pilot Regular,eng,20,small,Library,Library,1,0,1,0
+easy,Vydno Pilot Regular,eng,20,blur,Library,Library,1,0,1,0
+easy,Vydno Pilot Regular,eng,20,dark,Library,Library,1,0,1,0
+easy,Vydno Pilot Regular,eng,20,clean,Clock,Clock,1,0,1,0
+easy,Vydno Pilot Regular,eng,20,small,Clock,Clock,1,0,1,0
+easy,Vydno Pilot Regular,eng,20,blur,Clock,Clock,1,0,1,0
+easy,Vydno Pilot Regular,eng,20,dark,Clock,Clock,1,0,1,0
+easy,Vydno Pilot Regular,eng,20,clean,Full,Full,1,0,1,0
+easy,Vydno Pilot Regular,eng,20,small,Full,Full,1,0,1,0
+easy,Vydno Pilot Regular,eng,20,blur,Full,Full,1,0,1,0
+easy,Vydno Pilot Regular,eng,20,dark,Full,Full,1,0,1,0
+easy,Vydno Pilot Regular,eng,20,clean,Classic,Classic,1,0,1,0
+easy,Vydno Pilot Regular,eng,20,small,Classic,Classic,1,0,1,0
+easy,Vydno Pilot Regular,eng,20,blur,Classic,Classic,1,0,1,0
+easy,Vydno Pilot Regular,eng,20,dark,Classic,Classic,1,0,1,0
+easy,Vydno Pilot Regular,eng,20,clean,Clear,Clear,1,0,1,0
+easy,Vydno Pilot Regular,eng,20,small,Clear,Clear,1,0,1,0
+easy,Vydno Pilot Regular,eng,20,blur,Clear,Clear,1,0,1,0
+easy,Vydno Pilot Regular,eng,20,dark,Clear,Clear,1,0,1,0
+easy,Vydno Pilot Regular,ukr,28,clean,Їжак і ґедзь,іжак і ґедзь,0,1,0,1
+easy,Vydno Pilot Regular,ukr,28,small,Їжак і ґедзь,іжак і ґедзь,0,1,0,1
+easy,Vydno Pilot Regular,ukr,28,blur,Їжак і ґедзь,іжак і ґедзь,0,1,0,1
+easy,Vydno Pilot Regular,ukr,28,dark,Їжак і ґедзь,іжак і ґедзь,0,1,0,1
+easy,Vydno Pilot Regular,ukr,28,clean,Єдність України,Єдність Украіни,0,1,0,1
+easy,Vydno Pilot Regular,ukr,28,small,Єдність України,Єдність Украіни,0,1,0,1
+easy,Vydno Pilot Regular,ukr,28,blur,Єдність України,Єдність Украіни,0,1,0,1
+easy,Vydno Pilot Regular,ukr,28,dark,Єдність України,Єдність Украіни,0,1,0,1
+easy,Vydno Pilot Regular,ukr,28,clean,Київ і Львів,Киів і Львів,0,1,0,1
+easy,Vydno Pilot Regular,ukr,28,small,Київ і Львів,Киів і Львів,0,1,0,1
+easy,Vydno Pilot Regular,ukr,28,blur,Київ і Львів,Киів і Львів,0,1,0,1
+easy,Vydno Pilot Regular,ukr,28,dark,Київ і Львів,Киів і Львів,0,1,0,1
+easy,Vydno Pilot Regular,ukr,28,clean,Ще одна спроба,Ще одна спроба,1,0,1,0
+easy,Vydno Pilot Regular,ukr,28,small,Ще одна спроба,Ще одна спроба,1,0,1,0
+easy,Vydno Pilot Regular,ukr,28,blur,Ще одна спроба,Ще одна спроба,1,0,1,0
+easy,Vydno Pilot Regular,ukr,28,dark,Ще одна спроба,Ще одна спроба,1,0,1,0
+easy,Vydno Pilot Regular,ukr,28,clean,Зберегти зміни,Зберегти зміни,1,0,1,0
+easy,Vydno Pilot Regular,ukr,28,small,Зберегти зміни,Зберегти зміни,1,0,1,0
+easy,Vydno Pilot Regular,ukr,28,blur,Зберегти зміни,Зберегти  зміни,0,1,0,1
+easy,Vydno Pilot Regular,ukr,28,dark,Зберегти зміни,Зберегти зміни,1,0,1,0
+easy,Vydno Pilot Regular,ukr,28,clean,Ігровий рахунок,Ігровий рахунок,1,0,1,0
+easy,Vydno Pilot Regular,ukr,28,small,Ігровий рахунок,Ігровий рахунок,1,0,1,0
+easy,Vydno Pilot Regular,ukr,28,blur,Ігровий рахунок,Ігровий рахунок,1,0,1,0
+easy,Vydno Pilot Regular,ukr,28,dark,Ігровий рахунок,Ігровий рахунок,1,0,1,0
+easy,Vydno Pilot Regular,ukr,28,clean,Ґанок,Ґанок,1,0,1,0
+easy,Vydno Pilot Regular,ukr,28,small,Ґанок,Ґанок,1,0,1,0
+easy,Vydno Pilot Regular,ukr,28,blur,Ґанок,Ґанок,1,0,1,0
+easy,Vydno Pilot Regular,ukr,28,dark,Ґанок,Ґанок,1,0,1,0
+easy,Vydno Pilot Regular,ukr,28,clean,Ганок,Ганок,1,0,1,0
+easy,Vydno Pilot Regular,ukr,28,small,Ганок,Ганок,1,0,1,0
+easy,Vydno Pilot Regular,ukr,28,blur,Ганок,Ганок,1,0,1,0
+easy,Vydno Pilot Regular,ukr,28,dark,Ганок,Ганок,1,0,1,0
+easy,Vydno Pilot Regular,ukr,28,clean,ґрати,ґрати,1,0,1,0
+easy,Vydno Pilot Regular,ukr,28,small,ґрати,ґрати,1,0,1,0
+easy,Vydno Pilot Regular,ukr,28,blur,ґрати,ґрати,1,0,1,0
+easy,Vydno Pilot Regular,ukr,28,dark,ґрати,ґрати,1,0,1,0
+easy,Vydno Pilot Regular,ukr,28,clean,грати,грати,1,0,1,0
+easy,Vydno Pilot Regular,ukr,28,small,грати,грати,1,0,1,0
+easy,Vydno Pilot Regular,ukr,28,blur,грати,грати,1,0,1,0
+easy,Vydno Pilot Regular,ukr,28,dark,грати,грати,1,0,1,0
+easy,Vydno Pilot Regular,eng,28,clean,Little,Little,1,0,1,0
+easy,Vydno Pilot Regular,eng,28,small,Little,Little,1,0,1,0
+easy,Vydno Pilot Regular,eng,28,blur,Little,Little,1,0,1,0
+easy,Vydno Pilot Regular,eng,28,dark,Little,Little,1,0,1,0
+easy,Vydno Pilot Regular,eng,28,clean,Library,Library,1,0,1,0
+easy,Vydno Pilot Regular,eng,28,small,Library,Library,1,0,1,0
+easy,Vydno Pilot Regular,eng,28,blur,Library,Library,1,0,1,0
+easy,Vydno Pilot Regular,eng,28,dark,Library,Library,1,0,1,0
+easy,Vydno Pilot Regular,eng,28,clean,Clock,Clock,1,0,1,0
+easy,Vydno Pilot Regular,eng,28,small,Clock,Clock,1,0,1,0
+easy,Vydno Pilot Regular,eng,28,blur,Clock,Clock,1,0,1,0
+easy,Vydno Pilot Regular,eng,28,dark,Clock,Clock,1,0,1,0
+easy,Vydno Pilot Regular,eng,28,clean,Full,Full,1,0,1,0
+easy,Vydno Pilot Regular,eng,28,small,Full,Full,1,0,1,0
+easy,Vydno Pilot Regular,eng,28,blur,Full,Full,1,0,1,0
+easy,Vydno Pilot Regular,eng,28,dark,Full,Full,1,0,1,0
+easy,Vydno Pilot Regular,eng,28,clean,Classic,Classic,1,0,1,0
+easy,Vydno Pilot Regular,eng,28,small,Classic,Classic,1,0,1,0
+easy,Vydno Pilot Regular,eng,28,blur,Classic,Classic,1,0,1,0
+easy,Vydno Pilot Regular,eng,28,dark,Classic,Classic,1,0,1,0
+easy,Vydno Pilot Regular,eng,28,clean,Clear,Clear,1,0,1,0
+easy,Vydno Pilot Regular,eng,28,small,Clear,Clear,1,0,1,0
+easy,Vydno Pilot Regular,eng,28,blur,Clear,Clear,1,0,1,0
+easy,Vydno Pilot Regular,eng,28,dark,Clear,Clear,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,clean,Їжак і ґедзь,Їжак і гедзь,0,1,1,0
+tesseract,Vydno Pilot Regular,ukr,12,small,Їжак і ґедзь,Їжак і гедзь,0,1,1,0
+tesseract,Vydno Pilot Regular,ukr,12,blur,Їжак і ґедзь,Іжак і гедзь,0,2,0,1
+tesseract,Vydno Pilot Regular,ukr,12,dark,Їжак і ґедзь,Їжак і гедзь,0,1,1,0
+tesseract,Vydno Pilot Regular,ukr,12,clean,Єдність України,Єдність України,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,small,Єдність України,"""Єдність України",0,1,0,1
+tesseract,Vydno Pilot Regular,ukr,12,blur,Єдність України,"""Єдність України",0,1,0,1
+tesseract,Vydno Pilot Regular,ukr,12,dark,Єдність України,Єдність України,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,clean,Київ і Львів,Київ і Львів,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,small,Київ і Львів,Київ ї Львів,0,1,0,1
+tesseract,Vydno Pilot Regular,ukr,12,blur,Київ і Львів,Жиїв і Львів,0,1,0,1
+tesseract,Vydno Pilot Regular,ukr,12,dark,Київ і Львів,Київ і Львів,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,clean,Ще одна спроба,Ще одна спроба,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,small,Ще одна спроба,Ще одна спроба,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,blur,Ще одна спроба,Ще одна спроба,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,dark,Ще одна спроба,Ще одна спроба,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,clean,Зберегти зміни,Зберегти зміни,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,small,Зберегти зміни,Зберегти зміни,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,blur,Зберегти зміни,Зберегти зміни,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,dark,Зберегти зміни,Зберегти зміни,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,clean,Ігровий рахунок,Ігровий рахунок,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,small,Ігровий рахунок,Лгровий рахумок,0,2,0,2
+tesseract,Vydno Pilot Regular,ukr,12,blur,Ігровий рахунок,Пгровий рахунок,0,1,0,1
+tesseract,Vydno Pilot Regular,ukr,12,dark,Ігровий рахунок,Ігровий рахунок,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,clean,Ґанок,Ганок,0,1,1,0
+tesseract,Vydno Pilot Regular,ukr,12,small,Ґанок,Ганок,0,1,1,0
+tesseract,Vydno Pilot Regular,ukr,12,blur,Ґанок,Ганок,0,1,1,0
+tesseract,Vydno Pilot Regular,ukr,12,dark,Ґанок,Ганок,0,1,1,0
+tesseract,Vydno Pilot Regular,ukr,12,clean,Ганок,Ганок,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,small,Ганок,,0,5,0,5
+tesseract,Vydno Pilot Regular,ukr,12,blur,Ганок,Ганок,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,dark,Ганок,Ганок,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,clean,ґрати,грати,0,1,1,0
+tesseract,Vydno Pilot Regular,ukr,12,small,ґрати,грати,0,1,1,0
+tesseract,Vydno Pilot Regular,ukr,12,blur,ґрати,грати,0,1,1,0
+tesseract,Vydno Pilot Regular,ukr,12,dark,ґрати,грати,0,1,1,0
+tesseract,Vydno Pilot Regular,ukr,12,clean,грати,трати,0,1,0,1
+tesseract,Vydno Pilot Regular,ukr,12,small,грати,грати,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,blur,грати,грати,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,dark,грати,трати,0,1,0,1
+tesseract,Vydno Pilot Regular,eng,12,clean,Little,Little,1,0,1,0
+tesseract,Vydno Pilot Regular,eng,12,small,Little,Little:,0,1,0,1
+tesseract,Vydno Pilot Regular,eng,12,blur,Little,Little,1,0,1,0
+tesseract,Vydno Pilot Regular,eng,12,dark,Little,Little,1,0,1,0
+tesseract,Vydno Pilot Regular,eng,12,clean,Library,Library,1,0,1,0
+tesseract,Vydno Pilot Regular,eng,12,small,Library,Library,1,0,1,0
+tesseract,Vydno Pilot Regular,eng,12,blur,Library,Library,1,0,1,0
+tesseract,Vydno Pilot Regular,eng,12,dark,Library,Library,1,0,1,0
+tesseract,Vydno Pilot Regular,eng,12,clean,Clock,Clock,1,0,1,0
+tesseract,Vydno Pilot Regular,eng,12,small,Clock,Clock,1,0,1,0
+tesseract,Vydno Pilot Regular,eng,12,blur,Clock,‘Clock,0,1,0,1
+tesseract,Vydno Pilot Regular,eng,12,dark,Clock,Clock,1,0,1,0
+tesseract,Vydno Pilot Regular,eng,12,clean,Full,"Full,",0,1,0,1
+tesseract,Vydno Pilot Regular,eng,12,small,Full,Full,1,0,1,0
+tesseract,Vydno Pilot Regular,eng,12,blur,Full,Full,1,0,1,0
+tesseract,Vydno Pilot Regular,eng,12,dark,Full,"Full,",0,1,0,1
+tesseract,Vydno Pilot Regular,eng,12,clean,Classic,Classic,1,0,1,0
+tesseract,Vydno Pilot Regular,eng,12,small,Classic,Classic,1,0,1,0
+tesseract,Vydno Pilot Regular,eng,12,blur,Classic,‘Classic,0,1,0,1
+tesseract,Vydno Pilot Regular,eng,12,dark,Classic,Classic,1,0,1,0
+tesseract,Vydno Pilot Regular,eng,12,clean,Clear,Clear,1,0,1,0
+tesseract,Vydno Pilot Regular,eng,12,small,Clear,Clear,1,0,1,0
+tesseract,Vydno Pilot Regular,eng,12,blur,Clear,Clear,1,0,1,0
+tesseract,Vydno Pilot Regular,eng,12,dark,Clear,Clear,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,clean,Їжак і ґедзь,Їжак і гедзь,0,1,1,0
+tesseract,Vydno Pilot Regular,ukr,16,small,Їжак і ґедзь,Їжак і гедзь,0,1,1,0
+tesseract,Vydno Pilot Regular,ukr,16,blur,Їжак і ґедзь,Їжак і гедзь,0,1,1,0
+tesseract,Vydno Pilot Regular,ukr,16,dark,Їжак і ґедзь,Їжак і гедзь,0,1,1,0
+tesseract,Vydno Pilot Regular,ukr,16,clean,Єдність України,Єдність України,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,small,Єдність України,Єдність України,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,blur,Єдність України,Єдність України,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,dark,Єдність України,Єдність України,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,clean,Київ і Львів,Київ і Львів,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,small,Київ і Львів,Київ і Львів,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,blur,Київ і Львів,Київ і Львів,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,dark,Київ і Львів,Київ і Львів,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,clean,Ще одна спроба,Ще одна спроба,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,small,Ще одна спроба,Ще одна спроба,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,blur,Ще одна спроба,Ще одна спроба,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,dark,Ще одна спроба,Ще одна спроба,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,clean,Зберегти зміни,Зберегти зміни,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,small,Зберегти зміни,Зберегти зміни,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,blur,Зберегти зміни,Зберегти зміни,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,dark,Зберегти зміни,Зберегти зміни,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,clean,Ігровий рахунок,Ігровий рахунок,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,small,Ігровий рахунок,Ігровий рахунок,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,blur,Ігровий рахунок,Ігровий рахунок,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,dark,Ігровий рахунок,Ігровий рахунок,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,clean,Ґанок,Ганок,0,1,1,0
+tesseract,Vydno Pilot Regular,ukr,16,small,Ґанок,Ганок,0,1,1,0
+tesseract,Vydno Pilot Regular,ukr,16,blur,Ґанок,Ганок,0,1,1,0
+tesseract,Vydno Pilot Regular,ukr,16,dark,Ґанок,Ганок,0,1,1,0
+tesseract,Vydno Pilot Regular,ukr,16,clean,Ганок,Ганок,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,small,Ганок,Ганок,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,blur,Ганок,Ганок,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,dark,Ганок,Ганок,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,clean,ґрати,грати,0,1,1,0
+tesseract,Vydno Pilot Regular,ukr,16,small,ґрати,грати,0,1,1,0
+tesseract,Vydno Pilot Regular,ukr,16,blur,ґрати,грати,0,1,1,0
+tesseract,Vydno Pilot Regular,ukr,16,dark,ґрати,грати,0,1,1,0
+tesseract,Vydno Pilot Regular,ukr,16,clean,грати,грати,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,small,грати,грати,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,blur,грати,грати,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,dark,грати,грати,1,0,1,0
+tesseract,Vydno Pilot Regular,eng,16,clean,Little,Little,1,0,1,0
+tesseract,Vydno Pilot Regular,eng,16,small,Little,Little,1,0,1,0
+tesseract,Vydno Pilot Regular,eng,16,blur,Little,Little,1,0,1,0
+tesseract,Vydno Pilot Regular,eng,16,dark,Little,Little,1,0,1,0
+tesseract,Vydno Pilot Regular,eng,16,clean,Library,Library,1,0,1,0
+tesseract,Vydno Pilot Regular,eng,16,small,Library,Library,1,0,1,0
+tesseract,Vydno Pilot Regular,eng,16,blur,Library,Library,1,0,1,0
+tesseract,Vydno Pilot Regular,eng,16,dark,Library,Library,1,0,1,0
+tesseract,Vydno Pilot Regular,eng,16,clean,Clock,Clock,1,0,1,0
+tesseract,Vydno Pilot Regular,eng,16,small,Clock,Clock,1,0,1,0
+tesseract,Vydno Pilot Regular,eng,16,blur,Clock,Clock,1,0,1,0
+tesseract,Vydno Pilot Regular,eng,16,dark,Clock,Clock,1,0,1,0
+tesseract,Vydno Pilot Regular,eng,16,clean,Full,Full,1,0,1,0
+tesseract,Vydno Pilot Regular,eng,16,small,Full,Full,1,0,1,0
+tesseract,Vydno Pilot Regular,eng,16,blur,Full,Full,1,0,1,0
+tesseract,Vydno Pilot Regular,eng,16,dark,Full,Full,1,0,1,0
+tesseract,Vydno Pilot Regular,eng,16,clean,Classic,Classic,1,0,1,0
+tesseract,Vydno Pilot Regular,eng,16,small,Classic,Classic,1,0,1,0
+tesseract,Vydno Pilot Regular,eng,16,blur,Classic,Classic,1,0,1,0
+tesseract,Vydno Pilot Regular,eng,16,dark,Classic,Classic,1,0,1,0
+tesseract,Vydno Pilot Regular,eng,16,clean,Clear,Clear,1,0,1,0
+tesseract,Vydno Pilot Regular,eng,16,small,Clear,Clear,1,0,1,0
+tesseract,Vydno Pilot Regular,eng,16,blur,Clear,Clear,1,0,1,0
+tesseract,Vydno Pilot Regular,eng,16,dark,Clear,Clear,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,clean,Їжак і ґедзь,Їжак і гедзь,0,1,1,0
+tesseract,Vydno Pilot Regular,ukr,20,small,Їжак і ґедзь,Їжак і гедзь,0,1,1,0
+tesseract,Vydno Pilot Regular,ukr,20,blur,Їжак і ґедзь,Їжак і гедзь,0,1,1,0
+tesseract,Vydno Pilot Regular,ukr,20,dark,Їжак і ґедзь,Їжак і гедзь,0,1,1,0
+tesseract,Vydno Pilot Regular,ukr,20,clean,Єдність України,Єдність України,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,small,Єдність України,Єдність України,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,blur,Єдність України,Єдність України,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,dark,Єдність України,Єдність України,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,clean,Київ і Львів,Київ і Львів,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,small,Київ і Львів,Київ і Львів,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,blur,Київ і Львів,Київ і Львів,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,dark,Київ і Львів,Київ і Львів,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,clean,Ще одна спроба,Ще одна спроба,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,small,Ще одна спроба,Ще одна спроба,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,blur,Ще одна спроба,Ще одна спроба,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,dark,Ще одна спроба,Ще одна спроба,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,clean,Зберегти зміни,Зберегти зміни,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,small,Зберегти зміни,Зберегти зміни,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,blur,Зберегти зміни,Зберегти зміни,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,dark,Зберегти зміни,Зберегти зміни,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,clean,Ігровий рахунок,Ігровий рахунок,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,small,Ігровий рахунок,Ігровий рахунок,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,blur,Ігровий рахунок,Ігровий рахунок,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,dark,Ігровий рахунок,Ігровий рахунок,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,clean,Ґанок,Ганок,0,1,1,0
+tesseract,Vydno Pilot Regular,ukr,20,small,Ґанок,Ганок,0,1,1,0
+tesseract,Vydno Pilot Regular,ukr,20,blur,Ґанок,Ганок,0,1,1,0
+tesseract,Vydno Pilot Regular,ukr,20,dark,Ґанок,Ганок,0,1,1,0
+tesseract,Vydno Pilot Regular,ukr,20,clean,Ганок,Ганок,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,small,Ганок,Ганок,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,blur,Ганок,Ганок,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,dark,Ганок,Ганок,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,clean,ґрати,грати,0,1,1,0
+tesseract,Vydno Pilot Regular,ukr,20,small,ґрати,грати,0,1,1,0
+tesseract,Vydno Pilot Regular,ukr,20,blur,ґрати,грати,0,1,1,0
+tesseract,Vydno Pilot Regular,ukr,20,dark,ґрати,грати,0,1,1,0
+tesseract,Vydno Pilot Regular,ukr,20,clean,грати,грати,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,small,грати,грати,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,blur,грати,грати,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,dark,грати,грати,1,0,1,0
+tesseract,Vydno Pilot Regular,eng,20,clean,Little,Little,1,0,1,0
+tesseract,Vydno Pilot Regular,eng,20,small,Little,Little,1,0,1,0
+tesseract,Vydno Pilot Regular,eng,20,blur,Little,Little,1,0,1,0
+tesseract,Vydno Pilot Regular,eng,20,dark,Little,Little,1,0,1,0
+tesseract,Vydno Pilot Regular,eng,20,clean,Library,Library,1,0,1,0
+tesseract,Vydno Pilot Regular,eng,20,small,Library,Library,1,0,1,0
+tesseract,Vydno Pilot Regular,eng,20,blur,Library,Library,1,0,1,0
+tesseract,Vydno Pilot Regular,eng,20,dark,Library,Library,1,0,1,0
+tesseract,Vydno Pilot Regular,eng,20,clean,Clock,Clock,1,0,1,0
+tesseract,Vydno Pilot Regular,eng,20,small,Clock,Clock,1,0,1,0
+tesseract,Vydno Pilot Regular,eng,20,blur,Clock,Clock,1,0,1,0
+tesseract,Vydno Pilot Regular,eng,20,dark,Clock,Clock,1,0,1,0
+tesseract,Vydno Pilot Regular,eng,20,clean,Full,Full,1,0,1,0
+tesseract,Vydno Pilot Regular,eng,20,small,Full,Full,1,0,1,0
+tesseract,Vydno Pilot Regular,eng,20,blur,Full,Full,1,0,1,0
+tesseract,Vydno Pilot Regular,eng,20,dark,Full,Full,1,0,1,0
+tesseract,Vydno Pilot Regular,eng,20,clean,Classic,Classic,1,0,1,0
+tesseract,Vydno Pilot Regular,eng,20,small,Classic,Classic,1,0,1,0
+tesseract,Vydno Pilot Regular,eng,20,blur,Classic,Classic,1,0,1,0
+tesseract,Vydno Pilot Regular,eng,20,dark,Classic,Classic,1,0,1,0
+tesseract,Vydno Pilot Regular,eng,20,clean,Clear,Clear,1,0,1,0
+tesseract,Vydno Pilot Regular,eng,20,small,Clear,Clear,1,0,1,0
+tesseract,Vydno Pilot Regular,eng,20,blur,Clear,Clear,1,0,1,0
+tesseract,Vydno Pilot Regular,eng,20,dark,Clear,Clear,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,clean,Їжак і ґедзь,Їжак і гедзь,0,1,1,0
+tesseract,Vydno Pilot Regular,ukr,28,small,Їжак і ґедзь,Їжак і гедзь,0,1,1,0
+tesseract,Vydno Pilot Regular,ukr,28,blur,Їжак і ґедзь,Їжак і гедзь,0,1,1,0
+tesseract,Vydno Pilot Regular,ukr,28,dark,Їжак і ґедзь,Їжак і гедзь,0,1,1,0
+tesseract,Vydno Pilot Regular,ukr,28,clean,Єдність України,Єдність України,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,small,Єдність України,Єдність України,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,blur,Єдність України,Єдність України,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,dark,Єдність України,Єдність України,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,clean,Київ і Львів,Київ і Львів,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,small,Київ і Львів,Київ і Львів,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,blur,Київ і Львів,Київ і Львів,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,dark,Київ і Львів,Київ і Львів,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,clean,Ще одна спроба,Ще одна спроба,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,small,Ще одна спроба,Ще одна спроба,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,blur,Ще одна спроба,Ще одна спроба,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,dark,Ще одна спроба,Ще одна спроба,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,clean,Зберегти зміни,Зберегти зміни,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,small,Зберегти зміни,Зберегти зміни,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,blur,Зберегти зміни,Зберегти зміни,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,dark,Зберегти зміни,Зберегти зміни,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,clean,Ігровий рахунок,Ігровий рахунок,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,small,Ігровий рахунок,Ігровий рахунок,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,blur,Ігровий рахунок,Ігровий рахунок,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,dark,Ігровий рахунок,Ігровий рахунок,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,clean,Ґанок,Ганок,0,1,1,0
+tesseract,Vydno Pilot Regular,ukr,28,small,Ґанок,Ганок,0,1,1,0
+tesseract,Vydno Pilot Regular,ukr,28,blur,Ґанок,Ганок,0,1,1,0
+tesseract,Vydno Pilot Regular,ukr,28,dark,Ґанок,Ганок,0,1,1,0
+tesseract,Vydno Pilot Regular,ukr,28,clean,Ганок,Ганок,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,small,Ганок,Ганок,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,blur,Ганок,Ганок,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,dark,Ганок,Ганок,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,clean,ґрати,грати,0,1,1,0
+tesseract,Vydno Pilot Regular,ukr,28,small,ґрати,грати,0,1,1,0
+tesseract,Vydno Pilot Regular,ukr,28,blur,ґрати,грати,0,1,1,0
+tesseract,Vydno Pilot Regular,ukr,28,dark,ґрати,грати,0,1,1,0
+tesseract,Vydno Pilot Regular,ukr,28,clean,грати,грати,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,small,грати,грати,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,blur,грати,грати,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,dark,грати,грати,1,0,1,0
+tesseract,Vydno Pilot Regular,eng,28,clean,Little,Little,1,0,1,0
+tesseract,Vydno Pilot Regular,eng,28,small,Little,Little,1,0,1,0
+tesseract,Vydno Pilot Regular,eng,28,blur,Little,Little,1,0,1,0
+tesseract,Vydno Pilot Regular,eng,28,dark,Little,Little,1,0,1,0
+tesseract,Vydno Pilot Regular,eng,28,clean,Library,Library,1,0,1,0
+tesseract,Vydno Pilot Regular,eng,28,small,Library,Library,1,0,1,0
+tesseract,Vydno Pilot Regular,eng,28,blur,Library,Library,1,0,1,0
+tesseract,Vydno Pilot Regular,eng,28,dark,Library,Library,1,0,1,0
+tesseract,Vydno Pilot Regular,eng,28,clean,Clock,Clock,1,0,1,0
+tesseract,Vydno Pilot Regular,eng,28,small,Clock,Clock,1,0,1,0
+tesseract,Vydno Pilot Regular,eng,28,blur,Clock,Clock,1,0,1,0
+tesseract,Vydno Pilot Regular,eng,28,dark,Clock,Clock,1,0,1,0
+tesseract,Vydno Pilot Regular,eng,28,clean,Full,Full,1,0,1,0
+tesseract,Vydno Pilot Regular,eng,28,small,Full,Full,1,0,1,0
+tesseract,Vydno Pilot Regular,eng,28,blur,Full,Full,1,0,1,0
+tesseract,Vydno Pilot Regular,eng,28,dark,Full,Full,1,0,1,0
+tesseract,Vydno Pilot Regular,eng,28,clean,Classic,Classic,1,0,1,0
+tesseract,Vydno Pilot Regular,eng,28,small,Classic,Classic,1,0,1,0
+tesseract,Vydno Pilot Regular,eng,28,blur,Classic,Classic,1,0,1,0
+tesseract,Vydno Pilot Regular,eng,28,dark,Classic,Classic,1,0,1,0
+tesseract,Vydno Pilot Regular,eng,28,clean,Clear,Clear,1,0,1,0
+tesseract,Vydno Pilot Regular,eng,28,small,Clear,Clear,1,0,1,0
+tesseract,Vydno Pilot Regular,eng,28,blur,Clear,Clear,1,0,1,0
+tesseract,Vydno Pilot Regular,eng,28,dark,Clear,Clear,1,0,1,0

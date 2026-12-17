@@ -30,7 +30,7 @@ from kerning import kerning
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "outputs"
 FAMILY = "Vydno Pilot"
-VERSION = "0.015"
+VERSION = "0.017"
 
 # Sidebearings in font units. The long feet of j and л need extra room.
 MIN_BEARING = 44
@@ -138,6 +138,13 @@ def build():
     # Keep ordinary punctuation unchanged. Timer mode adds 0.04 em on each side.
     width, colon = GLYPHS[":"]
     alternate("colon.timer", width + 80, shift(colon, 40))
+    # Keep the digit cell. Distinguish the code zero from O by proportion.
+    cell, zero = GLYPHS["0"]
+    alternate("zero.code", cell, shift(zero.split("+")[0], 74, sx=.76))
+    alternate("zero.label", cell, shift(zero.split("+")[0], 45, sx=.85))
+    alternate("three.label", cell, shift(GLYPHS["3"][1], 30, sx=.90))
+    alternate("four.label", cell, """M355 0 V151 H38 V243 L335 720 H464 V250 H565 V151 H464 V0Z
+        -M355 250 V561 L164 250Z""")
     rules = []
     for token in TOKENS:
         name = "op_" + "_".join(f"{ord(c):02X}" for c in token)
@@ -167,7 +174,8 @@ def build():
     addOpenTypeFeaturesFromString(font, f"""
         feature kern {{ {kerning(cmap)} }} kern;
         feature ss02 {{
-            pos [{group("023456789BCDGOPQRSUo")}] -20;
+            sub {cmap[48]} by zero.code;
+            pos [zero.code {group("023456789BCDGOPQRSUo")}] -20;
             pos {cmap[ord("g")]} {cmap[ord("5")]} 24;
         }} ss02;
         feature ss03 {{
@@ -175,7 +183,10 @@ def build():
             pos {cmap[58]} <80 0 160 0>;
         }} ss03;
         feature ss04 {{
-            pos [{group(" " + chr(160))}] 40;
+            sub {cmap[48]} by zero.label;
+            sub {cmap[51]} by three.label;
+            sub {cmap[52]} by four.label;
+            pos [{group(" " + chr(160))}] 160;
         }} ss04;
         feature dlig {{ {" ".join(rules)} }} dlig;
         feature ss01 {{

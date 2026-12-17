@@ -125,7 +125,7 @@ class RepertoireChecks(unittest.TestCase):
                 widths = font["hmtx"]
                 table = font["GSUB"].table
                 features = {r.FeatureTag: r.Feature for r in table.FeatureList.FeatureRecord}
-                self.assertEqual(set(features), {"dlig", "ss01"})
+                self.assertEqual(set(features), {"dlig", "ss01", "ss02", "ss04"})
                 rules = {}
                 for index in features["dlig"].LookupListIndex:
                     for sub in table.LookupList.Lookup[index].SubTable:

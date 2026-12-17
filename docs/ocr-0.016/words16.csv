@@ -1,0 +1,641 @@
+engine,font,group,px,effect,expected,read,exact,edits,accepted,adjusted_edits
+tesseract,Vydno Pilot Regular,ukr,12,clean,Турнір розпочато,Турнір розпочато,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,small,Турнір розпочато,Турнір розпочато,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,blur,Турнір розпочато,Турнір розпочато,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,dark,Турнір розпочато,Турнір розпочато,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,clean,Удар мечем,Удар мечем,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,small,Удар мечем,Удар мечем,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,blur,Удар мечем,Удар мечем.,0,1,0,1
+tesseract,Vydno Pilot Regular,ukr,12,dark,Удар мечем,Удар мечем,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,clean,Гравець у мережі,Гравець у мережі,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,small,Гравець у мережі,Гравець у мережі,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,blur,Гравець у мережі,Гравець у мережі,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,dark,Гравець у мережі,Гравець у мережі,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,clean,Тут небезпечно,тут небезпечно,0,1,0,1
+tesseract,Vydno Pilot Regular,ukr,12,small,Тут небезпечно,Тут небезпечно,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,blur,Тут небезпечно,Тут небезпечно,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,dark,Тут небезпечно,тут небезпечно,0,1,0,1
+tesseract,Vydno Pilot Regular,ukr,12,clean,Утримуйте позицію,Утримуйте позицію,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,small,Утримуйте позицію,Утримуйте позицію,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,blur,Утримуйте позицію,Утримуй те позицію,0,1,0,1
+tesseract,Vydno Pilot Regular,ukr,12,dark,Утримуйте позицію,Утримуйте позицію,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,clean,Група готова,Група готова,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,small,Група готова,група готова,0,1,0,1
+tesseract,Vydno Pilot Regular,ukr,12,blur,Група готова,Група готова,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,dark,Група готова,Група готова,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,clean,РАНГ КОМАНДИ,РАНГ КОМАНДИ,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,small,РАНГ КОМАНДИ,РАНГ КОМАНДИ,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,blur,РАНГ КОМАНДИ,РАНГ КОМАНДИ,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,dark,РАНГ КОМАНДИ,РАНГ КОМАНДИ,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,clean,Увійти до гри,Увійти до гри,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,small,Увійти до гри,Увійти до гри,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,blur,Увійти до гри,Увійти до гри,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,dark,Увійти до гри,Увійти до гри,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,clean,Туман війни,Туман війни,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,small,Туман війни,Туман війни,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,blur,Туман війни,Туман війни,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,dark,Туман війни,Туман війни,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,clean,Грати з друзями,Грати з друзями,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,small,Грати з друзями,Грати з друзями,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,blur,Грати з друзями,Грати з друзами,0,1,0,1
+tesseract,Vydno Pilot Regular,ukr,12,dark,Грати з друзями,Грати з друзями,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,clean,Удар у спину,Удар у спину,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,small,Удар у спину,Удар у спину,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,blur,Удар у спину,Удар у спину,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,dark,Удар у спину,Удар у спину,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,clean,Точка збору,Точка збору,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,small,Точка збору,Точка збору,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,blur,Точка збору,Точка збору,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,dark,Точка збору,Точка збору,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,clean,Відкрити мапу,Відкрити мапу,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,small,Відкрити мапу,Відкрити мапу,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,blur,Відкрити мапу,Відкрити мапу,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,dark,Відкрити мапу,Відкрити мапу,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,clean,Ворог поруч,Ворог поруч,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,small,Ворог поруч,Ворог поруч,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,blur,Ворог поруч,Ворог поруч,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,dark,Ворог поруч,Ворог поруч,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,clean,Захист бази,Захист бази,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,small,Захист бази,Захист бази,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,blur,Захист бази,Захист базм,0,1,0,1
+tesseract,Vydno Pilot Regular,ukr,12,dark,Захист бази,Захист бази,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,clean,Кінець раунду,Кінець раунду,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,small,Кінець раунду,Жінець раунду,0,1,0,1
+tesseract,Vydno Pilot Regular,ukr,12,blur,Кінець раунду,Жінець раунду,0,1,0,1
+tesseract,Vydno Pilot Regular,ukr,12,dark,Кінець раунду,Кінець раунду,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,clean,Вибір героя,Вибір героя,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,small,Вибір героя,Вибір героя.,0,1,0,1
+tesseract,Vydno Pilot Regular,ukr,12,blur,Вибір героя,Вибір героя,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,dark,Вибір героя,Вибір героя,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,clean,Головне меню,Головне меню,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,small,Головне меню,Головне меню,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,blur,Головне меню,Головне меню,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,dark,Головне меню,Головне меню,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,clean,Повторити місію,Повторити місію,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,small,Повторити місію,Повторити місію.,0,1,0,1
+tesseract,Vydno Pilot Regular,ukr,12,blur,Повторити місію,Повторити місію,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,dark,Повторити місію,Повторити місію,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,clean,Час вийшов,Час вийшов,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,small,Час вийшов,Час вийшов.,0,1,0,1
+tesseract,Vydno Pilot Regular,ukr,12,blur,Час вийшов,Час вийшов,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,dark,Час вийшов,Час вийшов,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,clean,Знайдено ключ,Знайдено ключ,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,small,Знайдено ключ,Знайдено ключ,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,blur,Знайдено ключ,Змайдено ключ.,0,2,0,2
+tesseract,Vydno Pilot Regular,ukr,12,dark,Знайдено ключ,Знайдено ключ,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,clean,Бонус за швидкість,Бонус за швидкість,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,small,Бонус за швидкість,Бонус за швидкість,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,blur,Бонус за швидкість,Бонус за швидкість,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,dark,Бонус за швидкість,Бонус за швидкість,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,clean,Ґрати зачинено,Грати зачинено,0,1,1,0
+tesseract,Vydno Pilot Regular,ukr,12,small,Ґрати зачинено,Грати зачинено,0,1,1,0
+tesseract,Vydno Pilot Regular,ukr,12,blur,Ґрати зачинено,Грати зачинено,0,1,1,0
+tesseract,Vydno Pilot Regular,ukr,12,dark,Ґрати зачинено,Грати зачинено,0,1,1,0
+tesseract,Vydno Pilot Regular,ukr,12,clean,Потрібна допомога,Потрібна допомога,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,small,Потрібна допомога,Потрібна допомога,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,blur,Потрібна допомога,Потрібна допомога,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,dark,Потрібна допомога,Потрібна допомога,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,clean,Увага на міст,Увага на міст.,0,1,0,1
+tesseract,Vydno Pilot Regular,ukr,12,small,Увага на міст,Увага на міст.,0,1,0,1
+tesseract,Vydno Pilot Regular,ukr,12,blur,Увага на міст,Увага ма міст,0,1,0,1
+tesseract,Vydno Pilot Regular,ukr,12,dark,Увага на міст,Увага на міст,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,clean,Захопити прапор,Захопити прапор.,0,1,0,1
+tesseract,Vydno Pilot Regular,ukr,12,small,Захопити прапор,Захопити прапор.,0,1,0,1
+tesseract,Vydno Pilot Regular,ukr,12,blur,Захопити прапор,Захопити прапор,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,dark,Захопити прапор,Захопити прапор.,0,1,0,1
+tesseract,Vydno Pilot Regular,ukr,12,clean,Таємна кімната,Таємна кімната,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,small,Таємна кімната,Таємна кімната,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,blur,Таємна кімната,Таємна кімната,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,dark,Таємна кімната,Таємна кімната,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,clean,Гучність музики,Гучність музики,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,small,Гучність музики,Гучність музики,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,blur,Гучність музики,Гучність музики,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,dark,Гучність музики,Гучність музики,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,clean,Пауза в грі,Пауза в грі,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,small,Пауза в грі,Пауза в грі,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,blur,Пауза в грі,Пауза в грі,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,dark,Пауза в грі,Пауза в грі,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,clean,Змінити зброю,Змінити зброю,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,small,Змінити зброю,Змінити зброю,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,blur,Змінити зброю,Змінити зброю,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,dark,Змінити зброю,Змінити зброю,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,clean,Успішна атака,Успішна атака,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,small,Успішна атака,успішна атака,0,1,0,1
+tesseract,Vydno Pilot Regular,ukr,12,blur,Успішна атака,Успішна атака,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,dark,Успішна атака,Успішна атака,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,clean,Трофей здобуто,Трофей здобуто,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,small,Трофей здобуто,Трофей здобуто,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,blur,Трофей здобуто,Трофей здобуто,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,dark,Трофей здобуто,Трофей здобуто,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,clean,Немає набоїв,Немає набоїв,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,small,Немає набоїв,Немає набоїв:,0,1,0,1
+tesseract,Vydno Pilot Regular,ukr,12,blur,Немає набоїв,Немає набоїв,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,dark,Немає набоїв,Немає набоїв,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,clean,Швидке збереження,Швидке збереження,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,small,Швидке збереження,Швидке збереження,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,blur,Швидке збереження,Швидке збереження,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,dark,Швидке збереження,Швидке збереження,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,clean,Вихід до міста,Вихід до міста,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,small,Вихід до міста,Вихід до міста,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,blur,Вихід до міста,Вихід до міста,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,dark,Вихід до міста,Вихід до міста,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,clean,Рівень пройдено,Рівень пройдено,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,small,Рівень пройдено,Рівень пройдено,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,blur,Рівень пройдено,Рівень пройдено,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,dark,Рівень пройдено,Рівень пройдено,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,clean,Загін відступає,Загін відступає,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,small,Загін відступає,Загін відступає,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,blur,Загін відступає,Загін вдступає,0,1,0,1
+tesseract,Vydno Pilot Regular,ukr,12,dark,Загін відступає,Загін відступає,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,clean,Три життя,Три життя,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,small,Три життя,Три життя,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,blur,Три життя,Три життя,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,dark,Три життя,Три життя,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,clean,Другий шанс,Другий шанс,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,small,Другий шанс,Другий шанс,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,blur,Другий шанс,Другий шанс,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,dark,Другий шанс,Другий шанс,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,clean,Готовий до бою,Готовий до бою,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,small,Готовий до бою,Готовий до бою,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,blur,Готовий до бою,Готовий до бою,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,12,dark,Готовий до бою,Готовий до бою,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,clean,Турнір розпочато,Турнір розпочато,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,small,Турнір розпочато,Турнір розпочато,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,blur,Турнір розпочато,Турнір розпочато,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,dark,Турнір розпочато,Турнір розпочато,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,clean,Удар мечем,Удар мечем,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,small,Удар мечем,Удар мечем,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,blur,Удар мечем,Удар мечем,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,dark,Удар мечем,Удар мечем,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,clean,Гравець у мережі,Гравець у мережі,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,small,Гравець у мережі,Гравець у мережі,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,blur,Гравець у мережі,Гравець у мережі,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,dark,Гравець у мережі,Гравець у мережі,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,clean,Тут небезпечно,Тут небезпечно,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,small,Тут небезпечно,Тут небезпечно,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,blur,Тут небезпечно,Тут небезпечно,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,dark,Тут небезпечно,Тут небезпечно,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,clean,Утримуйте позицію,Утримуйте позицію,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,small,Утримуйте позицію,Утримуйте позицію,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,blur,Утримуйте позицію,Утримуйте позицію,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,dark,Утримуйте позицію,Утримуйте позицію,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,clean,Група готова,Група готова,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,small,Група готова,Група готова,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,blur,Група готова,Група готова,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,dark,Група готова,Група готова,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,clean,РАНГ КОМАНДИ,РАНГ КОМАНДИ,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,small,РАНГ КОМАНДИ,РАНГ КОМАНДИ,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,blur,РАНГ КОМАНДИ,РАНГ КОМАНДИ,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,dark,РАНГ КОМАНДИ,РАНГ КОМАНДИ,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,clean,Увійти до гри,Увійти до гри,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,small,Увійти до гри,Увійти до гри,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,blur,Увійти до гри,Увійти до гри,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,dark,Увійти до гри,Увійти до гри,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,clean,Туман війни,Туман війни,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,small,Туман війни,Туман війни,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,blur,Туман війни,Туман війни,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,dark,Туман війни,Туман війни,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,clean,Грати з друзями,Грати з друзями,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,small,Грати з друзями,Грати з друзями,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,blur,Грати з друзями,Грати з друзями,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,dark,Грати з друзями,Грати з друзями,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,clean,Удар у спину,Удар у спину,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,small,Удар у спину,Удар у спину,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,blur,Удар у спину,Удар у спину,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,dark,Удар у спину,Удар у спину,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,clean,Точка збору,Точка збору,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,small,Точка збору,Точка збору,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,blur,Точка збору,Точка збору,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,dark,Точка збору,Точка збору,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,clean,Відкрити мапу,Відкрити мапу,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,small,Відкрити мапу,Відкрити малу,0,1,0,1
+tesseract,Vydno Pilot Regular,ukr,16,blur,Відкрити мапу,Відкрити мапу,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,dark,Відкрити мапу,Відкрити мапу,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,clean,Ворог поруч,Ворог поруч,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,small,Ворог поруч,Ворог поруч,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,blur,Ворог поруч,Ворог поруч,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,dark,Ворог поруч,Ворог поруч,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,clean,Захист бази,Захист бази,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,small,Захист бази,Захист бази,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,blur,Захист бази,Захист бази,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,dark,Захист бази,Захист бази,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,clean,Кінець раунду,Кінець раунду,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,small,Кінець раунду,Кінець раунду,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,blur,Кінець раунду,Кінець раунду,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,dark,Кінець раунду,Кінець раунду,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,clean,Вибір героя,Вибір героя,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,small,Вибір героя,Вибір героя,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,blur,Вибір героя,Вибір героя,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,dark,Вибір героя,Вибір героя,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,clean,Головне меню,Головне меню,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,small,Головне меню,Головне меню,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,blur,Головне меню,Головне меню,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,dark,Головне меню,Головне меню,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,clean,Повторити місію,Повторити місію,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,small,Повторити місію,Повторити місію,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,blur,Повторити місію,Повторити місію,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,dark,Повторити місію,Повторити місію,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,clean,Час вийшов,Час вийшов,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,small,Час вийшов,Час вийшов,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,blur,Час вийшов,Час вийшов,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,dark,Час вийшов,Час вийшов,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,clean,Знайдено ключ,Знайдено ключ,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,small,Знайдено ключ,Знайдено ключ,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,blur,Знайдено ключ,Знайдено ключ,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,dark,Знайдено ключ,Знайдено ключ,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,clean,Бонус за швидкість,Бонус за швидкість,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,small,Бонус за швидкість,Бонус за швидкість,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,blur,Бонус за швидкість,Бонус за швидкість,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,dark,Бонус за швидкість,Бонус за швидкість,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,clean,Ґрати зачинено,Грати зачинено,0,1,1,0
+tesseract,Vydno Pilot Regular,ukr,16,small,Ґрати зачинено,Грати зачинено,0,1,1,0
+tesseract,Vydno Pilot Regular,ukr,16,blur,Ґрати зачинено,Грати зачинено,0,1,1,0
+tesseract,Vydno Pilot Regular,ukr,16,dark,Ґрати зачинено,Грати зачинено,0,1,1,0
+tesseract,Vydno Pilot Regular,ukr,16,clean,Потрібна допомога,Потрібна допомога,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,small,Потрібна допомога,Потрібна допомога,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,blur,Потрібна допомога,Потрібна допомога,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,dark,Потрібна допомога,Потрібна допомога,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,clean,Увага на міст,Увага на міст,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,small,Увага на міст,Увага на міст,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,blur,Увага на міст,Увага на міст,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,dark,Увага на міст,Увага на міст,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,clean,Захопити прапор,Захопити прапор,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,small,Захопити прапор,Захопити прапор,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,blur,Захопити прапор,Захопити прапор,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,dark,Захопити прапор,Захопити прапор,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,clean,Таємна кімната,Таємна кімната,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,small,Таємна кімната,Таємна кімната,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,blur,Таємна кімната,Таємна кімната,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,dark,Таємна кімната,Таємна кімната,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,clean,Гучність музики,Гучність музики,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,small,Гучність музики,Гучність музики,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,blur,Гучність музики,Гучність музики,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,dark,Гучність музики,Гучність музики,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,clean,Пауза в грі,Пауза в грі,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,small,Пауза в грі,Пауза в грі,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,blur,Пауза в грі,Пауза в грі,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,dark,Пауза в грі,Пауза в грі,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,clean,Змінити зброю,Змінити зброю,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,small,Змінити зброю,Змінити зброю,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,blur,Змінити зброю,Змінити зброю,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,dark,Змінити зброю,Змінити зброю,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,clean,Успішна атака,Успішна атака,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,small,Успішна атака,Успішна атака,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,blur,Успішна атака,Успішна атака,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,dark,Успішна атака,Успішна атака,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,clean,Трофей здобуто,Трофей здобуто,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,small,Трофей здобуто,Трофей здобуто,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,blur,Трофей здобуто,Трофей здобуто,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,dark,Трофей здобуто,Трофей здобуто,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,clean,Немає набоїв,Немає набоїв,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,small,Немає набоїв,Немає набоїв,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,blur,Немає набоїв,Немає набоїв,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,dark,Немає набоїв,Немає набоїв,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,clean,Швидке збереження,Швидке збереження,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,small,Швидке збереження,Швидке збереження,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,blur,Швидке збереження,Швидке збереження,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,dark,Швидке збереження,Швидке збереження,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,clean,Вихід до міста,Вихід до міста,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,small,Вихід до міста,Вихід до міста,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,blur,Вихід до міста,Вихід до міста,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,dark,Вихід до міста,Вихід до міста,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,clean,Рівень пройдено,Рівень пройдено,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,small,Рівень пройдено,Рівень пройдено,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,blur,Рівень пройдено,Рівень пройдено,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,dark,Рівень пройдено,Рівень пройдено,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,clean,Загін відступає,Загін відступає,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,small,Загін відступає,Загін відступає,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,blur,Загін відступає,Загін відступає,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,dark,Загін відступає,Загін відступає,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,clean,Три життя,при життя,0,1,0,1
+tesseract,Vydno Pilot Regular,ukr,16,small,Три життя,Три життя,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,blur,Три життя,Три життя,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,dark,Три життя,при життя,0,1,0,1
+tesseract,Vydno Pilot Regular,ukr,16,clean,Другий шанс,Другий шанс,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,small,Другий шанс,Другий шанс,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,blur,Другий шанс,Другий шанс,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,dark,Другий шанс,Другий шанс,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,clean,Готовий до бою,Готовий до бою,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,small,Готовий до бою,Готовий до бою,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,blur,Готовий до бою,Готовий до бою,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,16,dark,Готовий до бою,Готовий до бою,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,clean,Турнір розпочато,Турнір розпочато,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,small,Турнір розпочато,Турнір розпочато,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,blur,Турнір розпочато,Турнір розпочато,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,dark,Турнір розпочато,Турнір розпочато,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,clean,Удар мечем,Удар мечем,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,small,Удар мечем,Удар мечем,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,blur,Удар мечем,Удар мечем,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,dark,Удар мечем,Удар мечем,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,clean,Гравець у мережі,Гравець у мережі,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,small,Гравець у мережі,Гравець у мережі,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,blur,Гравець у мережі,Гравець у мережі,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,dark,Гравець у мережі,Гравець у мережі,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,clean,Тут небезпечно,Тут небезпечно,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,small,Тут небезпечно,Тут небезпечно,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,blur,Тут небезпечно,Тут небезпечно,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,dark,Тут небезпечно,Тут небезпечно,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,clean,Утримуйте позицію,Утримуйте позицію,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,small,Утримуйте позицію,Утримуйте позицію,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,blur,Утримуйте позицію,Утримуйте позицію,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,dark,Утримуйте позицію,Утримуйте позицію,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,clean,Група готова,Група готова,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,small,Група готова,Група готова,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,blur,Група готова,Група готова,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,dark,Група готова,Група готова,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,clean,РАНГ КОМАНДИ,РАНГ КОМАНДИ,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,small,РАНГ КОМАНДИ,РАНГ КОМАНДИ,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,blur,РАНГ КОМАНДИ,РАНГ КОМАНДИ,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,dark,РАНГ КОМАНДИ,РАНГ КОМАНДИ,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,clean,Увійти до гри,Увійти до гри,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,small,Увійти до гри,Увійти до гри,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,blur,Увійти до гри,Увійти до гри,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,dark,Увійти до гри,Увійти до гри,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,clean,Туман війни,Туман війни,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,small,Туман війни,Туман війни,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,blur,Туман війни,Туман війни,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,dark,Туман війни,Туман війни,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,clean,Грати з друзями,Грати з друзями,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,small,Грати з друзями,Грати з друзями,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,blur,Грати з друзями,Грати з друзями,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,dark,Грати з друзями,Грати з друзями,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,clean,Удар у спину,Удар у спину,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,small,Удар у спину,Удар у спину,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,blur,Удар у спину,Удар у спину,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,dark,Удар у спину,Удар у спину,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,clean,Точка збору,Точка збору,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,small,Точка збору,Точка збору,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,blur,Точка збору,Точка збору,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,dark,Точка збору,Точка збору,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,clean,Відкрити мапу,Відкрити мапу,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,small,Відкрити мапу,Відкрити мапу,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,blur,Відкрити мапу,Відкрити мапу,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,dark,Відкрити мапу,Відкрити мапу,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,clean,Ворог поруч,Ворог поруч,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,small,Ворог поруч,Ворог поруч,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,blur,Ворог поруч,Ворог поруч,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,dark,Ворог поруч,Ворог поруч,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,clean,Захист бази,Захист бази,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,small,Захист бази,Захист бази,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,blur,Захист бази,Захист бази,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,dark,Захист бази,Захист бази,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,clean,Кінець раунду,Кінець раунду,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,small,Кінець раунду,Кінець раунду,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,blur,Кінець раунду,Кінець раунду,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,dark,Кінець раунду,Кінець раунду,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,clean,Вибір героя,Вибір героя,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,small,Вибір героя,Вибір героя,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,blur,Вибір героя,Вибір героя,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,dark,Вибір героя,Вибір героя,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,clean,Головне меню,Головне меню,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,small,Головне меню,Головне меню,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,blur,Головне меню,Головне меню,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,dark,Головне меню,Головне меню,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,clean,Повторити місію,Повторити місію,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,small,Повторити місію,Повторити місію,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,blur,Повторити місію,Повторити місію,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,dark,Повторити місію,Повторити місію,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,clean,Час вийшов,Час вийшов,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,small,Час вийшов,Час вийшов,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,blur,Час вийшов,Час вийшов,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,dark,Час вийшов,Час вийшов,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,clean,Знайдено ключ,Знайдено ключ,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,small,Знайдено ключ,Знайдено ключ,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,blur,Знайдено ключ,Знайдено ключ,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,dark,Знайдено ключ,Знайдено ключ,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,clean,Бонус за швидкість,Бонус за швидкість,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,small,Бонус за швидкість,Бонус за швидкість,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,blur,Бонус за швидкість,Бонус за швидкість,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,dark,Бонус за швидкість,Бонус за швидкість,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,clean,Ґрати зачинено,Грати зачинено,0,1,1,0
+tesseract,Vydno Pilot Regular,ukr,20,small,Ґрати зачинено,Грати зачинено,0,1,1,0
+tesseract,Vydno Pilot Regular,ukr,20,blur,Ґрати зачинено,Грати зачинено,0,1,1,0
+tesseract,Vydno Pilot Regular,ukr,20,dark,Ґрати зачинено,Грати зачинено,0,1,1,0
+tesseract,Vydno Pilot Regular,ukr,20,clean,Потрібна допомога,Потрібна допомога,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,small,Потрібна допомога,Потрібна допомога,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,blur,Потрібна допомога,Потрібна допомога,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,dark,Потрібна допомога,Потрібна допомога,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,clean,Увага на міст,Увага на міст,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,small,Увага на міст,Увага на міст,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,blur,Увага на міст,Увага на міст,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,dark,Увага на міст,Увага на міст,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,clean,Захопити прапор,Захопити прапор,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,small,Захопити прапор,Захопити прапор,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,blur,Захопити прапор,Захопити прапор,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,dark,Захопити прапор,Захопити прапор,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,clean,Таємна кімната,Таємна кімната,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,small,Таємна кімната,Таємна кімната,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,blur,Таємна кімната,Таємна кімната,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,dark,Таємна кімната,Таємна кімната,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,clean,Гучність музики,Гучність музики,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,small,Гучність музики,Гучність музики,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,blur,Гучність музики,Гучність музики,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,dark,Гучність музики,Гучність музики,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,clean,Пауза в грі,Пауза в грі,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,small,Пауза в грі,Пауза в грі,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,blur,Пауза в грі,Пауза в грі,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,dark,Пауза в грі,Пауза в грі,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,clean,Змінити зброю,Змінити зброю,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,small,Змінити зброю,Змінити зброю,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,blur,Змінити зброю,Змінити зброю,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,dark,Змінити зброю,Змінити зброю,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,clean,Успішна атака,Успішна атака,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,small,Успішна атака,Успішна атака,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,blur,Успішна атака,Успішна атака,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,dark,Успішна атака,Успішна атака,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,clean,Трофей здобуто,Трофей здобуто,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,small,Трофей здобуто,Трофей здобуто,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,blur,Трофей здобуто,Трофей здобуто,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,dark,Трофей здобуто,Трофей здобуто,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,clean,Немає набоїв,Немає набоїв,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,small,Немає набоїв,Немає набоїв,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,blur,Немає набоїв,Немає набоїв,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,dark,Немає набоїв,Немає набоїв,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,clean,Швидке збереження,Швидке збереження,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,small,Швидке збереження,Швидке збереження,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,blur,Швидке збереження,Швидке збереження,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,dark,Швидке збереження,Швидке збереження,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,clean,Вихід до міста,Вихід до міста,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,small,Вихід до міста,Вихід до міста,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,blur,Вихід до міста,Вихід до міста,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,dark,Вихід до міста,Вихід до міста,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,clean,Рівень пройдено,Рівень пройдено,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,small,Рівень пройдено,Рівень пройдено,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,blur,Рівень пройдено,Рівень пройдено,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,dark,Рівень пройдено,Рівень пройдено,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,clean,Загін відступає,Загін відступає,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,small,Загін відступає,Загін відступає,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,blur,Загін відступає,Загін відступає,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,dark,Загін відступає,Загін відступає,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,clean,Три життя,Три життя,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,small,Три життя,Три життя,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,blur,Три життя,Три життя,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,dark,Три життя,Три життя,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,clean,Другий шанс,Другий шанс,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,small,Другий шанс,Другий шанс,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,blur,Другий шанс,Другий шанс,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,dark,Другий шанс,Другий шанс,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,clean,Готовий до бою,Готовий до бою,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,small,Готовий до бою,Готовий до бою,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,blur,Готовий до бою,Готовий до бою,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,20,dark,Готовий до бою,Готовий до бою,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,clean,Турнір розпочато,Турнір розпочато,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,small,Турнір розпочато,Турнір розпочато,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,blur,Турнір розпочато,Турнір розпочато,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,dark,Турнір розпочато,Турнір розпочато,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,clean,Удар мечем,Удар мечем,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,small,Удар мечем,Удар мечем,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,blur,Удар мечем,Удар мечем,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,dark,Удар мечем,Удар мечем,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,clean,Гравець у мережі,Гравець у мережі,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,small,Гравець у мережі,Гравець у мережі,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,blur,Гравець у мережі,Гравець у мережі,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,dark,Гравець у мережі,Гравець у мережі,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,clean,Тут небезпечно,Тут небезпечно,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,small,Тут небезпечно,Тут небезпечно,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,blur,Тут небезпечно,тут небезпечно,0,1,0,1
+tesseract,Vydno Pilot Regular,ukr,28,dark,Тут небезпечно,Тут небезпечно,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,clean,Утримуйте позицію,Утримуйте позицію,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,small,Утримуйте позицію,Утримуйте позицію,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,blur,Утримуйте позицію,Утримуйте позицію,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,dark,Утримуйте позицію,Утримуйте позицію,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,clean,Група готова,Група готова,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,small,Група готова,Група готова,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,blur,Група готова,Група готова,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,dark,Група готова,Група готова,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,clean,РАНГ КОМАНДИ,РАНГ КОМАНДИ,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,small,РАНГ КОМАНДИ,РАНГ КОМАНДИ,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,blur,РАНГ КОМАНДИ,РАНГ КОМАНДИ,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,dark,РАНГ КОМАНДИ,РАНГ КОМАНДИ,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,clean,Увійти до гри,Увійти до гри,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,small,Увійти до гри,Увійти до гри,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,blur,Увійти до гри,Увійти до гри,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,dark,Увійти до гри,Увійти до гри,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,clean,Туман війни,Туман війни,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,small,Туман війни,Туман війни,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,blur,Туман війни,Туман війни,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,dark,Туман війни,Туман війни,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,clean,Грати з друзями,Грати з друзями,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,small,Грати з друзями,Грати з друзями,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,blur,Грати з друзями,Грати з друзями,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,dark,Грати з друзями,Грати з друзями,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,clean,Удар у спину,Удар у спину,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,small,Удар у спину,Удар у спину,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,blur,Удар у спину,Удар у спину,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,dark,Удар у спину,Удар у спину,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,clean,Точка збору,Точка збору,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,small,Точка збору,Точка збору,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,blur,Точка збору,Точка збору,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,dark,Точка збору,Точка збору,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,clean,Відкрити мапу,Відкрити мапу,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,small,Відкрити мапу,Відкрити мапу,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,blur,Відкрити мапу,Відкрити мапу,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,dark,Відкрити мапу,Відкрити мапу,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,clean,Ворог поруч,Ворог поруч,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,small,Ворог поруч,Ворог поруч,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,blur,Ворог поруч,Ворог поруч,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,dark,Ворог поруч,Ворог поруч,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,clean,Захист бази,Захист бази,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,small,Захист бази,Захист бази,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,blur,Захист бази,Захист бази,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,dark,Захист бази,Захист бази,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,clean,Кінець раунду,Кінець раунду,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,small,Кінець раунду,Кінець раунду,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,blur,Кінець раунду,Кінець раунду,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,dark,Кінець раунду,Кінець раунду,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,clean,Вибір героя,Вибір героя,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,small,Вибір героя,Вибір героя,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,blur,Вибір героя,Вибір героя,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,dark,Вибір героя,Вибір героя,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,clean,Головне меню,Головне меню,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,small,Головне меню,Головне меню,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,blur,Головне меню,Головне меню,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,dark,Головне меню,Головне меню,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,clean,Повторити місію,Повторити місію,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,small,Повторити місію,Повторити місію,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,blur,Повторити місію,Повторити місію,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,dark,Повторити місію,Повторити місію,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,clean,Час вийшов,Час вийшов,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,small,Час вийшов,Час вийшов,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,blur,Час вийшов,Час вийшов,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,dark,Час вийшов,Час вийшов,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,clean,Знайдено ключ,Знайдено ключ,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,small,Знайдено ключ,Знайдено ключ,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,blur,Знайдено ключ,Знайдено ключ,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,dark,Знайдено ключ,Знайдено ключ,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,clean,Бонус за швидкість,Бонус за швидкість,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,small,Бонус за швидкість,Бонус за швидкість,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,blur,Бонус за швидкість,Бонус за швидкість,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,dark,Бонус за швидкість,Бонус за швидкість,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,clean,Ґрати зачинено,Грати зачинено,0,1,1,0
+tesseract,Vydno Pilot Regular,ukr,28,small,Ґрати зачинено,Грати зачинено,0,1,1,0
+tesseract,Vydno Pilot Regular,ukr,28,blur,Ґрати зачинено,Грати зачинено,0,1,1,0
+tesseract,Vydno Pilot Regular,ukr,28,dark,Ґрати зачинено,Грати зачинено,0,1,1,0
+tesseract,Vydno Pilot Regular,ukr,28,clean,Потрібна допомога,Потрібна допомога,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,small,Потрібна допомога,Потрібна допомога,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,blur,Потрібна допомога,Потрібна допомога,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,dark,Потрібна допомога,Потрібна допомога,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,clean,Увага на міст,Увага на міст,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,small,Увага на міст,Увага на міст,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,blur,Увага на міст,Увага на міст,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,dark,Увага на міст,Увага на міст,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,clean,Захопити прапор,Захопити прапор,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,small,Захопити прапор,Захопити прапор,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,blur,Захопити прапор,Захопити прапор,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,dark,Захопити прапор,Захопити прапор,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,clean,Таємна кімната,Таємна кімната,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,small,Таємна кімната,Таємна кімната,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,blur,Таємна кімната,Таємна кімната,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,dark,Таємна кімната,Таємна кімната,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,clean,Гучність музики,Гучність музики,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,small,Гучність музики,Гучність музики,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,blur,Гучність музики,Гучність музики,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,dark,Гучність музики,Гучність музики,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,clean,Пауза в грі,Пауза в грі,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,small,Пауза в грі,Пауза в грі,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,blur,Пауза в грі,Пауза в грі,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,dark,Пауза в грі,Пауза в грі,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,clean,Змінити зброю,Змінити зброю,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,small,Змінити зброю,Змінити зброю,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,blur,Змінити зброю,Змінити зброю,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,dark,Змінити зброю,Змінити зброю,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,clean,Успішна атака,Успішна атака,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,small,Успішна атака,Успішна атака,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,blur,Успішна атака,Успішна атака,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,dark,Успішна атака,Успішна атака,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,clean,Трофей здобуто,Трофей здобуто,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,small,Трофей здобуто,Трофей здобуто,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,blur,Трофей здобуто,Трофей здобуто,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,dark,Трофей здобуто,Трофей здобуто,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,clean,Немає набоїв,Немає набоїв,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,small,Немає набоїв,Немає набоїв,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,blur,Немає набоїв,Немає набоїв,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,dark,Немає набоїв,Немає набоїв,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,clean,Швидке збереження,Швидке збереження,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,small,Швидке збереження,Швидке збереження,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,blur,Швидке збереження,Швидке збереження,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,dark,Швидке збереження,Швидке збереження,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,clean,Вихід до міста,Вихід до міста,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,small,Вихід до міста,Вихід до міста,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,blur,Вихід до міста,Вихід до міста,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,dark,Вихід до міста,Вихід до міста,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,clean,Рівень пройдено,Рівень пройдено,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,small,Рівень пройдено,Рівень пройдено,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,blur,Рівень пройдено,Рівень пройдено,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,dark,Рівень пройдено,Рівень пройдено,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,clean,Загін відступає,Загін відступає,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,small,Загін відступає,Загін відступає,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,blur,Загін відступає,Загін відступає,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,dark,Загін відступає,Загін відступає,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,clean,Три життя,Три життя,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,small,Три життя,три життя,0,1,0,1
+tesseract,Vydno Pilot Regular,ukr,28,blur,Три життя,три життя,0,1,0,1
+tesseract,Vydno Pilot Regular,ukr,28,dark,Три життя,Три життя,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,clean,Другий шанс,Другий шанс,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,small,Другий шанс,Другий шанс,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,blur,Другий шанс,Другий шанс,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,dark,Другий шанс,Другий шанс,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,clean,Готовий до бою,Готовий до бою,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,small,Готовий до бою,Готовий до бою,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,blur,Готовий до бою,Готовий до бою,1,0,1,0
+tesseract,Vydno Pilot Regular,ukr,28,dark,Готовий до бою,Готовий до бою,1,0,1,0
