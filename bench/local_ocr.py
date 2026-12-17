@@ -11,6 +11,7 @@ import warnings
 from tempfile import TemporaryDirectory
 
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
+from scoring import score_text
 from ocr_models import MODELS, verify
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -101,7 +102,7 @@ def worker(engine, folder):
 
 
 def report(cases, engines, folder, out):
-    totals = defaultdict(lambda: [0, 0, 0, 0])
+    totals = defaultdict(lambda: [0] * 6)
     rows = []
     for engine in engines:
         reads = json.loads((folder / f"{engine}.json").read_text(encoding="utf-8"))
@@ -110,23 +111,28 @@ def report(cases, engines, folder, out):
         for key, font, group, px, effect, expected in cases:
             read = reads[key]
             errors = distance(expected, read)
-            rows.append([engine, font, group, px, effect, expected, read, int(not errors), errors])
+            adjusted = distance(score_text(group, expected), score_text(group, read))
+            rows.append([engine, font, group, px, effect, expected, read, int(not errors), errors,
+                         int(not adjusted), adjusted])
             counts = totals[engine, font, group]
             counts[0] += 1
             counts[1] += int(not errors)
             counts[2] += errors
             counts[3] += len(expected)
+            counts[4] += int(not adjusted)
+            counts[5] += adjusted
     out.mkdir(parents=True, exist_ok=True)
     with (out / "readings.csv").open("w", encoding="utf-8", newline="") as file:
         writer = csv.writer(file)
-        writer.writerow("engine font group px effect expected read exact edits".split())
+        writer.writerow("engine font group px effect expected read exact edits accepted adjusted_edits".split())
         writer.writerows(rows)
     with (out / "summary.csv").open("w", encoding="utf-8", newline="") as file:
         writer = csv.writer(file)
-        writer.writerow("engine font group attempts exact edits characters cer".split())
-        for key, (n, hits, errors, chars) in totals.items():
-            writer.writerow([*key, n, hits, errors, chars, round(errors/chars, 6)])
-            print(*key, f"{hits}/{n} CER {errors/chars:.1%}")
+        writer.writerow("engine font group attempts exact edits characters cer accepted adjusted_edits adjusted_cer".split())
+        for key, (n, hits, errors, chars, passed, adjusted) in totals.items():
+            writer.writerow([*key, n, hits, errors, chars, round(errors/chars, 6),
+                             passed, adjusted, round(adjusted/chars, 6)])
+            print(*key, f"accepted {passed}/{n} adjusted CER {adjusted/chars:.1%} (strict {hits}/{n})")
 
 
 def main():

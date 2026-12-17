@@ -31,6 +31,12 @@ Engine keys are `paddle`, `easy` and `tesseract`. Each runs in a separate proces
 
 The corpus contains 10 Ukrainian strings and six each of English words, ambiguous codes and timers. It uses 12, 16, 20 and 28 px with four pixels of white padding around the font bounding box. Ukrainian gets the Ukrainian or Cyrillic model. Other groups get English. Timers use the default colon. The optional small and blur conditions use two-thirds bilinear scaling and Gaussian blur with a radius of 0.9 pixels, respectively. Neither is cumulative.
 
+## Scoring Ukrainian OCR
+
+Use `accepted` and `adjusted_cer` for current font comparisons. The [shared scoring rule](../bench/scoring.py) treats г and ґ as equivalent, and Г and Ґ as equivalent, only in Ukrainian text groups. Case, other letters, spacing and punctuation still count. Both strings are mapped before computing edit distance. For example, ґрати → грати passes, while ґрати → гпати still has one error.
+
+Keep `expected`, `read`, `exact`, `edits` and `cer` unchanged for strict analysis. The Tesseract.js scripts also report `accepted` alongside `exact`. Use strict results when specifically evaluating the distinction between Г and Ґ. Archived baseline tables use strict scores.
+
 ## Vydno Pilot 0.012 baseline
 
 [All 672 readings](local-ocr-0.012/readings.csv) · [Summary including Roboto](local-ocr-0.012/summary.csv)

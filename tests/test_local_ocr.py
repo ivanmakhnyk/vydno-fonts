@@ -14,6 +14,26 @@ import ocr_models
 
 
 class LocalOCRChecks(unittest.TestCase):
+    def test_ukrainian_policy(self):
+        from scoring import accepted
+        self.assertTrue(accepted("ukr", "Ґанок і грати", "Ганок і ґрати"))
+        self.assertTrue(accepted("ukr-check", "г", "ґ"))
+        for expected, read in [("Ґ", "г"), ("Ї", "І"), ("ґрати", "гпати"), ("г", "")]:
+            self.assertFalse(accepted("ukr", expected, read))
+        self.assertFalse(accepted("codes", "г", "ґ"))
+
+    def test_adjusted_report(self):
+        cases = [("a", "Pilot", "ukr", 16, "clean", "Ґґ"),
+                 ("b", "Pilot", "ukr", 16, "clean", "ґї")]
+        with TemporaryDirectory() as tmp, patch("builtins.print"):
+            folder = Path(tmp)
+            (folder / "test.json").write_text(json.dumps({"a":"Гг", "b":"гі"}))
+            local_ocr.report(cases, ["test"], folder, folder)
+            with (folder / "summary.csv").open(encoding="utf-8") as file:
+                summary, = csv.DictReader(file)
+            self.assertEqual((summary["exact"], summary["accepted"]), ("0", "1"))
+            self.assertEqual((summary["cer"], summary["adjusted_cer"]), ("1.0", "0.25"))
+
     def test_distance(self):
         for target, read, edits in [("Ґанок", "Ганок", 1), ("Ї", "ї", 1),
                                     ("00:17", "0017", 1), ("0Oo", "", 3),

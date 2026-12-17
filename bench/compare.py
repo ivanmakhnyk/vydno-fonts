@@ -5,6 +5,7 @@ from pathlib import Path
 import random
 import subprocess
 import sys
+from scoring import accepted
 from tempfile import TemporaryDirectory
 
 from run import ROOT, FONTS, Image, ImageDraw, ImageFont, SIZES
@@ -61,7 +62,8 @@ def compare(folder, baseline, ukrainian):
         reads = {r["id"]: r["text"] for r in json.loads(
             (folder / "reads.json").read_text(encoding="utf-8-sig"))}
     assert reads.keys() == cases.keys()
-    return [(*case, reads[k], int(reads[k] == case[-1])) for k, case in cases.items()]
+    return [(*case, reads[k], int(reads[k] == case[-1]), accepted(case[0], case[-1], reads[k]))
+            for k, case in cases.items()]
 
 
 if __name__ == "__main__":
@@ -72,7 +74,7 @@ if __name__ == "__main__":
     filename = "compare-ukr.csv" if ukrainian else "compare-en.csv"
     with (WORK / filename).open("w", newline="", encoding="utf-8") as out:
         writer = csv.writer(out)
-        writer.writerow("group mode px effect expected read exact".split())
+        writer.writerow("group mode px effect expected read exact accepted".split())
         writer.writerows(rows)
     for group, mode in sorted({r[:2] for r in rows}):
         subset = [r for r in rows if r[:2] == (group, mode)]
