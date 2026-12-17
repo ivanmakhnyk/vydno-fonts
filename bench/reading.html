@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reading study · Vydno</title>
+<style>
+@font-face{font-family:FaceA;src:url(data:font/woff2;base64,@A@)}
+@font-face{font-family:FaceB;src:url(data:font/ttf;base64,@B@)}
+*{box-sizing:border-box}body{margin:0;background:#f1f4f8;color:#182236;font:17px/1.5 system-ui}
+main{max-width:680px;margin:6vh auto;padding:24px}header{color:#2453b5;font-weight:bold;letter-spacing:.1em;font-size:13px}
+section{background:white;border-radius:16px;padding:24px;margin-top:20px}button,input,select{font:inherit;padding:12px;border:1px solid #8794aa;border-radius:8px;max-width:100%}button,a{cursor:pointer;background:#184ec0;color:white;border:0;padding:12px 20px;display:inline-block;border-radius:8px}input{width:100%;margin-bottom:16px}#target{height:120px;display:grid;place-items:center;user-select:none;white-space:pre}progress{width:100%}small{color:#495775}button:disabled{opacity:.5}
+</style>
+<main><header>VYDNO / READING STUDY</header><section id="panel">
+<h1>Read, hide, recall</h1>
+<p>Compare two anonymous settings in four blocks of 12 trials. Use the same screen and zoom throughout. You will need Ukrainian and English keyboards.</p>
+<p>Read each item once. Press Space or choose Hide as soon as you finish reading. Then type exactly what you saw, including spaces, case and punctuation. Typing time is excluded.</p>
+<p>Rate eye strain before and after each block. Stop at any time by closing this page. No responses leave your device. Results are lost on reload unless downloaded at the end.</p>
+<button id="start" disabled>Loading fonts…</button></section></main>
+<script>
+const panel=document.querySelector('#panel'), start=document.querySelector('#start');
+const groups={
+ codes:'B80l S51I 0OoB lI18 O5S0 B8Il 1lIO S8B5 80Ol 5S1I l1B8 O0I5 8B5S 0O1l IS58 1IlB'.split(' '),
+ timer:'15:08 07:51 38:05 12:46 50:23 41:38 09:16 25:44 18:07 54:31 06:25 31:59 17:03 46:20 52:17 23:48'.split(' '),
+ words:['Нова гра','Зміна зброї','Пошук групи','Почати бій','Мапа світу','Готова команда','Захист міста','Удар зліва','Зона ризику','Ваша черга','Сила героя','Тиха хода','Зміна плану','Гра триває','Карта бою','Вихід з гри']
+};
+function shuffle(items){
+ for(let i=items.length-1;i>0;i--){
+  const j=Math.floor(Math.random()*(i+1));[items[i],items[j]]=[items[j],items[i]];
+ }
+ return items;
+}
+const order=Math.random()<.5?'ABBA':'BAAB', trials=[], ratings=[], results=[];
+for(const pool of Object.values(groups))shuffle(pool);
+for(let b=0;b<4;b++){
+ const batch=[];
+ for(const [kind,pool] of Object.entries(groups))
+  for(const px of [12,16,16,20])batch.push({block:b+1,face:order[b],kind,px,text:pool.pop()});
+ trials.push(...shuffle(batch));
+}
+const faces={A:'Pilot 0.015 with task features',B:'Roboto Regular'};
+let index=0, hide=null, interrupted=false;
+function button(label,fn){
+ const el=document.createElement('button');el.textContent=label;el.onclick=fn;panel.append(el);return el;
+}
+function rating(before){
+ const block=before?index/12+1:index/12;
+ panel.innerHTML='<h2>Block '+block+' of 4 · '+(before?'Before':'After')+'</h2><label>Eye strain right now <select required><option value="">Choose</option>'+Array.from({length:11},(_,n)=>'<option>'+n+'</option>').join('')+'</select></label><p>0 = none · 10 = extreme</p>';
+ const select=panel.querySelector('select');
+ button(before?'Begin block':'Continue',()=>{
+  if(!select.reportValidity())return;
+  ratings.push({block,face:order[block-1],before,value:Number(select.value)});
+  if(before)show();else if(index===48)finish();else rating(true);
+ });
+}
+function show(){
+ const item=trials[index];
+ panel.innerHTML='<progress value="'+index+'" max="48"></progress><small>Trial '+(index+1)+' / 48 · '+item.kind+'</small><div id="target"></div>';
+ const t=document.querySelector('#target');
+ t.style.font=item.px+'px Face'+item.face;
+ if(item.face==='A')t.style.fontFeatureSettings='"'+({codes:'ss02',timer:'ss03',words:'ss04'})[item.kind]+'" 1';
+ const btn=button('Hide',()=>hide?.());btn.disabled=true;
+ interrupted=false;
+ requestAnimationFrame(()=>requestAnimationFrame(()=>{
+  t.textContent=item.text;const began=performance.now();btn.disabled=false;
+  hide=()=>{
+   hide=null;
+   const ms=Math.round(performance.now()-began);
+   panel.innerHTML='<form><label>Type what you read<input required autocomplete="off" autocapitalize="off" spellcheck="false"></label><button>Submit</button></form>';
+   const input=panel.querySelector('input');input.focus();
+   panel.querySelector('form').onsubmit=e=>{
+    e.preventDefault();
+    results.push({...item,ms,interrupted,answer:input.value,correct:item.text===input.value});
+    index++;if(index%12===0)rating(false);else show();
+   };
+  };
+ }));
+}
+document.addEventListener('keydown',e=>{if(e.code==='Space'&&hide){e.preventDefault();if(!e.repeat)hide();}});
+document.addEventListener('visibilitychange',()=>{if(document.hidden&&hide)interrupted=true;});
+function finish(){
+ panel.innerHTML='<h1>Session complete</h1><p>Median reading time uses correct, uninterrupted trials. Accuracy excludes interrupted trials. Eye strain is the mean change across two blocks.</p>';
+ for(const face of ['A','B']){
+  const rows=results.filter(r=>r.face===face&&!r.interrupted);
+  const hits=rows.filter(r=>r.correct).map(r=>r.ms).sort((a,b)=>a-b);
+  const n=hits.length;
+  const delta=ratings.filter(r=>r.face===face).reduce((s,r)=>s+(r.before?-1:1)*r.value,0)/2;
+  const p=document.createElement('p');
+  p.textContent=faces[face]+' · '+n+'/'+rows.length+' correct · '+(n?(hits[Math.floor(n/2)]+hits[Math.floor((n-1)/2)])/2+' ms':'no timing')+' · strain Δ '+delta;
+  panel.append(p);
+ }
+ const a=document.createElement('a');a.textContent='Download anonymous results';
+ a.href=URL.createObjectURL(new Blob([JSON.stringify({order,faces,results,ratings},null,2)],{type:'application/json'}));
+ a.download='reading-study.json';panel.append(a);
+}
+Promise.all(['A','B'].map(f=>document.fonts.load('16px Face'+f))).then(fonts=>{
+ if(fonts.some(x=>!x.length))throw Error();
+ start.disabled=false;start.textContent='Start';start.onclick=()=>rating(true);
+}).catch(()=>start.textContent='Font loading failed. Rebuild the study.');
+</script></html>

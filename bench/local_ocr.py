@@ -39,7 +39,8 @@ def distance(a, b):
     return previous[-1]
 
 
-def render(folder, fonts, effects, settings=Settings(), sizes=(12, 16, 20, 28), groups=None, quick=False):
+def render(folder, fonts, effects, settings=Settings(), sizes=(12, 16, 20, 28), groups=None, quick=False,
+           profiles=False):
     cases = []
     for path in fonts:
         for px in sizes:
@@ -49,9 +50,11 @@ def render(folder, fonts, effects, settings=Settings(), sizes=(12, 16, 20, 28), 
                 if groups and group not in groups:
                     continue
                 for text in samples[:1] if quick else samples:
-                    left, top, right, bottom = font.getbbox(text)
+                    feature = {"codes": "ss02", "timer": "ss03"}.get(group, "ss04")
+                    options = {"features": [feature]} if profiles else {}
+                    left, top, right, bottom = font.getbbox(text, **options)
                     line = Image.new("RGB", (right-left+8, bottom-top+8), "white")
-                    ImageDraw.Draw(line).text((4-left, 4-top), text, font=font, fill="black")
+                    ImageDraw.Draw(line).text((4-left, 4-top), text, font=font, fill="black", **options)
                     for effect in effects:
                         lang = "ukr" if group == "ukr" else "eng"
                         key = f"{lang}-{len(cases):05}"
@@ -174,6 +177,7 @@ def report(cases, engines, folder, out):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--profiles", action="store_true", help="Enable Pilot ss02/ss03/ss04 by task")
     parser.add_argument("--game-lines", action="store_true", help="Use only the Ukrainian game holdout")
     parser.add_argument("--engines", nargs="+", choices=(*ENGINES, "windows", "js"), default=ENGINES)
     parser.add_argument("--fonts", nargs="+", type=Path, default=sorted((ROOT / "outputs").glob("Vydno*.ttf")))
@@ -207,7 +211,8 @@ def main():
     WORK.mkdir(exist_ok=True)
     with TemporaryDirectory(dir=WORK) as tmp:
         folder = Path(tmp)
-        cases = render(folder, args.fonts, effects, settings, args.sizes, args.groups, args.quick)
+        cases = render(folder, args.fonts, effects, settings, args.sizes, args.groups, args.quick,
+                       args.profiles)
         if args.save_images or args.generate_only:
             export(cases, folder, args.out / "samples", settings)
             print(f"Saved {len(cases)} images")
