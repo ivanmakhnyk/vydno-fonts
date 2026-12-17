@@ -15,6 +15,10 @@ python -m venv .venv
 
 The build writes the Pilot TTF and WOFF2, copies the license, embeds the WOFF2 in `outputs/Vydno.html`, and generates the playground catalog in `outputs/fonts.js`. It reads the final WOFF2 to build `outputs/glyph-data.js` for the [Glyphs page](https://ivanmakhnyk.github.io/vydno-fonts/glyphs.html). It leaves the static site source files and reference fonts in place.
 
+## Local recognition tests
+
+[Run PaddleOCR, EasyOCR and native Tesseract](local-ocr.md) on the same images and compare exact matches and character error rates. The optional OCR dependencies are isolated from the build.
+
 ## Where to make changes
 
 | File | Purpose |
