@@ -4,7 +4,7 @@ Vydno is a typeface for interfaces and games. It explores two questions. Can a p
 
 **[Try the font playground](https://ivanmakhnyk.github.io/vydno-fonts/)** · [Browse glyphs](https://ivanmakhnyk.github.io/vydno-fonts/glyphs.html) · [Download TTF](https://ivanmakhnyk.github.io/vydno-fonts/VydnoPilot-Regular.ttf) · [Download WOFF2](https://ivanmakhnyk.github.io/vydno-fonts/VydnoPilot-Regular.woff2)
 
-## Try Vydno Pilot 0.012
+## Try Vydno Pilot 0.013
 
 Pilot Regular covers 798 Unicode code points. It includes Ukrainian, English, Polish, printable ASCII, all of Latin-1 Supplement and Latin Extended-A, and additional letters such as ẞ. The complete Box Drawing and Block Elements ranges sit alongside selected interface icons, keyboard symbols, game pieces, and mathematical notation.
 
@@ -69,4 +69,4 @@ You can use Vydno in free and commercial projects under the **SIL Open Font Lice
 
 ## For developers
 
-[Build, test, and publish](docs/development.md) · [Glyph geometry](docs/geometry.md) · [Local OCR comparison](docs/local-ocr.md) · [Timer benchmark](docs/ocr-0.012.md) · [Roadmap](docs/development.md#roadmap)
+[Build, test, and publish](docs/development.md) · [Glyph geometry](docs/geometry.md) · [Local OCR comparison](docs/local-ocr.md) · [Pilot 0.013 results](docs/pilot-0.013.md) · [Roadmap](docs/development.md#roadmap)

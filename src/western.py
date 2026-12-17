@@ -73,12 +73,14 @@ def mark(kind, high):
         0x306: "M-163 153 H-82 Q-76 74 0 74 Q76 74 82 153 H163 Q152 -2 0 -2 Q-152 -2 -163 153Z",
         0x307: oval(0,68,61,61),
         0x308: join(oval(-103,68,58,58),oval(103,68,58,58)),
-        0x30a: ring(0,89,101,96,53),
-        0x30b: join("M-154 0 L-75 164 H33 L-73 0Z","M0 0 L78 164 H190 L81 0Z"),
+        0x30a: ring(0,106,120,106,52),
+        0x30b: join("M-196 0 L-125 164 H-17 L-110 0Z","M35 0 L106 164 H214 L121 0Z"),
         0x30c: "M-183 154 L-55 0 H55 L183 154 H69 L0 72 L-69 154Z",
     }[kind]
     if high:
-        return shift(m,0,761,1,.73 if kind == 0x30a else .83)
+        if kind == 0x30a:
+            return ring(0,820,113,80,42)
+        return shift(m,0,761,1,.83)
     return shift(m,0,603)
 
 
@@ -102,10 +104,16 @@ for ch in map(chr,[*range(192,384),0x1e80,0x1e81,0x1e82,0x1e83,0x1e84,0x1e85,0x1
         if base == "g":
             accent_path = "M337 794 H423 L361 604 H233Z"
     elif kind == 0x328:
-        accent_path = shift(ogonek, {"I":331, "i":168, "u":465}.get(base, cx+76))
+        anchors = {"A":615, "E":520, "e":386, "I":331, "i":168, "u":552}
+        accent_path = shift(ogonek, anchors.get(base, cx+76))
+        if base == "a":
+            # Start directly below the right stem, clear of the bowl.
+            accent_path = """M415 10 H509 V-18 Q417 -81 417 -126
+                Q417 -167 511 -133 L530 -198 Q491 -222 435 -222
+                Q336 -222 336 -135 Q336 -82 415 -28Z"""
     elif kind == 0x30c and base in "dltL":
-        px = {"d":620,"l":256,"t":305,"L":270}[base]
-        accent_path = shift("M0 770 H112 L57 561 H-16Z",px)
+        px = {"d":620,"l":256,"t":340,"L":270}[base]
+        accent_path = shift("M0 770 H112 L57 561 H-16Z",px, 42 if base == "t" else 0)
         width = max(width,px+129)
     else:
         if base in "ij":
