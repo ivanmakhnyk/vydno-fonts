@@ -2,6 +2,8 @@
 
 The [runner](../bench/local_ocr.py) renders each single line once and sends the same PNG to each recognizer. Use it to compare font changes on cropped text. For an OCR engine that first locates text on the screen, see the [Windows OCR benchmark](ocr.md). The [Tesseract.js tests](stress-0.011.md) remain available separately.
 
+[Generate the full test gallery](sample-images.md) with 14 conditions, or run the same images through all five adapters.
+
 ## Set up once
 
 Tested with Python 3.12.9 on Windows x64, CPU only. Run these PowerShell commands from the repository root with uv installed. The OCR environment is separate from the font build environment.
