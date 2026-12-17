@@ -54,7 +54,7 @@ Tests check character coverage, bounds, metrics, licensing, TTF and WOFF2 consis
 
 ## Coverage and weight
 
-Version 0.016 maps 798 code points to 775 encoded glyphs. The font has 799 glyphs including 21 discretionary ligatures, a timer colon, a narrow zero, and the missing-glyph placeholder. Several code points share a glyph. Spaces have nonzero advances and no visible outline. The Ukrainian, English, and Polish sets contain 66, 52, and 64 precomposed letters, respectively, with 136 distinct letters across the sets.
+Version 0.017 maps 798 code points to 775 encoded glyphs. The font has 802 glyphs including 21 discretionary ligatures, a timer colon, two alternate zeros, two label digits, and the missing-glyph placeholder. Several code points share a glyph. Spaces have nonzero advances and no visible outline. The Ukrainian, English, and Polish sets contain 66, 52, and 64 precomposed letters, respectively, with 136 distinct letters across the sets.
 
 The build applies minimum sidebearings to uppercase and lowercase letters after assembling accents. Review the final metrics in the generated inventory when changing outlines. Pair adjustments in the OpenType `kern` feature are separate from the individual advances. Check the effect with kerning enabled and disabled.
 
@@ -90,6 +90,7 @@ Check the [live playground](https://ivanmakhnyk.github.io/vydno-fonts/) after th
 | 0.013 · complete | Letter spacing, pair kerning, digits and diacritics | [Geometry and recognition results](pilot-0.013.md) |
 | 0.014 · complete | Word spacing and [kerning classes](../src/kerning.py) | [Spacing study and held-out game lines](pilot-0.014.md) |
 | 0.015 · complete | Optional spacing profiles | [OCR and participant study](pilot-0.015.md) |
+| 0.017 · draft | Narrower code zero and distinct label digits | [OCR comparison](pilot-0.017.md) |
 | 0.016 · draft | Optional narrow zero and wider word spacing | [Paired challenge and regression checks](pilot-0.016.md) |
 | Ukrainian UI | Review spacing and punctuation in context | Check buttons, settings, and notifications for font fallback |
 | Latin | Review Polish accents and mixed-script identifiers | Test words and codes separately and group errors by character pair |

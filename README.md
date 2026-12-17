@@ -4,9 +4,9 @@ Vydno is a typeface for interfaces and games. It explores two questions. Can a p
 
 **[Try the font playground](https://ivanmakhnyk.github.io/vydno-fonts/)** · [Browse glyphs](https://ivanmakhnyk.github.io/vydno-fonts/glyphs.html) · [Download TTF](https://ivanmakhnyk.github.io/vydno-fonts/VydnoPilot-Regular.ttf) · [Download WOFF2](https://ivanmakhnyk.github.io/vydno-fonts/VydnoPilot-Regular.woff2)
 
-## Try Vydno Pilot 0.016
+## Try Vydno Pilot 0.017
 
-The [optional spacing profiles](docs/pilot-0.016.md) target mixed identifiers, scaled timers and short labels. Enable one at a time in the playground or with CSS, for example `font-feature-settings: "ss03" 1` for timers. The default spacing remains unchanged.
+The [optional spacing profiles](docs/pilot-0.017.md) target mixed identifiers, scaled timers and short labels. Enable one at a time in the playground or with CSS, for example `font-feature-settings: "ss03" 1` for timers. The default spacing remains unchanged.
 
 Pilot Regular covers 798 Unicode code points. It includes Ukrainian, English, Polish, printable ASCII, all of Latin-1 Supplement and Latin Extended-A, and additional letters such as ẞ. The complete Box Drawing and Block Elements ranges sit alongside selected interface icons, keyboard symbols, game pieces, and mathematical notation.
 
