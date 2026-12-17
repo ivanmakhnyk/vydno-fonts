@@ -1,0 +1,289 @@
+font,scale,px,theme,expected,read,exact
+Vydno Pilot,native,12,light,0123456789,0123456789,1
+Vydno Pilot,reduced,12,light,0123456789,,0
+Vydno Pilot,native,12,light,110080,110080,1
+Vydno Pilot,reduced,12,light,110080,,0
+Vydno Pilot,native,12,light,398652,398652,1
+Vydno Pilot,reduced,12,light,398652,,0
+Vydno Pilot,native,12,light,00:17,00:17,1
+Vydno Pilot,reduced,12,light,00:17,,0
+Vydno Pilot,native,12,light,12:56,12:56,1
+Vydno Pilot,reduced,12,light,12:56,,0
+Vydno Pilot,native,12,light,87/100,87/100,1
+Vydno Pilot,reduced,12,light,87/100,,0
+Vydno Pilot,native,12,dark,0123456789,0123456789,1
+Vydno Pilot,reduced,12,dark,0123456789,,0
+Vydno Pilot,native,12,dark,110080,110080,1
+Vydno Pilot,reduced,12,dark,110080,,0
+Vydno Pilot,native,12,dark,398652,398652,1
+Vydno Pilot,reduced,12,dark,398652,,0
+Vydno Pilot,native,12,dark,00:17,00:17,1
+Vydno Pilot,reduced,12,dark,00:17,,0
+Vydno Pilot,native,12,dark,12:56,12:56,1
+Vydno Pilot,reduced,12,dark,12:56,,0
+Vydno Pilot,native,12,dark,87/100,87/100,1
+Vydno Pilot,reduced,12,dark,87/100,,0
+Vydno Pilot,native,16,light,0123456789,0123456789,1
+Vydno Pilot,reduced,16,light,0123456789,0123456789,1
+Vydno Pilot,native,16,light,110080,110080,1
+Vydno Pilot,reduced,16,light,110080,11B,0
+Vydno Pilot,native,16,light,398652,398652,1
+Vydno Pilot,reduced,16,light,398652,398652,1
+Vydno Pilot,native,16,light,00:17,00:17,1
+Vydno Pilot,reduced,16,light,00:17,00:17,1
+Vydno Pilot,native,16,light,12:56,12:56,1
+Vydno Pilot,reduced,16,light,12:56,,0
+Vydno Pilot,native,16,light,87/100,87/100,1
+Vydno Pilot,reduced,16,light,87/100,87/100,1
+Vydno Pilot,native,16,dark,0123456789,0123456789,1
+Vydno Pilot,reduced,16,dark,0123456789,0123456789,1
+Vydno Pilot,native,16,dark,110080,110080,1
+Vydno Pilot,reduced,16,dark,110080,11B,0
+Vydno Pilot,native,16,dark,398652,398652,1
+Vydno Pilot,reduced,16,dark,398652,398652,1
+Vydno Pilot,native,16,dark,00:17,00:17,1
+Vydno Pilot,reduced,16,dark,00:17,00:17,1
+Vydno Pilot,native,16,dark,12:56,12:56,1
+Vydno Pilot,reduced,16,dark,12:56,,0
+Vydno Pilot,native,16,dark,87/100,87/100,1
+Vydno Pilot,reduced,16,dark,87/100,87/100,1
+Vydno Pilot,native,20,light,0123456789,0123456789,1
+Vydno Pilot,reduced,20,light,0123456789,0123456789,1
+Vydno Pilot,native,20,light,110080,110080,1
+Vydno Pilot,reduced,20,light,110080,110080,1
+Vydno Pilot,native,20,light,398652,398652,1
+Vydno Pilot,reduced,20,light,398652,398652,1
+Vydno Pilot,native,20,light,00:17,00:17,1
+Vydno Pilot,reduced,20,light,00:17,00:17,1
+Vydno Pilot,native,20,light,12:56,12:56,1
+Vydno Pilot,reduced,20,light,12:56,12:56,1
+Vydno Pilot,native,20,light,87/100,87/100,1
+Vydno Pilot,reduced,20,light,87/100,87/100,1
+Vydno Pilot,native,20,dark,0123456789,0123456789,1
+Vydno Pilot,reduced,20,dark,0123456789,0123456789,1
+Vydno Pilot,native,20,dark,110080,110080,1
+Vydno Pilot,reduced,20,dark,110080,110080,1
+Vydno Pilot,native,20,dark,398652,398652,1
+Vydno Pilot,reduced,20,dark,398652,398652,1
+Vydno Pilot,native,20,dark,00:17,00:17,1
+Vydno Pilot,reduced,20,dark,00:17,00:17,1
+Vydno Pilot,native,20,dark,12:56,12:56,1
+Vydno Pilot,reduced,20,dark,12:56,12:56,1
+Vydno Pilot,native,20,dark,87/100,87/100,1
+Vydno Pilot,reduced,20,dark,87/100,87/100,1
+Vydno Pilot,native,28,light,0123456789,0123456789,1
+Vydno Pilot,reduced,28,light,0123456789,0123456789,1
+Vydno Pilot,native,28,light,110080,110080,1
+Vydno Pilot,reduced,28,light,110080,110080,1
+Vydno Pilot,native,28,light,398652,398652,1
+Vydno Pilot,reduced,28,light,398652,398652,1
+Vydno Pilot,native,28,light,00:17,00:17,1
+Vydno Pilot,reduced,28,light,00:17,00:17,1
+Vydno Pilot,native,28,light,12:56,12:56,1
+Vydno Pilot,reduced,28,light,12:56,1256,0
+Vydno Pilot,native,28,light,87/100,87/100,1
+Vydno Pilot,reduced,28,light,87/100,87/100,1
+Vydno Pilot,native,28,dark,0123456789,0123456789,1
+Vydno Pilot,reduced,28,dark,0123456789,0123456789,1
+Vydno Pilot,native,28,dark,110080,110080,1
+Vydno Pilot,reduced,28,dark,110080,110080,1
+Vydno Pilot,native,28,dark,398652,398652,1
+Vydno Pilot,reduced,28,dark,398652,398652,1
+Vydno Pilot,native,28,dark,00:17,00:17,1
+Vydno Pilot,reduced,28,dark,00:17,00:17,1
+Vydno Pilot,native,28,dark,12:56,12:56,1
+Vydno Pilot,reduced,28,dark,12:56,1256,0
+Vydno Pilot,native,28,dark,87/100,87/100,1
+Vydno Pilot,reduced,28,dark,87/100,87/100,1
+Roboto,native,12,light,0123456789,0123456789,1
+Roboto,reduced,12,light,0123456789,,0
+Roboto,native,12,light,110080,110080,1
+Roboto,reduced,12,light,110080,,0
+Roboto,native,12,light,398652,398652,1
+Roboto,reduced,12,light,398652,,0
+Roboto,native,12,light,00:17,00:17,1
+Roboto,reduced,12,light,00:17,00:17,1
+Roboto,native,12,light,12:56,12:56,1
+Roboto,reduced,12,light,12:56,,0
+Roboto,native,12,light,87/100,87/100,1
+Roboto,reduced,12,light,87/100,8m 00,0
+Roboto,native,12,dark,0123456789,0123456789,1
+Roboto,reduced,12,dark,0123456789,,0
+Roboto,native,12,dark,110080,110080,1
+Roboto,reduced,12,dark,110080,,0
+Roboto,native,12,dark,398652,398652,1
+Roboto,reduced,12,dark,398652,,0
+Roboto,native,12,dark,00:17,00:17,1
+Roboto,reduced,12,dark,00:17,00:17,1
+Roboto,native,12,dark,12:56,12:56,1
+Roboto,reduced,12,dark,12:56,,0
+Roboto,native,12,dark,87/100,87/100,1
+Roboto,reduced,12,dark,87/100,8m 00,0
+Roboto,native,16,light,0123456789,0123456789,1
+Roboto,reduced,16,light,0123456789,0123456789,1
+Roboto,native,16,light,110080,110080,1
+Roboto,reduced,16,light,110080,110080,1
+Roboto,native,16,light,398652,398652,1
+Roboto,reduced,16,light,398652,,0
+Roboto,native,16,light,00:17,00:17,1
+Roboto,reduced,16,light,00:17,00:17,1
+Roboto,native,16,light,12:56,12:56,1
+Roboto,reduced,16,light,12:56,12:56,1
+Roboto,native,16,light,87/100,87/100,1
+Roboto,reduced,16,light,87/100,87/100,1
+Roboto,native,16,dark,0123456789,0123456789,1
+Roboto,reduced,16,dark,0123456789,0123456789,1
+Roboto,native,16,dark,110080,110080,1
+Roboto,reduced,16,dark,110080,110080,1
+Roboto,native,16,dark,398652,398652,1
+Roboto,reduced,16,dark,398652,,0
+Roboto,native,16,dark,00:17,00:17,1
+Roboto,reduced,16,dark,00:17,00:17,1
+Roboto,native,16,dark,12:56,12:56,1
+Roboto,reduced,16,dark,12:56,12:56,1
+Roboto,native,16,dark,87/100,87/100,1
+Roboto,reduced,16,dark,87/100,87/100,1
+Roboto,native,20,light,0123456789,0123456789,1
+Roboto,reduced,20,light,0123456789,0123456789,1
+Roboto,native,20,light,110080,110080,1
+Roboto,reduced,20,light,110080,110080,1
+Roboto,native,20,light,398652,398652,1
+Roboto,reduced,20,light,398652,398652,1
+Roboto,native,20,light,00:17,00:17,1
+Roboto,reduced,20,light,00:17,00:17,1
+Roboto,native,20,light,12:56,12:56,1
+Roboto,reduced,20,light,12:56,12:56,1
+Roboto,native,20,light,87/100,87/1 oo,0
+Roboto,reduced,20,light,87/100,87/100,1
+Roboto,native,20,dark,0123456789,0123456789,1
+Roboto,reduced,20,dark,0123456789,0123456789,1
+Roboto,native,20,dark,110080,110080,1
+Roboto,reduced,20,dark,110080,110080,1
+Roboto,native,20,dark,398652,398652,1
+Roboto,reduced,20,dark,398652,398652,1
+Roboto,native,20,dark,00:17,00:17,1
+Roboto,reduced,20,dark,00:17,00:17,1
+Roboto,native,20,dark,12:56,12:56,1
+Roboto,reduced,20,dark,12:56,12:56,1
+Roboto,native,20,dark,87/100,87/1 oo,0
+Roboto,reduced,20,dark,87/100,87/100,1
+Roboto,native,28,light,0123456789,0123456789,1
+Roboto,reduced,28,light,0123456789,0123456789,1
+Roboto,native,28,light,110080,110080,1
+Roboto,reduced,28,light,110080,110080,1
+Roboto,native,28,light,398652,398652,1
+Roboto,reduced,28,light,398652,398652,1
+Roboto,native,28,light,00:17,00:17,1
+Roboto,reduced,28,light,00:17,00:17,1
+Roboto,native,28,light,12:56,12:56,1
+Roboto,reduced,28,light,12:56,12:56,1
+Roboto,native,28,light,87/100,87/100,1
+Roboto,reduced,28,light,87/100,87/100,1
+Roboto,native,28,dark,0123456789,0123456789,1
+Roboto,reduced,28,dark,0123456789,0123456789,1
+Roboto,native,28,dark,110080,110080,1
+Roboto,reduced,28,dark,110080,110080,1
+Roboto,native,28,dark,398652,398652,1
+Roboto,reduced,28,dark,398652,398652,1
+Roboto,native,28,dark,00:17,00:17,1
+Roboto,reduced,28,dark,00:17,00:17,1
+Roboto,native,28,dark,12:56,12:56,1
+Roboto,reduced,28,dark,12:56,12:56,1
+Roboto,native,28,dark,87/100,87/100,1
+Roboto,reduced,28,dark,87/100,87/100,1
+Segoe UI,native,12,light,0123456789,0123456789,1
+Segoe UI,reduced,12,light,0123456789,,0
+Segoe UI,native,12,light,110080,110080,1
+Segoe UI,reduced,12,light,110080,,0
+Segoe UI,native,12,light,398652,398652,1
+Segoe UI,reduced,12,light,398652,,0
+Segoe UI,native,12,light,00:17,00:17,1
+Segoe UI,reduced,12,light,00:17,,0
+Segoe UI,native,12,light,12:56,12:56,1
+Segoe UI,reduced,12,light,12:56,,0
+Segoe UI,native,12,light,87/100,87/100,1
+Segoe UI,reduced,12,light,87/100,,0
+Segoe UI,native,12,dark,0123456789,0123456789,1
+Segoe UI,reduced,12,dark,0123456789,,0
+Segoe UI,native,12,dark,110080,110080,1
+Segoe UI,reduced,12,dark,110080,,0
+Segoe UI,native,12,dark,398652,398652,1
+Segoe UI,reduced,12,dark,398652,,0
+Segoe UI,native,12,dark,00:17,00:17,1
+Segoe UI,reduced,12,dark,00:17,,0
+Segoe UI,native,12,dark,12:56,12:56,1
+Segoe UI,reduced,12,dark,12:56,,0
+Segoe UI,native,12,dark,87/100,87/100,1
+Segoe UI,reduced,12,dark,87/100,,0
+Segoe UI,native,16,light,0123456789,0123456789,1
+Segoe UI,reduced,16,light,0123456789,0123456789,1
+Segoe UI,native,16,light,110080,110080,1
+Segoe UI,reduced,16,light,110080,1,0
+Segoe UI,native,16,light,398652,398652,1
+Segoe UI,reduced,16,light,398652,,0
+Segoe UI,native,16,light,00:17,00:17,1
+Segoe UI,reduced,16,light,00:17,0017,0
+Segoe UI,native,16,light,12:56,12:56,1
+Segoe UI,reduced,16,light,12:56,1256,0
+Segoe UI,native,16,light,87/100,87/100,1
+Segoe UI,reduced,16,light,87/100,87/100,1
+Segoe UI,native,16,dark,0123456789,0123456789,1
+Segoe UI,reduced,16,dark,0123456789,0123456789,1
+Segoe UI,native,16,dark,110080,110080,1
+Segoe UI,reduced,16,dark,110080,1,0
+Segoe UI,native,16,dark,398652,398652,1
+Segoe UI,reduced,16,dark,398652,,0
+Segoe UI,native,16,dark,00:17,00:17,1
+Segoe UI,reduced,16,dark,00:17,0017,0
+Segoe UI,native,16,dark,12:56,12:56,1
+Segoe UI,reduced,16,dark,12:56,1256,0
+Segoe UI,native,16,dark,87/100,87/100,1
+Segoe UI,reduced,16,dark,87/100,87/100,1
+Segoe UI,native,20,light,0123456789,0123456789,1
+Segoe UI,reduced,20,light,0123456789,0123456789,1
+Segoe UI,native,20,light,110080,110080,1
+Segoe UI,reduced,20,light,110080,110080,1
+Segoe UI,native,20,light,398652,398652,1
+Segoe UI,reduced,20,light,398652,398652,1
+Segoe UI,native,20,light,00:17,00:17,1
+Segoe UI,reduced,20,light,00:17,00:17,1
+Segoe UI,native,20,light,12:56,12:56,1
+Segoe UI,reduced,20,light,12:56,12:56,1
+Segoe UI,native,20,light,87/100,87/100,1
+Segoe UI,reduced,20,light,87/100,87/100,1
+Segoe UI,native,20,dark,0123456789,0123456789,1
+Segoe UI,reduced,20,dark,0123456789,0123456789,1
+Segoe UI,native,20,dark,110080,110080,1
+Segoe UI,reduced,20,dark,110080,110080,1
+Segoe UI,native,20,dark,398652,398652,1
+Segoe UI,reduced,20,dark,398652,398652,1
+Segoe UI,native,20,dark,00:17,00:17,1
+Segoe UI,reduced,20,dark,00:17,00:17,1
+Segoe UI,native,20,dark,12:56,12:56,1
+Segoe UI,reduced,20,dark,12:56,12:56,1
+Segoe UI,native,20,dark,87/100,87/100,1
+Segoe UI,reduced,20,dark,87/100,87/100,1
+Segoe UI,native,28,light,0123456789,0123456789,1
+Segoe UI,reduced,28,light,0123456789,0123456789,1
+Segoe UI,native,28,light,110080,110080,1
+Segoe UI,reduced,28,light,110080,110080,1
+Segoe UI,native,28,light,398652,398652,1
+Segoe UI,reduced,28,light,398652,398652,1
+Segoe UI,native,28,light,00:17,00:17,1
+Segoe UI,reduced,28,light,00:17,00:17,1
+Segoe UI,native,28,light,12:56,12:56,1
+Segoe UI,reduced,28,light,12:56,12.56,0
+Segoe UI,native,28,light,87/100,87/100,1
+Segoe UI,reduced,28,light,87/100,87/100,1
+Segoe UI,native,28,dark,0123456789,0123456789,1
+Segoe UI,reduced,28,dark,0123456789,0123456789,1
+Segoe UI,native,28,dark,110080,110080,1
+Segoe UI,reduced,28,dark,110080,110080,1
+Segoe UI,native,28,dark,398652,398652,1
+Segoe UI,reduced,28,dark,398652,398652,1
+Segoe UI,native,28,dark,00:17,00:17,1
+Segoe UI,reduced,28,dark,00:17,00:17,1
+Segoe UI,native,28,dark,12:56,12:56,1
+Segoe UI,reduced,28,dark,12:56,12.56,0
+Segoe UI,native,28,dark,87/100,87/100,1
+Segoe UI,reduced,28,dark,87/100,87/100,1

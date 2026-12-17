@@ -7,7 +7,8 @@ add("ґ", 452, "M82 0 V532 H336 V638 H438 V436 H191 V0Z")
 add("Є", 683, join(path("C"), box(133,320,350,100)))
 add("є", 548, join(path("с"), box(120,224,266,91)))
 add("И", 735, shift(path("N"),735,sx=-1))
-add("Ї", 458, join(path("І"), oval(120,835,58,56), oval(338,835,58,56)))
+# Keep the full І skeleton. Extra side bearings separate the dots from adjacent marks.
+add("Ї", 488, join(shift(path("І"), 15), oval(130,840,60,60), oval(358,840,60,60)))
 add("Й", 735, join(path("И"), "M203 890 H291 Q297 833 367 833 Q437 833 443 890 H531 Q519 764 367 764 Q215 764 203 890Z"))
 add("й", 624, join(path("и"), "M145 758 H233 Q236 681 312 681 Q388 681 391 758 H479 Q470 604 312 604 Q154 604 145 758Z"))
 add("Л", 727, """M14 0 V107 Q104 99 128 210 Q155 329 166 720 H645 V0 H530 V617 H274
@@ -53,4 +54,4 @@ for letter, base, x in (("Ą","A",615), ("ą","a",450), ("Ę","E",520), ("ę","e
     hook = "M-33 10 Q-160 -52 -160 -127 Q-160 -224 -47 -224 Q1 -224 49 -198 L30 -133 Q-48 -167 -54 -125 Q-60 -70 49 8Z"
     add(letter, w, join(contour,shift(hook,x)))
 add("Ł", 590, join(shift(path("L"),32),"M15 265 V370 L405 555 V450Z"))
-add("ł", 389, join(shift(path("l"),42),"M12 254 V352 L341 523 V425Z"))
+add("ł", shape("l")[0] + 55, join(shift(path("l"),42),"M12 254 V352 L341 523 V425Z"))

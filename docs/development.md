@@ -1,6 +1,6 @@
 # Developing Vydno
 
-[Project overview](../README.md) · [Playground](https://ivanmakhnyk.github.io/vydno-fonts/) · [OCR results](ocr.md)
+[Project overview](../README.md) · [Playground](https://ivanmakhnyk.github.io/vydno-fonts/) · [OCR results](ocr-0.012.md)
 
 ## Build and test
 
@@ -46,9 +46,11 @@ Tests check character coverage, bounds, metrics, licensing, TTF and WOFF2 consis
 
 ## Coverage and weight
 
-Version 0.011 maps 798 code points to 775 encoded glyphs. The font has 797 glyphs including 21 discretionary ligatures and the missing-glyph placeholder. Several code points share a glyph. Spaces have nonzero advances and no visible outline. The Ukrainian, English, and Polish sets contain 66, 52, and 64 precomposed letters, respectively, with 136 distinct letters across the sets.
+Version 0.012 maps 798 code points to 775 encoded glyphs. The font has 798 glyphs including 21 discretionary ligatures, one timer colon alternate, and the missing-glyph placeholder. Several code points share a glyph. Spaces have nonzero advances and no visible outline. The Ukrainian, English, and Polish sets contain 66, 52, and 64 precomposed letters, respectively, with 136 distinct letters across the sets.
 
 The stroke test rasterizes at 1,000 pixels per em, then measures a scanline through a representative stroke of each letter in those three alphabets. Latin letters with a canonical base and accent reuse the base probes. Probe coordinates avoid joins and terminals. The test corrects diagonal widths by slope. The targets are 114 units for capitals and 109 for lowercase letters with a 13-unit tolerance. Review the probe location whenever the skeleton changes. This test catches weight regressions at sampled positions. It cannot assess optical balance or readability by itself.
+
+The Vydno timer spacing checkbox enables `ss01` for Pilot. Verify the alternate alongside code ligatures, then reset. Reference fonts should stay unchanged. The specimen also applies it to the live clock.
 
 Grid tests compare edge pixels at 1,000 ppem for light, heavy, and double joins in a 614 × 1,150 cell. The operator tests check the substitution table and advances in both font formats. Try the Operators preset with Code ligatures on and off at zero tracking. Greek letters are intended for variables. The font has no OpenType MATH table or full Greek orthography.
 
@@ -74,7 +76,7 @@ Check the [live playground](https://ivanmakhnyk.github.io/vydno-fonts/) after th
 | 0.002 · prototype | Eleven additional Cyrillic letters | Check letter pairs, stem weights, and fallback |
 | 0.010 · complete | Ukrainian, English, Polish, printable ASCII, and symbols | Coverage and stroke checks, glyph inventory, and browser previews |
 | 0.011 · complete | Extended Latin, grid cells, icons, formulas, and optional code ligatures | Check stroke weights, joins, substitutions, and presets |
-| Next | Colon, zero, and spacing around digits | Compare with 0.001 on timers and previously unseen values |
+| 0.012 · complete | Optional timer spacing, capital Ї and lowercase l | [Paired OCR measurements](ocr-0.012.md) |
 | Ukrainian UI | Review spacing and punctuation in context | Check buttons, settings, and notifications for font fallback |
 | Latin | Review Polish accents and mixed-script identifiers | Test words and codes separately and group errors by character pair |
 | Game HUD | Weight, background, video compression, and size | Measure human response time and errors separately from OCR and vision model accuracy |

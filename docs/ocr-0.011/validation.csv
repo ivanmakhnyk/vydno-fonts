@@ -1,0 +1,641 @@
+font,scale,px,theme,offset,expected,read,exact
+Vydno Pilot,native,20,light,0,32:30,32130,0
+Vydno Pilot,reduced,20,light,0,32:30,32:30,1
+Vydno Pilot,native,20,dark,0,32:30,32130,0
+Vydno Pilot,reduced,20,dark,0,32:30,32:30,1
+Vydno Pilot,native,20,light,1,32:30,32130,0
+Vydno Pilot,reduced,20,light,1,32:30,32:30,1
+Vydno Pilot,native,20,dark,1,32:30,32130,0
+Vydno Pilot,reduced,20,dark,1,32:30,32:30,1
+Vydno Pilot,native,20,light,0,18:25,18:25,1
+Vydno Pilot,reduced,20,light,0,18:25,18:25,1
+Vydno Pilot,native,20,dark,0,18:25,18:25,1
+Vydno Pilot,reduced,20,dark,0,18:25,18:25,1
+Vydno Pilot,native,20,light,1,18:25,18:25,1
+Vydno Pilot,reduced,20,light,1,18:25,1825,0
+Vydno Pilot,native,20,dark,1,18:25,18:25,1
+Vydno Pilot,reduced,20,dark,1,18:25,1825,0
+Vydno Pilot,native,20,light,0,45:03,"""5:03",0
+Vydno Pilot,reduced,20,light,0,45:03,45:03,1
+Vydno Pilot,native,20,dark,0,45:03,"""5:03",0
+Vydno Pilot,reduced,20,dark,0,45:03,45:03,1
+Vydno Pilot,native,20,light,1,45:03,"""5:03",0
+Vydno Pilot,reduced,20,light,1,45:03,'5:03,0
+Vydno Pilot,native,20,dark,1,45:03,"""5:03",0
+Vydno Pilot,reduced,20,dark,1,45:03,45:03,1
+Vydno Pilot,native,20,light,0,36:15,36:15,1
+Vydno Pilot,reduced,20,light,0,36:15,3615,0
+Vydno Pilot,native,20,dark,0,36:15,36:15,1
+Vydno Pilot,reduced,20,dark,0,36:15,3615,0
+Vydno Pilot,native,20,light,1,36:15,36:15,1
+Vydno Pilot,reduced,20,light,1,36:15,3615,0
+Vydno Pilot,native,20,dark,1,36:15,36:15,1
+Vydno Pilot,reduced,20,dark,1,36:15,3615,0
+Vydno Pilot,native,20,light,0,45:39,"""5:39",0
+Vydno Pilot,reduced,20,light,0,45:39,45:39,1
+Vydno Pilot,native,20,dark,0,45:39,"""5:39",0
+Vydno Pilot,reduced,20,dark,0,45:39,45:39,1
+Vydno Pilot,native,20,light,1,45:39,45:39,1
+Vydno Pilot,reduced,20,light,1,45:39,49.39,0
+Vydno Pilot,native,20,dark,1,45:39,45:39,1
+Vydno Pilot,reduced,20,dark,1,45:39,49.39,0
+Vydno Pilot,native,20,light,0,23:56,23:56,1
+Vydno Pilot,reduced,20,light,0,23:56,23:56,1
+Vydno Pilot,native,20,dark,0,23:56,23:56,1
+Vydno Pilot,reduced,20,dark,0,23:56,23:56,1
+Vydno Pilot,native,20,light,1,23:56,23:56,1
+Vydno Pilot,reduced,20,light,1,23:56,23:56,1
+Vydno Pilot,native,20,dark,1,23:56,23:56,1
+Vydno Pilot,reduced,20,dark,1,23:56,23:56,1
+Vydno Pilot,native,20,light,0,09:45,09:45,1
+Vydno Pilot,reduced,20,light,0,09:45,,0
+Vydno Pilot,native,20,dark,0,09:45,09:45,1
+Vydno Pilot,reduced,20,dark,0,09:45,,0
+Vydno Pilot,native,20,light,1,09:45,09:45,1
+Vydno Pilot,reduced,20,light,1,09:45,09:45,1
+Vydno Pilot,native,20,dark,1,09:45,09:45,1
+Vydno Pilot,reduced,20,dark,1,09:45,09:45,1
+Vydno Pilot,native,20,light,0,26:07,26:07,1
+Vydno Pilot,reduced,20,light,0,26:07,26:07,1
+Vydno Pilot,native,20,dark,0,26:07,26:07,1
+Vydno Pilot,reduced,20,dark,0,26:07,26:07,1
+Vydno Pilot,native,20,light,1,26:07,26:07,1
+Vydno Pilot,reduced,20,light,1,26:07,26:07,1
+Vydno Pilot,native,20,dark,1,26:07,26:07,1
+Vydno Pilot,reduced,20,dark,1,26:07,26:07,1
+Vydno Pilot,native,20,light,0,00:45,00:45,1
+Vydno Pilot,reduced,20,light,0,00:45,00:45,1
+Vydno Pilot,native,20,dark,0,00:45,00:45,1
+Vydno Pilot,reduced,20,dark,0,00:45,00:45,1
+Vydno Pilot,native,20,light,1,00:45,00:45,1
+Vydno Pilot,reduced,20,light,1,00:45,00:45,1
+Vydno Pilot,native,20,dark,1,00:45,00:45,1
+Vydno Pilot,reduced,20,dark,1,00:45,00:45,1
+Vydno Pilot,native,20,light,0,25:38,25138,0
+Vydno Pilot,reduced,20,light,0,25:38,25:38,1
+Vydno Pilot,native,20,dark,0,25:38,25138,0
+Vydno Pilot,reduced,20,dark,0,25:38,25:38,1
+Vydno Pilot,native,20,light,1,25:38,25:38,1
+Vydno Pilot,reduced,20,light,1,25:38,29.38,0
+Vydno Pilot,native,20,dark,1,25:38,25:38,1
+Vydno Pilot,reduced,20,dark,1,25:38,29.38,0
+Vydno Pilot,native,20,light,0,33:03,33103,0
+Vydno Pilot,reduced,20,light,0,33:03,33:03,1
+Vydno Pilot,native,20,dark,0,33:03,33103,0
+Vydno Pilot,reduced,20,dark,0,33:03,33:03,1
+Vydno Pilot,native,20,light,1,33:03,33103,0
+Vydno Pilot,reduced,20,light,1,33:03,33:03,1
+Vydno Pilot,native,20,dark,1,33:03,33103,0
+Vydno Pilot,reduced,20,dark,1,33:03,33:03,1
+Vydno Pilot,native,20,light,0,18:46,18:46,1
+Vydno Pilot,reduced,20,light,0,18:46,18:46,1
+Vydno Pilot,native,20,dark,0,18:46,18:46,1
+Vydno Pilot,reduced,20,dark,0,18:46,18:46,1
+Vydno Pilot,native,20,light,1,18:46,18:46,1
+Vydno Pilot,reduced,20,light,1,18:46,18:46,1
+Vydno Pilot,native,20,dark,1,18:46,18:46,1
+Vydno Pilot,reduced,20,dark,1,18:46,18:46,1
+Vydno Pilot,native,20,light,0,44:05,44:05,1
+Vydno Pilot,reduced,20,light,0,44:05,4405,0
+Vydno Pilot,native,20,dark,0,44:05,44:05,1
+Vydno Pilot,reduced,20,dark,0,44:05,4405,0
+Vydno Pilot,native,20,light,1,44:05,44:05,1
+Vydno Pilot,reduced,20,light,1,44:05,4405,0
+Vydno Pilot,native,20,dark,1,44:05,44:05,1
+Vydno Pilot,reduced,20,dark,1,44:05,4405,0
+Vydno Pilot,native,20,light,0,55:30,55130,0
+Vydno Pilot,reduced,20,light,0,55:30,55:30,1
+Vydno Pilot,native,20,dark,0,55:30,55130,0
+Vydno Pilot,reduced,20,dark,0,55:30,55:30,1
+Vydno Pilot,native,20,light,1,55:30,55130,0
+Vydno Pilot,reduced,20,light,1,55:30,59.30,0
+Vydno Pilot,native,20,dark,1,55:30,55130,0
+Vydno Pilot,reduced,20,dark,1,55:30,59.30,0
+Vydno Pilot,native,20,light,0,31:31,31:31,1
+Vydno Pilot,reduced,20,light,0,31:31,31:31,1
+Vydno Pilot,native,20,dark,0,31:31,31:31,1
+Vydno Pilot,reduced,20,dark,0,31:31,31:31,1
+Vydno Pilot,native,20,light,1,31:31,31:31,1
+Vydno Pilot,reduced,20,light,1,31:31,31•.31,0
+Vydno Pilot,native,20,dark,1,31:31,31:31,1
+Vydno Pilot,reduced,20,dark,1,31:31,31•.31,0
+Vydno Pilot,native,20,light,0,47:18,"""7:18",0
+Vydno Pilot,reduced,20,light,0,47:18,'7:18,0
+Vydno Pilot,native,20,dark,0,47:18,"""7:18",0
+Vydno Pilot,reduced,20,dark,0,47:18,'7:18,0
+Vydno Pilot,native,20,light,1,47:18,"""7:18",0
+Vydno Pilot,reduced,20,light,1,47:18,'7:18,0
+Vydno Pilot,native,20,dark,1,47:18,"""7:18",0
+Vydno Pilot,reduced,20,dark,1,47:18,'7:18,0
+Vydno Pilot,native,20,light,0,59:14,59114,0
+Vydno Pilot,reduced,20,light,0,59:14,5914,0
+Vydno Pilot,native,20,dark,0,59:14,59114,0
+Vydno Pilot,reduced,20,dark,0,59:14,5914,0
+Vydno Pilot,native,20,light,1,59:14,59:14,1
+Vydno Pilot,reduced,20,light,1,59:14,5914,0
+Vydno Pilot,native,20,dark,1,59:14,59:14,1
+Vydno Pilot,reduced,20,dark,1,59:14,5914,0
+Vydno Pilot,native,20,light,0,41:13,"""1:13",0
+Vydno Pilot,reduced,20,light,0,41:13,'1:13,0
+Vydno Pilot,native,20,dark,0,41:13,"""1:13",0
+Vydno Pilot,reduced,20,dark,0,41:13,'1:13,0
+Vydno Pilot,native,20,light,1,41:13,"""1:13",0
+Vydno Pilot,reduced,20,light,1,41:13,'1:13,0
+Vydno Pilot,native,20,dark,1,41:13,"""1:13",0
+Vydno Pilot,reduced,20,dark,1,41:13,'1:13,0
+Vydno Pilot,native,20,light,0,15:36,15:36,1
+Vydno Pilot,reduced,20,light,0,15:36,15:36,1
+Vydno Pilot,native,20,dark,0,15:36,15:36,1
+Vydno Pilot,reduced,20,dark,0,15:36,15:36,1
+Vydno Pilot,native,20,light,1,15:36,15:36,1
+Vydno Pilot,reduced,20,light,1,15:36,15:36,1
+Vydno Pilot,native,20,dark,1,15:36,15:36,1
+Vydno Pilot,reduced,20,dark,1,15:36,15:36,1
+Vydno Pilot,native,20,light,0,38:15,38:15,1
+Vydno Pilot,reduced,20,light,0,38:15,3815,0
+Vydno Pilot,native,20,dark,0,38:15,38:15,1
+Vydno Pilot,reduced,20,dark,0,38:15,3815,0
+Vydno Pilot,native,20,light,1,38:15,38:15,1
+Vydno Pilot,reduced,20,light,1,38:15,3815,0
+Vydno Pilot,native,20,dark,1,38:15,38:15,1
+Vydno Pilot,reduced,20,dark,1,38:15,3815,0
+Vydno Pilot,native,20,light,0,00:06,00:06,1
+Vydno Pilot,reduced,20,light,0,00:06,00:06,1
+Vydno Pilot,native,20,dark,0,00:06,00:06,1
+Vydno Pilot,reduced,20,dark,0,00:06,00:06,1
+Vydno Pilot,native,20,light,1,00:06,00:06,1
+Vydno Pilot,reduced,20,light,1,00:06,00:06,1
+Vydno Pilot,native,20,dark,1,00:06,00:06,1
+Vydno Pilot,reduced,20,dark,1,00:06,00:06,1
+Vydno Pilot,native,20,light,0,45:18,"""5:18",0
+Vydno Pilot,reduced,20,light,0,45:18,45:18,1
+Vydno Pilot,native,20,dark,0,45:18,"""5:18",0
+Vydno Pilot,reduced,20,dark,0,45:18,45:18,1
+Vydno Pilot,native,20,light,1,45:18,"""5:18",0
+Vydno Pilot,reduced,20,light,1,45:18,'5:18,0
+Vydno Pilot,native,20,dark,1,45:18,"""5:18",0
+Vydno Pilot,reduced,20,dark,1,45:18,'5:18,0
+Vydno Pilot,native,20,light,0,42:46,"""2:46",0
+Vydno Pilot,reduced,20,light,0,42:46,42:46,1
+Vydno Pilot,native,20,dark,0,42:46,"""2:46",0
+Vydno Pilot,reduced,20,dark,0,42:46,42:46,1
+Vydno Pilot,native,20,light,1,42:46,"""2:46",0
+Vydno Pilot,reduced,20,light,1,42:46,42:46,1
+Vydno Pilot,native,20,dark,1,42:46,"""2:46",0
+Vydno Pilot,reduced,20,dark,1,42:46,42:46,1
+Vydno Pilot,native,20,light,0,09:56,09:56,1
+Vydno Pilot,reduced,20,light,0,09:56,09:56,1
+Vydno Pilot,native,20,dark,0,09:56,09:56,1
+Vydno Pilot,reduced,20,dark,0,09:56,09:56,1
+Vydno Pilot,native,20,light,1,09:56,09:56,1
+Vydno Pilot,reduced,20,light,1,09:56,09:56,1
+Vydno Pilot,native,20,dark,1,09:56,09:56,1
+Vydno Pilot,reduced,20,dark,1,09:56,09:56,1
+Vydno Pilot,native,20,light,0,30:06,30106,0
+Vydno Pilot,reduced,20,light,0,30:06,30:06,1
+Vydno Pilot,native,20,dark,0,30:06,30106,0
+Vydno Pilot,reduced,20,dark,0,30:06,30:06,1
+Vydno Pilot,native,20,light,1,30:06,30106,0
+Vydno Pilot,reduced,20,light,1,30:06,30:06,1
+Vydno Pilot,native,20,dark,1,30:06,30106,0
+Vydno Pilot,reduced,20,dark,1,30:06,30:06,1
+Vydno Pilot,native,20,light,0,25:09,25:09,1
+Vydno Pilot,reduced,20,light,0,25:09,25:09,1
+Vydno Pilot,native,20,dark,0,25:09,25:09,1
+Vydno Pilot,reduced,20,dark,0,25:09,25:09,1
+Vydno Pilot,native,20,light,1,25:09,25:09,1
+Vydno Pilot,reduced,20,light,1,25:09,29.09,0
+Vydno Pilot,native,20,dark,1,25:09,25:09,1
+Vydno Pilot,reduced,20,dark,1,25:09,29.09,0
+Vydno Pilot,native,20,light,0,11:05,11:05,1
+Vydno Pilot,reduced,20,light,0,11:05,11:05,1
+Vydno Pilot,native,20,dark,0,11:05,11:05,1
+Vydno Pilot,reduced,20,dark,0,11:05,11:05,1
+Vydno Pilot,native,20,light,1,11:05,11:05,1
+Vydno Pilot,reduced,20,light,1,11:05,11:05,1
+Vydno Pilot,native,20,dark,1,11:05,11:05,1
+Vydno Pilot,reduced,20,dark,1,11:05,11:05,1
+Vydno Pilot,native,20,light,0,23:15,23:15,1
+Vydno Pilot,reduced,20,light,0,23:15,23:15,1
+Vydno Pilot,native,20,dark,0,23:15,23:15,1
+Vydno Pilot,reduced,20,dark,0,23:15,23:15,1
+Vydno Pilot,native,20,light,1,23:15,23:15,1
+Vydno Pilot,reduced,20,light,1,23:15,2315,0
+Vydno Pilot,native,20,dark,1,23:15,23:15,1
+Vydno Pilot,reduced,20,dark,1,23:15,2315,0
+Vydno Pilot,native,20,light,0,14:25,14:25,1
+Vydno Pilot,reduced,20,light,0,14:25,14:25,1
+Vydno Pilot,native,20,dark,0,14:25,14:25,1
+Vydno Pilot,reduced,20,dark,0,14:25,14:25,1
+Vydno Pilot,native,20,light,1,14:25,14:25,1
+Vydno Pilot,reduced,20,light,1,14:25,1425,0
+Vydno Pilot,native,20,dark,1,14:25,14:25,1
+Vydno Pilot,reduced,20,dark,1,14:25,1425,0
+Vydno Pilot,native,20,light,0,04:01,04:01,1
+Vydno Pilot,reduced,20,light,0,04:01,04:01,1
+Vydno Pilot,native,20,dark,0,04:01,04:01,1
+Vydno Pilot,reduced,20,dark,0,04:01,04:01,1
+Vydno Pilot,native,20,light,1,04:01,04:01,1
+Vydno Pilot,reduced,20,light,1,04:01,04:01,1
+Vydno Pilot,native,20,dark,1,04:01,04:01,1
+Vydno Pilot,reduced,20,dark,1,04:01,04:01,1
+Vydno Pilot,native,20,light,0,39:29,39129,0
+Vydno Pilot,reduced,20,light,0,39:29,39:29,1
+Vydno Pilot,native,20,dark,0,39:29,39129,0
+Vydno Pilot,reduced,20,dark,0,39:29,39:29,1
+Vydno Pilot,native,20,light,1,39:29,39:29,1
+Vydno Pilot,reduced,20,light,1,39:29,39•.29,0
+Vydno Pilot,native,20,dark,1,39:29,39:29,1
+Vydno Pilot,reduced,20,dark,1,39:29,39•.29,0
+Vydno Pilot,native,20,light,0,56:04,56:04,1
+Vydno Pilot,reduced,20,light,0,56:04,56:04,1
+Vydno Pilot,native,20,dark,0,56:04,56:04,1
+Vydno Pilot,reduced,20,dark,0,56:04,56:04,1
+Vydno Pilot,native,20,light,1,56:04,56:04,1
+Vydno Pilot,reduced,20,light,1,56:04,56:04,1
+Vydno Pilot,native,20,dark,1,56:04,56:04,1
+Vydno Pilot,reduced,20,dark,1,56:04,56:04,1
+Vydno Pilot,native,20,light,0,13:41,13:41,1
+Vydno Pilot,reduced,20,light,0,13:41,13:41,1
+Vydno Pilot,native,20,dark,0,13:41,13:41,1
+Vydno Pilot,reduced,20,dark,0,13:41,13:41,1
+Vydno Pilot,native,20,light,1,13:41,13:41,1
+Vydno Pilot,reduced,20,light,1,13:41,13:41,1
+Vydno Pilot,native,20,dark,1,13:41,13:41,1
+Vydno Pilot,reduced,20,dark,1,13:41,13:41,1
+Vydno Pilot,native,20,light,0,05:06,05:06,1
+Vydno Pilot,reduced,20,light,0,05:06,05:06,1
+Vydno Pilot,native,20,dark,0,05:06,05:06,1
+Vydno Pilot,reduced,20,dark,0,05:06,05:06,1
+Vydno Pilot,native,20,light,1,05:06,05:06,1
+Vydno Pilot,reduced,20,light,1,05:06,05:06,1
+Vydno Pilot,native,20,dark,1,05:06,05:06,1
+Vydno Pilot,reduced,20,dark,1,05:06,05:06,1
+Vydno Pilot,native,20,light,0,35:11,35:11,1
+Vydno Pilot,reduced,20,light,0,35:11,3511,0
+Vydno Pilot,native,20,dark,0,35:11,35:11,1
+Vydno Pilot,reduced,20,dark,0,35:11,3511,0
+Vydno Pilot,native,20,light,1,35:11,35:11,1
+Vydno Pilot,reduced,20,light,1,35:11,35:11,1
+Vydno Pilot,native,20,dark,1,35:11,35:11,1
+Vydno Pilot,reduced,20,dark,1,35:11,35:11,1
+Vydno Pilot,native,20,light,0,47:03,"""7:03",0
+Vydno Pilot,reduced,20,light,0,47:03,'7:03,0
+Vydno Pilot,native,20,dark,0,47:03,"""7:03",0
+Vydno Pilot,reduced,20,dark,0,47:03,'7:03,0
+Vydno Pilot,native,20,light,1,47:03,"""7:03",0
+Vydno Pilot,reduced,20,light,1,47:03,47,0
+Vydno Pilot,native,20,dark,1,47:03,"""7:03",0
+Vydno Pilot,reduced,20,dark,1,47:03,47,0
+Vydno Pilot,native,20,light,0,56:06,56106,0
+Vydno Pilot,reduced,20,light,0,56:06,56:06,1
+Vydno Pilot,native,20,dark,0,56:06,56106,0
+Vydno Pilot,reduced,20,dark,0,56:06,56:06,1
+Vydno Pilot,native,20,light,1,56:06,56106,0
+Vydno Pilot,reduced,20,light,1,56:06,56:06,1
+Vydno Pilot,native,20,dark,1,56:06,56106,0
+Vydno Pilot,reduced,20,dark,1,56:06,56:06,1
+Vydno Pilot,native,20,light,0,23:04,23:04,1
+Vydno Pilot,reduced,20,light,0,23:04,23:04,1
+Vydno Pilot,native,20,dark,0,23:04,23:04,1
+Vydno Pilot,reduced,20,dark,0,23:04,23:04,1
+Vydno Pilot,native,20,light,1,23:04,23:04,1
+Vydno Pilot,reduced,20,light,1,23:04,23:04,1
+Vydno Pilot,native,20,dark,1,23:04,23:04,1
+Vydno Pilot,reduced,20,dark,1,23:04,23:04,1
+Vydno Pilot,native,20,light,0,46:41,46•.41,0
+Vydno Pilot,reduced,20,light,0,46:41,46:41,1
+Vydno Pilot,native,20,dark,0,46:41,46•.41,0
+Vydno Pilot,reduced,20,dark,0,46:41,46:41,1
+Vydno Pilot,native,20,light,1,46:41,46:41,1
+Vydno Pilot,reduced,20,light,1,46:41,46:41,1
+Vydno Pilot,native,20,dark,1,46:41,46:41,1
+Vydno Pilot,reduced,20,dark,1,46:41,46:41,1
+Vydno Pilot,native,20,light,0,27:41,27:41,1
+Vydno Pilot,reduced,20,light,0,27:41,27:41,1
+Vydno Pilot,native,20,dark,0,27:41,27:41,1
+Vydno Pilot,reduced,20,dark,0,27:41,27:41,1
+Vydno Pilot,native,20,light,1,27:41,27:41,1
+Vydno Pilot,reduced,20,light,1,27:41,27•.41,0
+Vydno Pilot,native,20,dark,1,27:41,27:41,1
+Vydno Pilot,reduced,20,dark,1,27:41,27•.41,0
+Wider,native,20,light,0,32:30,32130,0
+Wider,reduced,20,light,0,32:30,32,0
+Wider,native,20,dark,0,32:30,32130,0
+Wider,reduced,20,dark,0,32:30,32,0
+Wider,native,20,light,1,32:30,32:30,1
+Wider,reduced,20,light,1,32:30,32:30,1
+Wider,native,20,dark,1,32:30,32:30,1
+Wider,reduced,20,dark,1,32:30,32:30,1
+Wider,native,20,light,0,18:25,18:25,1
+Wider,reduced,20,light,0,18:25,18:25,1
+Wider,native,20,dark,0,18:25,18:25,1
+Wider,reduced,20,dark,0,18:25,18:25,1
+Wider,native,20,light,1,18:25,18:25,1
+Wider,reduced,20,light,1,18:25,18:25,1
+Wider,native,20,dark,1,18:25,18:25,1
+Wider,reduced,20,dark,1,18:25,18:25,1
+Wider,native,20,light,0,45:03,"""5:03",0
+Wider,reduced,20,light,0,45:03,45:03,1
+Wider,native,20,dark,0,45:03,"""5:03",0
+Wider,reduced,20,dark,0,45:03,45:03,1
+Wider,native,20,light,1,45:03,"""5:03",0
+Wider,reduced,20,light,1,45:03,45:03,1
+Wider,native,20,dark,1,45:03,"""5:03",0
+Wider,reduced,20,dark,1,45:03,45:03,1
+Wider,native,20,light,0,36:15,36:15,1
+Wider,reduced,20,light,0,36:15,36:t5,0
+Wider,native,20,dark,0,36:15,36:15,1
+Wider,reduced,20,dark,0,36:15,36:t5,0
+Wider,native,20,light,1,36:15,36:15,1
+Wider,reduced,20,light,1,36:15,36:15,1
+Wider,native,20,dark,1,36:15,36:15,1
+Wider,reduced,20,dark,1,36:15,36:15,1
+Wider,native,20,light,0,45:39,"""5:39",0
+Wider,reduced,20,light,0,45:39,45:39,1
+Wider,native,20,dark,0,45:39,"""5:39",0
+Wider,reduced,20,dark,0,45:39,45:39,1
+Wider,native,20,light,1,45:39,45:39,1
+Wider,reduced,20,light,1,45:39,45,0
+Wider,native,20,dark,1,45:39,45:39,1
+Wider,reduced,20,dark,1,45:39,45,0
+Wider,native,20,light,0,23:56,23:56,1
+Wider,reduced,20,light,0,23:56,23:56,1
+Wider,native,20,dark,0,23:56,23:56,1
+Wider,reduced,20,dark,0,23:56,23:56,1
+Wider,native,20,light,1,23:56,23:56,1
+Wider,reduced,20,light,1,23:56,23:56,1
+Wider,native,20,dark,1,23:56,23:56,1
+Wider,reduced,20,dark,1,23:56,23:56,1
+Wider,native,20,light,0,09:45,09:45,1
+Wider,reduced,20,light,0,09:45,09:45,1
+Wider,native,20,dark,0,09:45,09:45,1
+Wider,reduced,20,dark,0,09:45,09:45,1
+Wider,native,20,light,1,09:45,09:45,1
+Wider,reduced,20,light,1,09:45,09:45,1
+Wider,native,20,dark,1,09:45,09:45,1
+Wider,reduced,20,dark,1,09:45,09:45,1
+Wider,native,20,light,0,26:07,26:07,1
+Wider,reduced,20,light,0,26:07,26:07,1
+Wider,native,20,dark,0,26:07,26:07,1
+Wider,reduced,20,dark,0,26:07,26:07,1
+Wider,native,20,light,1,26:07,26:07,1
+Wider,reduced,20,light,1,26:07,26,0
+Wider,native,20,dark,1,26:07,26:07,1
+Wider,reduced,20,dark,1,26:07,26,0
+Wider,native,20,light,0,00:45,00:45,1
+Wider,reduced,20,light,0,00:45,00:45,1
+Wider,native,20,dark,0,00:45,00:45,1
+Wider,reduced,20,dark,0,00:45,00:45,1
+Wider,native,20,light,1,00:45,00:45,1
+Wider,reduced,20,light,1,00:45,00:45,1
+Wider,native,20,dark,1,00:45,00:45,1
+Wider,reduced,20,dark,1,00:45,00:45,1
+Wider,native,20,light,0,25:38,25138,0
+Wider,reduced,20,light,0,25:38,25:38,1
+Wider,native,20,dark,0,25:38,25138,0
+Wider,reduced,20,dark,0,25:38,25:38,1
+Wider,native,20,light,1,25:38,25:38,1
+Wider,reduced,20,light,1,25:38,25,0
+Wider,native,20,dark,1,25:38,25:38,1
+Wider,reduced,20,dark,1,25:38,25,0
+Wider,native,20,light,0,33:03,33103,0
+Wider,reduced,20,light,0,33:03,33:03,1
+Wider,native,20,dark,0,33:03,33103,0
+Wider,reduced,20,dark,0,33:03,33:03,1
+Wider,native,20,light,1,33:03,33103,0
+Wider,reduced,20,light,1,33:03,33:03,1
+Wider,native,20,dark,1,33:03,33103,0
+Wider,reduced,20,dark,1,33:03,33:03,1
+Wider,native,20,light,0,18:46,18:46,1
+Wider,reduced,20,light,0,18:46,18:46,1
+Wider,native,20,dark,0,18:46,18:46,1
+Wider,reduced,20,dark,0,18:46,18:46,1
+Wider,native,20,light,1,18:46,18:46,1
+Wider,reduced,20,light,1,18:46,18:46,1
+Wider,native,20,dark,1,18:46,18:46,1
+Wider,reduced,20,dark,1,18:46,18:46,1
+Wider,native,20,light,0,44:05,44:05,1
+Wider,reduced,20,light,0,44:05,44:05,1
+Wider,native,20,dark,0,44:05,44:05,1
+Wider,reduced,20,dark,0,44:05,44:05,1
+Wider,native,20,light,1,44:05,44:05,1
+Wider,reduced,20,light,1,44:05,44:05,1
+Wider,native,20,dark,1,44:05,44:05,1
+Wider,reduced,20,dark,1,44:05,44:05,1
+Wider,native,20,light,0,55:30,55130,0
+Wider,reduced,20,light,0,55:30,55:30,1
+Wider,native,20,dark,0,55:30,55130,0
+Wider,reduced,20,dark,0,55:30,55:30,1
+Wider,native,20,light,1,55:30,55:30,1
+Wider,reduced,20,light,1,55:30,55,0
+Wider,native,20,dark,1,55:30,55:30,1
+Wider,reduced,20,dark,1,55:30,55,0
+Wider,native,20,light,0,31:31,31:31,1
+Wider,reduced,20,light,0,31:31,31,0
+Wider,native,20,dark,0,31:31,31:31,1
+Wider,reduced,20,dark,0,31:31,31,0
+Wider,native,20,light,1,31:31,31:31,1
+Wider,reduced,20,light,1,31:31,31:31,1
+Wider,native,20,dark,1,31:31,31:31,1
+Wider,reduced,20,dark,1,31:31,31:31,1
+Wider,native,20,light,0,47:18,"""7:18",0
+Wider,reduced,20,light,0,47:18,47,0
+Wider,native,20,dark,0,47:18,"""7:18",0
+Wider,reduced,20,dark,0,47:18,47,0
+Wider,native,20,light,1,47:18,"""7:18",0
+Wider,reduced,20,light,1,47:18,'7:18,0
+Wider,native,20,dark,1,47:18,"""7:18",0
+Wider,reduced,20,dark,1,47:18,'7:18,0
+Wider,native,20,light,0,59:14,59:14,1
+Wider,reduced,20,light,0,59:14,59:14,1
+Wider,native,20,dark,0,59:14,59:14,1
+Wider,reduced,20,dark,0,59:14,59:14,1
+Wider,native,20,light,1,59:14,59:14,1
+Wider,reduced,20,light,1,59:14,59:14,1
+Wider,native,20,dark,1,59:14,59:14,1
+Wider,reduced,20,dark,1,59:14,59:14,1
+Wider,native,20,light,0,41:13,"""1:13",0
+Wider,reduced,20,light,0,41:13,'1:13,0
+Wider,native,20,dark,0,41:13,"""1:13",0
+Wider,reduced,20,dark,0,41:13,'1:13,0
+Wider,native,20,light,1,41:13,"""1:13",0
+Wider,reduced,20,light,1,41:13,41:13,1
+Wider,native,20,dark,1,41:13,"""1:13",0
+Wider,reduced,20,dark,1,41:13,41:13,1
+Wider,native,20,light,0,15:36,15:36,1
+Wider,reduced,20,light,0,15:36,15:36,1
+Wider,native,20,dark,0,15:36,15:36,1
+Wider,reduced,20,dark,0,15:36,15:36,1
+Wider,native,20,light,1,15:36,15:36,1
+Wider,reduced,20,light,1,15:36,15:36,1
+Wider,native,20,dark,1,15:36,15:36,1
+Wider,reduced,20,dark,1,15:36,15:36,1
+Wider,native,20,light,0,38:15,38:15,1
+Wider,reduced,20,light,0,38:15,38:15,1
+Wider,native,20,dark,0,38:15,38:15,1
+Wider,reduced,20,dark,0,38:15,38:15,1
+Wider,native,20,light,1,38:15,38:15,1
+Wider,reduced,20,light,1,38:15,38:15,1
+Wider,native,20,dark,1,38:15,38:15,1
+Wider,reduced,20,dark,1,38:15,38:15,1
+Wider,native,20,light,0,00:06,00:06,1
+Wider,reduced,20,light,0,00:06,00:06,1
+Wider,native,20,dark,0,00:06,00:06,1
+Wider,reduced,20,dark,0,00:06,00:06,1
+Wider,native,20,light,1,00:06,00:06,1
+Wider,reduced,20,light,1,00:06,00:06,1
+Wider,native,20,dark,1,00:06,00:06,1
+Wider,reduced,20,dark,1,00:06,00:06,1
+Wider,native,20,light,0,45:18,"""5:18",0
+Wider,reduced,20,light,0,45:18,45:18,1
+Wider,native,20,dark,0,45:18,"""5:18",0
+Wider,reduced,20,dark,0,45:18,45:18,1
+Wider,native,20,light,1,45:18,"""5:18",0
+Wider,reduced,20,light,1,45:18,'5:18,0
+Wider,native,20,dark,1,45:18,"""5:18",0
+Wider,reduced,20,dark,1,45:18,'5:18,0
+Wider,native,20,light,0,42:46,"""2:46",0
+Wider,reduced,20,light,0,42:46,42:46,1
+Wider,native,20,dark,0,42:46,"""2:46",0
+Wider,reduced,20,dark,0,42:46,42:46,1
+Wider,native,20,light,1,42:46,"""2:46",0
+Wider,reduced,20,light,1,42:46,42:46,1
+Wider,native,20,dark,1,42:46,"""2:46",0
+Wider,reduced,20,dark,1,42:46,42:46,1
+Wider,native,20,light,0,09:56,09:56,1
+Wider,reduced,20,light,0,09:56,09:56,1
+Wider,native,20,dark,0,09:56,09:56,1
+Wider,reduced,20,dark,0,09:56,09:56,1
+Wider,native,20,light,1,09:56,09:56,1
+Wider,reduced,20,light,1,09:56,09:56,1
+Wider,native,20,dark,1,09:56,09:56,1
+Wider,reduced,20,dark,1,09:56,09:56,1
+Wider,native,20,light,0,30:06,30106,0
+Wider,reduced,20,light,0,30:06,30:06,1
+Wider,native,20,dark,0,30:06,30106,0
+Wider,reduced,20,dark,0,30:06,30:06,1
+Wider,native,20,light,1,30:06,30:06,1
+Wider,reduced,20,light,1,30:06,30:06,1
+Wider,native,20,dark,1,30:06,30:06,1
+Wider,reduced,20,dark,1,30:06,30:06,1
+Wider,native,20,light,0,25:09,25:09,1
+Wider,reduced,20,light,0,25:09,25•.09,0
+Wider,native,20,dark,0,25:09,25:09,1
+Wider,reduced,20,dark,0,25:09,25•.09,0
+Wider,native,20,light,1,25:09,25:09,1
+Wider,reduced,20,light,1,25:09,25,0
+Wider,native,20,dark,1,25:09,25:og,0
+Wider,reduced,20,dark,1,25:09,25,0
+Wider,native,20,light,0,11:05,11:05,1
+Wider,reduced,20,light,0,11:05,11:05,1
+Wider,native,20,dark,0,11:05,11:05,1
+Wider,reduced,20,dark,0,11:05,11:05,1
+Wider,native,20,light,1,11:05,11:05,1
+Wider,reduced,20,light,1,11:05,11:05,1
+Wider,native,20,dark,1,11:05,11:05,1
+Wider,reduced,20,dark,1,11:05,11:05,1
+Wider,native,20,light,0,23:15,23:15,1
+Wider,reduced,20,light,0,23:15,23:15,1
+Wider,native,20,dark,0,23:15,23:15,1
+Wider,reduced,20,dark,0,23:15,23:15,1
+Wider,native,20,light,1,23:15,23:15,1
+Wider,reduced,20,light,1,23:15,23:15,1
+Wider,native,20,dark,1,23:15,23:15,1
+Wider,reduced,20,dark,1,23:15,23:15,1
+Wider,native,20,light,0,14:25,14:25,1
+Wider,reduced,20,light,0,14:25,14:25,1
+Wider,native,20,dark,0,14:25,14:25,1
+Wider,reduced,20,dark,0,14:25,14:25,1
+Wider,native,20,light,1,14:25,14:25,1
+Wider,reduced,20,light,1,14:25,14:25,1
+Wider,native,20,dark,1,14:25,14:25,1
+Wider,reduced,20,dark,1,14:25,14:25,1
+Wider,native,20,light,0,04:01,04:01,1
+Wider,reduced,20,light,0,04:01,04:01,1
+Wider,native,20,dark,0,04:01,04:01,1
+Wider,reduced,20,dark,0,04:01,04:01,1
+Wider,native,20,light,1,04:01,04:01,1
+Wider,reduced,20,light,1,04:01,04:01,1
+Wider,native,20,dark,1,04:01,04:01,1
+Wider,reduced,20,dark,1,04:01,04:01,1
+Wider,native,20,light,0,39:29,39:29,1
+Wider,reduced,20,light,0,39:29,39:29,1
+Wider,native,20,dark,0,39:29,39:29,1
+Wider,reduced,20,dark,0,39:29,39:29,1
+Wider,native,20,light,1,39:29,39:29,1
+Wider,reduced,20,light,1,39:29,39:29,1
+Wider,native,20,dark,1,39:29,39:29,1
+Wider,reduced,20,dark,1,39:29,39:29,1
+Wider,native,20,light,0,56:04,56:04,1
+Wider,reduced,20,light,0,56:04,56:04,1
+Wider,native,20,dark,0,56:04,56:04,1
+Wider,reduced,20,dark,0,56:04,56:04,1
+Wider,native,20,light,1,56:04,56:04,1
+Wider,reduced,20,light,1,56:04,56:04,1
+Wider,native,20,dark,1,56:04,56:04,1
+Wider,reduced,20,dark,1,56:04,56:04,1
+Wider,native,20,light,0,13:41,13:41,1
+Wider,reduced,20,light,0,13:41,13:41,1
+Wider,native,20,dark,0,13:41,13:41,1
+Wider,reduced,20,dark,0,13:41,13:41,1
+Wider,native,20,light,1,13:41,13:41,1
+Wider,reduced,20,light,1,13:41,13:41,1
+Wider,native,20,dark,1,13:41,13:41,1
+Wider,reduced,20,dark,1,13:41,13:41,1
+Wider,native,20,light,0,05:06,05:06,1
+Wider,reduced,20,light,0,05:06,05:06,1
+Wider,native,20,dark,0,05:06,05:06,1
+Wider,reduced,20,dark,0,05:06,05:06,1
+Wider,native,20,light,1,05:06,05:06,1
+Wider,reduced,20,light,1,05:06,05:06,1
+Wider,native,20,dark,1,05:06,05:06,1
+Wider,reduced,20,dark,1,05:06,05:06,1
+Wider,native,20,light,0,35:11,35:11,1
+Wider,reduced,20,light,0,35:11,35:11,1
+Wider,native,20,dark,0,35:11,35:11,1
+Wider,reduced,20,dark,0,35:11,35:11,1
+Wider,native,20,light,1,35:11,35:11,1
+Wider,reduced,20,light,1,35:11,35:11,1
+Wider,native,20,dark,1,35:11,35:11,1
+Wider,reduced,20,dark,1,35:11,35:11,1
+Wider,native,20,light,0,47:03,"""7:03",0
+Wider,reduced,20,light,0,47:03,47,0
+Wider,native,20,dark,0,47:03,"""7:03",0
+Wider,reduced,20,dark,0,47:03,47,0
+Wider,native,20,light,1,47:03,"""7:03",0
+Wider,reduced,20,light,1,47:03,47:03,1
+Wider,native,20,dark,1,47:03,"""7:03",0
+Wider,reduced,20,dark,1,47:03,47:03,1
+Wider,native,20,light,0,56:06,56106,0
+Wider,reduced,20,light,0,56:06,56:06,1
+Wider,native,20,dark,0,56:06,56106,0
+Wider,reduced,20,dark,0,56:06,56:06,1
+Wider,native,20,light,1,56:06,56:06,1
+Wider,reduced,20,light,1,56:06,56:06,1
+Wider,native,20,dark,1,56:06,56:06,1
+Wider,reduced,20,dark,1,56:06,56:06,1
+Wider,native,20,light,0,23:04,23:04,1
+Wider,reduced,20,light,0,23:04,23:04,1
+Wider,native,20,dark,0,23:04,23:04,1
+Wider,reduced,20,dark,0,23:04,23:04,1
+Wider,native,20,light,1,23:04,23:04,1
+Wider,reduced,20,light,1,23:04,23:04,1
+Wider,native,20,dark,1,23:04,23:04,1
+Wider,reduced,20,dark,1,23:04,23:04,1
+Wider,native,20,light,0,46:41,46•.41,0
+Wider,reduced,20,light,0,46:41,46:41,1
+Wider,native,20,dark,0,46:41,46•.41,0
+Wider,reduced,20,dark,0,46:41,46:41,1
+Wider,native,20,light,1,46:41,46•.41,0
+Wider,reduced,20,light,1,46:41,46:41,1
+Wider,native,20,dark,1,46:41,46•.41,0
+Wider,reduced,20,dark,1,46:41,46:41,1
+Wider,native,20,light,0,27:41,27:41,1
+Wider,reduced,20,light,0,27:41,27•.41,0
+Wider,native,20,dark,0,27:41,27:41,1
+Wider,reduced,20,dark,0,27:41,27•.41,0
+Wider,native,20,light,1,27:41,27:41,1
+Wider,reduced,20,light,1,27:41,27:41,1
+Wider,native,20,dark,1,27:41,27:41,1
+Wider,reduced,20,dark,1,27:41,27:41,1

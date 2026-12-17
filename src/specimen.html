@@ -48,6 +48,7 @@ input[type=range]{width:clamp(110px,13vw,230px)}
 .scroll{overflow-x:auto}
 #entry,.comparison{min-width:100%;width:max-content;margin:0;line-height:1.28;white-space:pre}
 #entry{font-family:Pilot,sans-serif}
+.timer-spacing #entry,.timer-spacing #clock{font-feature-settings:"ss01" 1}
 #comparison{font-family:Reference,Arial,sans-serif}
 #fontList{display:flex;gap:8px 17px;flex-wrap:wrap;margin:12px 0;font-size:14px}
 #fontList label{cursor:pointer;display:flex;align-items:center;gap:5px}
@@ -97,6 +98,7 @@ footer{padding:24px 0 40px;color:#535862}
     <div class="tools">
       <input id="size" type="range" min="10" max="112" value="76" aria-label="Font size"><output id="px" for="size"></output>
       <select id="theme" aria-label="Background"><option value="">Light background</option><option value="dark">Dark background</option></select>
+      <label><input id="timerSpacing" type="checkbox"> Vydno timer spacing</label>
 
     </div>
   </div>
@@ -144,7 +146,7 @@ $("prev").onclick=()=>show(-1);
 $("next").onclick=()=>show(1);
 show(0);
 $("count").textContent=ordered.length+" visible characters + "+(chars.length-ordered.length)+" spaces";
-const examples={"Digits":"0123456789","Look-alikes":"0Oo 1Ilі 8B","Cyrillic":"Видно  Час  Рахунок","Letter pairs":"АаБбВвГгДдЖжЗзІі","Timer":"01:18 / 23:59","Game":"HP 87/100  +250","Ukrainian":"Ґанок, їжак, єдність, щастя.","Polish":"Zażółć gęślą jaźń.","English":"Sphinx of black quartz, judge my vow.","Western":"Æsir, Straße, cœur, smørrebrød, Þingvellir, ação","Math":"∀x ∈ A  ∑ ∏ ∫ ∮ √ ∛ ∜ ∞ α β π σ x² + y₂","Keyboard":"⌘ ⌥ ⇧ ⌫ ⏎ ⎋ ⇥ ⇤ ⇪ ␣","Interface":"▲ ▼ ◀ ▶ ● ◉ ◎ ◆ ★ ✓ ✕ ⚙ ⚡ ⏻ ⌂","Games":"♔♕♖♗♘♙ ♚♛♜♝♞♟ ♥♦♣♠","Boxes":"┌─┬─┐ ╔═╦═╗ ░▒▓█ ▏▎▍▌▋▊▉","Operators":"!= == === !== <= >= => -> <- <-> :: ++ -- && || ?? ?. ** // /* */","All characters":chars.trim()};
+const examples={"Digits":"0123456789","Look-alikes":"0Oo 1Ilі 8B 5S","Ukrainian dots":"ІЇ ії Їжак Київ Україна","Cyrillic":"Видно  Час  Рахунок","Letter pairs":"АаБбВвГгДдЖжЗзІі","Timer":"01:18 / 23:59","Game":"HP 87/100  +250","Ukrainian":"Ґанок, їжак, єдність, щастя.","Polish":"Zażółć gęślą jaźń.","English":"Sphinx of black quartz, judge my vow.","Western":"Æsir, Straße, cœur, smørrebrød, Þingvellir, ação","Math":"∀x ∈ A  ∑ ∏ ∫ ∮ √ ∛ ∜ ∞ α β π σ x² + y₂","Keyboard":"⌘ ⌥ ⇧ ⌫ ⏎ ⎋ ⇥ ⇤ ⇪ ␣","Interface":"▲ ▼ ◀ ▶ ● ◉ ◎ ◆ ★ ✓ ✕ ⚙ ⚡ ⏻ ⌂","Games":"♔♕♖♗♘♙ ♚♛♜♝♞♟ ♥♦♣♠","Boxes":"┌─┬─┐ ╔═╦═╗ ░▒▓█ ▏▎▍▌▋▊▉","Operators":"!= == === !== <= >= => -> <- <-> :: ++ -- && || ?? ?. ** // /* */","All characters":chars.trim()};
 const buttons=[];
 const references = @REFERENCES@;
 for (const [i, font] of references.entries()) {
@@ -199,6 +201,7 @@ for(const [name,text] of Object.entries(examples)){
 }
 buttons[0][0].click();
 $("entry").oninput=update;
+$("timerSpacing").onchange=()=>document.body.classList.toggle("timer-spacing",$("timerSpacing").checked);
 $("entry").onkeydown=e=>{if(e.key==="Enter")e.preventDefault()};
 $("size").oninput=()=>{
   $("px").textContent=$("size").value+" px";

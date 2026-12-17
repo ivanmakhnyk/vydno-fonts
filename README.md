@@ -4,7 +4,7 @@ Vydno is a typeface for interfaces and games. It explores two questions. Can a p
 
 **[Try the font playground](https://ivanmakhnyk.github.io/vydno-fonts/)** · [Browse glyphs](https://ivanmakhnyk.github.io/vydno-fonts/glyphs.html) · [Download TTF](https://ivanmakhnyk.github.io/vydno-fonts/VydnoPilot-Regular.ttf) · [Download WOFF2](https://ivanmakhnyk.github.io/vydno-fonts/VydnoPilot-Regular.woff2)
 
-## Try Vydno Pilot 0.011
+## Try Vydno Pilot 0.012
 
 Pilot Regular covers 798 Unicode code points. It includes Ukrainian, English, Polish, printable ASCII, all of Latin-1 Supplement and Latin Extended-A, and additional letters such as ẞ. The complete Box Drawing and Block Elements ranges sit alongside selected interface icons, keyboard symbols, game pieces, and mathematical notation.
 
@@ -24,6 +24,8 @@ Pilot Regular covers 798 Unicode code points. It includes Ukrainian, English, Po
 | Ukrainian labels | `Видно  Час  Рахунок` | See the Cyrillic outlines at interface sizes. |
 
 The [playground](https://ivanmakhnyk.github.io/vydno-fonts/) shows Roboto directly below Vydno as a reference for UI text. Compare compact labels with Roboto Condensed and fixed-width text with Roboto Mono or IBM Plex Mono. Inter and PT Sans are also available.
+
+Select **Timer** and toggle **Vydno timer spacing** to add 0.04 em on both sides of each colon. Try it at 16 px when a screenshot will be reduced. The default works better in some sizes. Use **Ukrainian dots** to compare `ІЇ ії`.
 
 Select **Operators** and toggle **Code ligatures** to compare 21 operator sequences such as `!=`, `===`, and `<->`. These optional forms preserve the original text and width. On the web, enable them with `font-variant-ligatures: discretionary-ligatures`.
 
@@ -52,7 +54,8 @@ Adjust size, spacing, and background together. Each row flags unsupported charac
     font-display: swap;
   }
   .timer {
-    font: 400 32px/1.2 "Vydno Pilot", system-ui, sans-serif;
+    font: 400 16px/1.2 "Vydno Pilot", system-ui, sans-serif;
+    font-feature-settings: "ss01" 1; /* Optional timer spacing */
   }
 </style>
 <span class="timer" role="timer">01:18</span>
@@ -66,4 +69,4 @@ You can use Vydno in free and commercial projects under the **SIL Open Font Lice
 
 ## For developers
 
-[Build, test, and publish](docs/development.md) · [OCR benchmark](docs/ocr.md) · [Roadmap](docs/development.md#roadmap)
+[Build, test, and publish](docs/development.md) · [OCR benchmark](docs/ocr-0.012.md) · [Roadmap](docs/development.md#roadmap)

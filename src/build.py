@@ -24,11 +24,12 @@ import technical
 import icons
 from charset import GROUPS, REPERTOIRE
 from operators import TOKENS, operator
+from letters import shift
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "outputs"
 FAMILY = "Vydno Pilot"
-VERSION = "0.011"
+VERSION = "0.012"
 
 
 def compile_outline(data):
@@ -112,14 +113,20 @@ def build():
     missing = REPERTOIRE - set(map(chr, cmap))
     if missing:
         raise ValueError(f"Missing characters: {ascii(sorted(missing))}")
-    rules = []
-    for token in TOKENS:
-        name = "op_" + "_".join(f"{ord(c):02X}" for c in token)
-        advance, contour = operator(token)
+
+    def alternate(name, advance, contour):
         glyph = compile_outline(contour)
         glyph.recalcBounds(glyphs)
         glyphs[name] = glyph
         metrics[name] = (advance, glyph.xMin)
+
+    # Keep ordinary punctuation unchanged. Timer mode adds 0.04 em on each side.
+    width, colon = GLYPHS[":"]
+    alternate("colon.timer", width + 80, shift(colon, 40))
+    rules = []
+    for token in TOKENS:
+        name = "op_" + "_".join(f"{ord(c):02X}" for c in token)
+        alternate(name, *operator(token))
         sequence = " ".join(cmap[ord(c)] for c in token)
         rules.append(f"sub {sequence} by {name};")
     fb.setupGlyphOrder(list(glyphs))
@@ -139,7 +146,13 @@ def build():
                 sCapHeight=CAP, fsSelection=0x40, fsType=0)
     fb.setupPost()
     font = fb.font
-    addOpenTypeFeaturesFromString(font, "feature dlig { " + " ".join(rules) + " } dlig;")
+    addOpenTypeFeaturesFromString(font, f"""
+        feature dlig {{ {" ".join(rules)} }} dlig;
+        feature ss01 {{
+            featureNames {{ name "Timer spacing"; }};
+            sub {cmap[ord(":")]} by colon.timer;
+        }} ss01;
+    """)
     font.recalcTimestamp = False
     font["head"].created = font["head"].modified = 3880224000
     font["head"].fontRevision = float(VERSION)
