@@ -8,7 +8,7 @@ python bench/timers.py
 python bench/timers.py --validate
 ```
 
-The three commands write ocr.csv, timers.csv and validation.csv under work. [Archived readings](ocr-0.011/) include all 2,848 images' transcriptions. The original six-string benchmark repeated Pilot's 48/48 native and 30/48 reduced scores.
+The three commands write ocr.csv, timers.csv and validation.csv under work. [Archived readings](ocr-0.011/) include all 2,368 images' transcriptions. The original six-string benchmark repeated Pilot's 48/48 native and 30/48 reduced scores.
 
 ## Screening
 
@@ -18,7 +18,6 @@ Twelve randomly selected MM:SS strings, two polarities, and horizontal offsets o
 | --- | --- | --- |
 | Pilot | 40 / 44 / 34 / 42 | 2 / 30 / 36 / 15 |
 | Roboto | 4 / 46 / 36 / 21 | 0 / 18 / 40 / 26 |
-| Segoe UI | 16 / 26 / 27 / 10 | 0 / 4 / 24 / 21 |
 | Raised | 20 / 46 / 46 / 44 | 2 / 30 / 40 / 14 |
 | Wider | 34 / 46 / 42 / 34 | 0 / 34 / 46 / 14 |
 

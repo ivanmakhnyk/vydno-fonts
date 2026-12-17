@@ -35,7 +35,7 @@ Drag the grip on a row or in the font list to reorder it. With a grip focused, u
 
 Try bold, italic, and underline together or separately. Reference fonts use their original static or variable styles. Vydno Pilot has only a Regular face, so the browser simulates its bold and italic previews. The row flags these simulations.
 
-In the [specimen](https://ivanmakhnyk.github.io/vydno-fonts/Vydno.html), select any combination of comparison fonts and edit the Vydno line to update them together. The embedded Pilot and system font work offline. For the other families, keep the reference directory beside the HTML file or use the hosted page.
+In the [specimen](https://ivanmakhnyk.github.io/vydno-fonts/Vydno.html), select any combination of comparison fonts and edit the Vydno line to update them together. The embedded Pilot works offline. For the six comparison families, keep the reference directory beside the HTML file or use the hosted page.
 
 Adjust size, spacing, and background together. Each row flags unsupported characters. Some Latin and Cyrillic letters share outlines, so identical pixels alone cannot identify the script.
 
@@ -54,7 +54,7 @@ Adjust size, spacing, and background together. Each row flags unsupported charac
     font-display: swap;
   }
   .timer {
-    font: 400 16px/1.2 "Vydno Pilot", system-ui, sans-serif;
+    font: 400 16px/1.2 "Vydno Pilot", sans-serif;
     font-feature-settings: "ss01" 1; /* Optional timer spacing */
   }
 </style>
@@ -69,4 +69,4 @@ You can use Vydno in free and commercial projects under the **SIL Open Font Lice
 
 ## For developers
 
-[Build, test, and publish](docs/development.md) · [OCR benchmark](docs/ocr-0.012.md) · [Roadmap](docs/development.md#roadmap)
+[Build, test, and publish](docs/development.md) · [Local OCR comparison](docs/local-ocr.md) · [Timer benchmark](docs/ocr-0.012.md) · [Roadmap](docs/development.md#roadmap)

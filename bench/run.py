@@ -1,7 +1,6 @@
 """Small local exact-match probe. Run after building the font."""
 import csv
 import json
-import os
 from pathlib import Path
 import subprocess
 from tempfile import TemporaryDirectory
@@ -10,8 +9,7 @@ from PIL import Image, ImageDraw, ImageFont
 
 ROOT = Path(__file__).resolve().parents[1]
 FONTS = {"Vydno Pilot": ROOT / "outputs/VydnoPilot-Regular.ttf",
-         "Roboto": ROOT / "outputs/reference/roboto/regular.ttf",
-         "Segoe UI": Path(os.environ["WINDIR"]) / "Fonts/segoeui.ttf"}
+         "Roboto": ROOT / "outputs/reference/roboto/regular.ttf"}
 SAMPLES = ("0123456789", "110080", "398652", "00:17", "12:56", "87/100")
 SIZES = (12, 16, 20, 28)
 
