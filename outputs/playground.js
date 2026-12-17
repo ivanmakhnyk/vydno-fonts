@@ -5,7 +5,8 @@ const sample = byId("sample");
 const board = byId("board");
 const presets = {
   Digits: "0123456789",
-  "Look-alikes": "0Oo 1Ilі 8B",
+  "Look-alikes": "0Oo 1Ilі 8B 5S",
+  "Ukrainian dots": "ІЇ ії Їжак Київ Україна",
   Timer: "01:18 / 23:59",
   HUD: "HP 87/100  +250",
   Cyrillic: "Видно  Час  Рахунок",
@@ -74,6 +75,7 @@ function addFont(font, index) {
   const badge = element("span", head, "badge");
   const scroll = element("div", article, "scroll");
   const preview = element("div", scroll, "preview");
+  if (font.vydno) preview.classList.add("vydno");
   const row = {font, toggle, article, badge, scroll, preview, name, number, choice,
                index, coverage:font.coverage, faces:new Map()};
   addGrip(row, head, "article");
@@ -103,7 +105,7 @@ function applyFace(row) {
   updateStatus(row);
   if (!row.faces.has(key)) {
     const family = "Sample" + row.index + "_" + row.faces.size;
-    const resource = new FontFace(family, 'url("' + key + (font.vydno ? "?v=11" : "") + '")', {
+    const resource = new FontFace(family, 'url("' + key + (font.vydno ? "?v=12" : "") + '")', {
       weight: face.variable ? "400 700" : (bold && !row.synthetic ? "700" : "400"),
       style: italic && !row.synthetic ? "italic" : "normal"
     });
@@ -224,6 +226,7 @@ function updateStyle() {
   board.style.setProperty("--size", px + "px");
   board.style.setProperty("--spacing", em + "em");
   board.classList.toggle("ligatures", byId("ligatures").checked);
+  board.classList.toggle("timer-spacing", byId("timerSpacing").checked);
   board.classList.toggle("guides", byId("guides").checked);
 }
 
@@ -251,6 +254,7 @@ function reset() {
   byId("size").value = Math.min(96, Math.floor((byId("rows").clientWidth - 54) / 6.5));
   byId("tracking").value = 0;
   byId("ligatures").checked = false;
+  byId("timerSpacing").checked = false;
   byId("guides").checked = false;
   rows.forEach(row => row.toggle.checked = true);
   setTheme("white");
@@ -273,7 +277,7 @@ for (const button of byId("themes").children) {
   button.onclick = () => setTheme(button.dataset.tone);
 }
 sample.oninput = updateText;
-for (const id of ["size", "tracking", "guides", "ligatures"]) byId(id).oninput = updateStyle;
+for (const id of ["size", "tracking", "guides", "ligatures", "timerSpacing"]) byId(id).oninput = updateStyle;
 byId("reset").onclick = reset;
 reset();
 const initial = new URLSearchParams(location.search).get("text");

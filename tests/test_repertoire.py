@@ -98,6 +98,25 @@ class RepertoireChecks(unittest.TestCase):
             self.assertEqual(right, cell(horizontal).crop((0, 0, 1, 1150)))
             self.assertEqual(bottom, cell(vertical).crop((0, 0, 614, 1)))
 
+    def test_timer_alternate(self):
+        for file in (PILOT, PILOT.with_suffix(".woff2")):
+            with TTFont(file) as font:
+                table = font["GSUB"].table
+                features = {r.FeatureTag: r.Feature for r in table.FeatureList.FeatureRecord}
+                feature = features["ss01"]
+                self.assertEqual(font["name"].getDebugName(feature.FeatureParams.UINameID),
+                                 "Timer spacing")
+                index, = feature.LookupListIndex
+                sub, = table.LookupList.Lookup[index].SubTable
+                colon = font.getBestCmap()[ord(":")]
+                self.assertEqual(set(sub.mapping), {colon})
+                timer = sub.mapping[colon]
+                self.assertNotIn(timer, font.getBestCmap().values())
+                self.assertEqual(font["hmtx"][colon][0], 295)
+                self.assertEqual(font["hmtx"][timer][0], 375)
+                shifted = [(x + 40, y) for x, y in font["glyf"][colon].coordinates]
+                self.assertEqual(list(font["glyf"][timer].coordinates), shifted)
+
     def test_operator_ligatures(self):
         tokens = "!= == === !== <= >= => -> <- <-> :: ++ -- && || ?? ?. ** // /* */".split()
         for file in (PILOT, PILOT.with_suffix(".woff2")):
@@ -106,7 +125,7 @@ class RepertoireChecks(unittest.TestCase):
                 widths = font["hmtx"]
                 table = font["GSUB"].table
                 features = {r.FeatureTag: r.Feature for r in table.FeatureList.FeatureRecord}
-                self.assertEqual(set(features), {"dlig"})
+                self.assertEqual(set(features), {"dlig", "ss01"})
                 rules = {}
                 for index in features["dlig"].LookupListIndex:
                     for sub in table.LookupList.Lookup[index].SubTable:

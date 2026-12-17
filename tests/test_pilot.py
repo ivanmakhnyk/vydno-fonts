@@ -106,10 +106,20 @@ class PilotChecks(unittest.TestCase):
     def test_small_rasters(self):
         for size in (12, 16, 20, 28):
             font = ImageFont.truetype(str(TTF), size)
-            for group in ("0123456789", "0Oo", "1lIi", "ії", "8B"):
+            for group in ("0123456789", "0Oo", "1lIi", "іїІЇ", "8B", "5S"):
                 masks = [font.getmask(c, mode="L") for c in group]
                 self.assertTrue(all(m.getbbox() for m in masks))
                 self.assertEqual(len({(m.size, bytes(m)) for m in masks}), len(group))
+
+    def test_yi_dots(self):
+        with TTFont(TTF) as font:
+            glyph = font["glyf"][font.getBestCmap()[ord("Ї")]]
+            stem, left, right = glyph.endPtsOfContours
+            dots = [glyph.coordinates[stem+1:left+1], glyph.coordinates[left+1:right+1]]
+            self.assertEqual(min(x for x, y in dots[1]) - max(x for x, y in dots[0]), 108)
+            for dot in dots:
+                self.assertEqual(min(y for x, y in dot), 780)
+                self.assertEqual(max(y for x, y in dot), 900)
 
     def test_offline_specimen(self):
         page = (OUT / "Vydno.html").read_text(encoding="utf-8")
