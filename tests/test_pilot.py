@@ -14,6 +14,13 @@ REQUIRED = " +-./0123456789:BHIOPVacdilnoxyІВНОРЧадикносухії"
 
 
 class PilotChecks(unittest.TestCase):
+    def test_spaces(self):
+        for path in (TTF, WOFF):
+            with TTFont(path) as font:
+                cmap = font.getBestCmap()
+                self.assertEqual([font["hmtx"][cmap[c]][0] for c in (32, 160, 8239)],
+                                 [320, 320, 225])
+
     def test_playground_catalog(self):
         data = (OUT / "fonts.js").read_text(encoding="utf-8")
         catalog = json.loads(data.removeprefix("const catalog = ").strip().removesuffix(";"))
