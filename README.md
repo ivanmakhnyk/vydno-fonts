@@ -69,4 +69,4 @@ You can use Vydno in free and commercial projects under the **SIL Open Font Lice
 
 ## For developers
 
-[Build, test, and publish](docs/development.md) · [Local OCR comparison](docs/local-ocr.md) · [Timer benchmark](docs/ocr-0.012.md) · [Roadmap](docs/development.md#roadmap)
+[Build, test, and publish](docs/development.md) · [Glyph geometry](docs/geometry.md) · [Local OCR comparison](docs/local-ocr.md) · [Timer benchmark](docs/ocr-0.012.md) · [Roadmap](docs/development.md#roadmap)
