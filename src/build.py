@@ -25,27 +25,16 @@ import icons
 from charset import GROUPS, REPERTOIRE
 from operators import TOKENS, operator
 from letters import shift
+from kerning import kerning
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "outputs"
 FAMILY = "Vydno Pilot"
-VERSION = "0.013"
+VERSION = "0.014"
 
 # Sidebearings in font units. The long feet of j and л need extra room.
 MIN_BEARING = 44
 LEFT_BEARINGS = {"e": 66, "е": 66, "Ł": 66, "ł": 66, "J": 66, "j": 80, "л": 80}
-
-# Tighten pairs with open diagonal space or an overhanging bar.
-# Only the foot of 2 before a slash needs more room. Timer widths stay fixed.
-KERNING = [
-    ("AĄА", "VY", -100), ("VY", "AĄА", -100),
-    ("AĄА", "TТW", -82), ("TТW", "AĄА", -82),
-    ("LŁ", "TТVYW", -88), ("Г", "А", -82),
-    ("TТГY", "aceoаеос", -65), ("VW", "aceoаеос", -40),
-    ("А", "У", -45), ("У", "А", -70),
-    ("AĄА", "vwyут", -42),
-    ("2", "/", 28),
-]
 
 
 def compile_outline(data):
@@ -172,10 +161,8 @@ def build():
                 sCapHeight=CAP, fsSelection=0x40, fsType=0)
     fb.setupPost()
     font = fb.font
-    kern = [f"pos {cmap[ord(a)]} {cmap[ord(b)]} {value};"
-            for first, second, value in KERNING for a in first for b in second]
     addOpenTypeFeaturesFromString(font, f"""
-        feature kern {{ {" ".join(kern)} }} kern;
+        feature kern {{ {kerning(cmap)} }} kern;
         feature dlig {{ {" ".join(rules)} }} dlig;
         feature ss01 {{
             featureNames {{ name "Timer spacing"; }};

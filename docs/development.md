@@ -1,6 +1,6 @@
 # Developing Vydno
 
-[Project overview](../README.md) · [Playground](https://ivanmakhnyk.github.io/vydno-fonts/) · [OCR results](pilot-0.013.md)
+[Project overview](../README.md) · [Playground](https://ivanmakhnyk.github.io/vydno-fonts/) · [OCR results](pilot-0.014.md)
 
 ## Build and test
 
@@ -54,7 +54,7 @@ Tests check character coverage, bounds, metrics, licensing, TTF and WOFF2 consis
 
 ## Coverage and weight
 
-Version 0.013 maps 798 code points to 775 encoded glyphs. The font has 798 glyphs including 21 discretionary ligatures, one timer colon alternate, and the missing-glyph placeholder. Several code points share a glyph. Spaces have nonzero advances and no visible outline. The Ukrainian, English, and Polish sets contain 66, 52, and 64 precomposed letters, respectively, with 136 distinct letters across the sets.
+Version 0.014 maps 798 code points to 775 encoded glyphs. The font has 798 glyphs including 21 discretionary ligatures, one timer colon alternate, and the missing-glyph placeholder. Several code points share a glyph. Spaces have nonzero advances and no visible outline. The Ukrainian, English, and Polish sets contain 66, 52, and 64 precomposed letters, respectively, with 136 distinct letters across the sets.
 
 The build applies minimum sidebearings to uppercase and lowercase letters after assembling accents. Review the final metrics in the generated inventory when changing outlines. Pair adjustments in the OpenType `kern` feature are separate from the individual advances. Check the effect with kerning enabled and disabled.
 
@@ -88,6 +88,7 @@ Check the [live playground](https://ivanmakhnyk.github.io/vydno-fonts/) after th
 | 0.011 · complete | Extended Latin, grid cells, icons, formulas, and optional code ligatures | Check stroke weights, joins, substitutions, and presets |
 | 0.012 · complete | Optional timer spacing, capital Ї and lowercase l | [Paired OCR measurements](ocr-0.012.md) |
 | 0.013 · complete | Letter spacing, pair kerning, digits and diacritics | [Geometry and recognition results](pilot-0.013.md) |
+| 0.014 · draft | Word spacing and [kerning classes](../src/kerning.py) | [Spacing study and held-out game lines](pilot-0.014.md) |
 | Ukrainian UI | Review spacing and punctuation in context | Check buttons, settings, and notifications for font fallback |
 | Latin | Review Polish accents and mixed-script identifiers | Test words and codes separately and group errors by character pair |
 | Game HUD | Weight, background, video compression, and size | Measure human response time and errors separately from OCR and vision model accuracy |

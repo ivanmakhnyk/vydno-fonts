@@ -17,6 +17,7 @@ from skimage.metrics import hausdorff_distance, structural_similarity
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 from charset import GROUPS, REPERTOIRE
+from kerning import RULES
 
 FONTS = [ROOT / "outputs/VydnoPilot-Regular.ttf", ROOT / "outputs/reference/roboto/regular.ttf"]
 WATCH = ("0OoОо", "1IlіІi", "5S", "8BВ", "6G", "2Z", "ГҐ", "гґ", "ІЇ", "ії", "ий", "ИЙ",
@@ -113,6 +114,12 @@ def row_gap(left, right, threshold):
 
 def spacing_pairs(chars):
     pairs = set(JOINS) | set(EXTRA)
+    pairs.update("Ту Уд РА Гр Т. Г. To Tó Тї Гї Tï Tö Tō Гï Гö Гō Уі Уї".split())
+    bases = {c: ud.normalize("NFD", c)[0] for c in chars if len(c) == 1}
+    for left, right, _ in RULES:
+        first = [c for c, base in bases.items() if base in left]
+        second = [c for c, base in bases.items() if base in right]
+        pairs.update(a+b for a in first for b in second)
     for group in ("English", "Ukrainian", "Polish", "Digits"):
         letters = set(GROUPS[group]) & chars
         pairs.update(a+b for a, b in product(letters, repeat=2))

@@ -174,6 +174,7 @@ def report(cases, engines, folder, out):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--game-lines", action="store_true", help="Use only the Ukrainian game holdout")
     parser.add_argument("--engines", nargs="+", choices=(*ENGINES, "windows", "js"), default=ENGINES)
     parser.add_argument("--fonts", nargs="+", type=Path, default=sorted((ROOT / "outputs").glob("Vydno*.ttf")))
     parser.add_argument("--effects", nargs="+", choices=(*EFFECTS, "all"), default=["clean"])
@@ -186,6 +187,10 @@ def main():
     for option, value in asdict(Settings()).items():
         parser.add_argument("--" + option, type=type(value), default=value)
     args = parser.parse_args()
+    if args.game_lines:
+        SAMPLES.clear()
+        SAMPLES["ukr"] = Path(__file__).with_name("game-lines.txt").read_text(encoding="utf-8").splitlines()
+        args.groups = ["ukr"]
     if not all(1 <= px <= 256 for px in args.sizes):
         parser.error("Sizes must be 1–256 px")
     try:
