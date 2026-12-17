@@ -21,7 +21,7 @@ The default run checks all Vydno TTFs in outputs. A single engine can run indepe
 ```powershell
 work/ocr/Scripts/python.exe bench/local_ocr.py
 work/ocr/Scripts/python.exe bench/local_ocr.py --engines paddle --effects clean small blur --out work/paddle
-work/ocr/Scripts/python.exe bench/local_ocr.py --fonts outputs/VydnoPilot-Regular.ttf outputs/reference/roboto/regular.ttf "$env:WINDIR/Fonts/segoeui.ttf" --out work/three-fonts
+work/ocr/Scripts/python.exe bench/local_ocr.py --fonts outputs/VydnoPilot-Regular.ttf outputs/reference/roboto/regular.ttf --out work/two-fonts
 ```
 
 Engine keys are `paddle`, `easy` and `tesseract`. Each runs in a separate process. The default output directory is `work/local-ocr/`. The report includes blank responses as errors.
@@ -33,7 +33,7 @@ The corpus contains 10 Ukrainian strings and six each of English words, ambiguou
 
 ## Vydno Pilot 0.012 baseline
 
-[All 1,008 readings](local-ocr-0.012/readings.csv) · [Summary including Roboto and Segoe UI](local-ocr-0.012/summary.csv)
+[All 672 readings](local-ocr-0.012/readings.csv) · [Summary including Roboto](local-ocr-0.012/summary.csv)
 
 Each cell counts exact strings for Vydno on clean images. Each of the 28 strings appears at four sizes.
 
@@ -47,7 +47,7 @@ PaddleOCR and EasyOCR retained Ґ or ґ in all 12 applicable Pilot readings. Tes
 
 ### Reduced and blurred images
 
-[Repeat run on Pilot only](local-ocr-0.012/effects.csv). Run `work/ocr/Scripts/python.exe bench/local_ocr.py --fonts outputs/VydnoPilot-Regular.ttf --effects clean small blur`. Each column contains 112 readings. All 336 clean predictions matched the three-font run exactly.
+[Repeat run on Pilot only](local-ocr-0.012/effects.csv). Run `work/ocr/Scripts/python.exe bench/local_ocr.py --fonts outputs/VydnoPilot-Regular.ttf --effects clean small blur`. Each column contains 112 readings. All 336 clean predictions matched the two-font run exactly.
 
 | Engine | Clean | Reduced | Blurred |
 | --- | ---: | ---: | ---: |
