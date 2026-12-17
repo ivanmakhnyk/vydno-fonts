@@ -105,7 +105,7 @@ function applyFace(row) {
   updateStatus(row);
   if (!row.faces.has(key)) {
     const family = "Sample" + row.index + "_" + row.faces.size;
-    const resource = new FontFace(family, 'url("' + key + (font.vydno ? "?v=14" : "") + '")', {
+    const resource = new FontFace(family, 'url("' + key + (font.vydno ? "?v=15" : "") + '")', {
       weight: face.variable ? "400 700" : (bold && !row.synthetic ? "700" : "400"),
       style: italic && !row.synthetic ? "italic" : "normal"
     });
@@ -225,6 +225,7 @@ function updateStyle() {
   byId("em").value = em + " em";
   board.style.setProperty("--size", px + "px");
   board.style.setProperty("--spacing", em + "em");
+  board.dataset.profile = byId("profile").value;
   board.classList.toggle("ligatures", byId("ligatures").checked);
   board.classList.toggle("timer-spacing", byId("timerSpacing").checked);
   board.classList.toggle("guides", byId("guides").checked);
@@ -255,6 +256,7 @@ function reset() {
   byId("tracking").value = 0;
   byId("ligatures").checked = false;
   byId("timerSpacing").checked = false;
+  byId("profile").value = "";
   byId("guides").checked = false;
   rows.forEach(row => row.toggle.checked = true);
   setTheme("white");
@@ -277,7 +279,15 @@ for (const button of byId("themes").children) {
   button.onclick = () => setTheme(button.dataset.tone);
 }
 sample.oninput = updateText;
-for (const id of ["size", "tracking", "guides", "ligatures", "timerSpacing"]) byId(id).oninput = updateStyle;
+for (const id of ["size", "tracking", "guides", "ligatures"]) byId(id).oninput = updateStyle;
+byId("timerSpacing").oninput = () => {
+  byId("profile").value = "";
+  updateStyle();
+};
+byId("profile").oninput = () => {
+  byId("timerSpacing").checked = false;
+  updateStyle();
+};
 byId("reset").onclick = reset;
 reset();
 const initial = new URLSearchParams(location.search).get("text");

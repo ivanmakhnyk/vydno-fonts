@@ -30,7 +30,7 @@ from kerning import kerning
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "outputs"
 FAMILY = "Vydno Pilot"
-VERSION = "0.014"
+VERSION = "0.015"
 
 # Sidebearings in font units. The long feet of j and л need extra room.
 MIN_BEARING = 44
@@ -161,8 +161,22 @@ def build():
                 sCapHeight=CAP, fsSelection=0x40, fsType=0)
     fb.setupPost()
     font = fb.font
+    def group(chars):
+        return " ".join(sorted({cmap[ord(c)] for c in chars}))
+
     addOpenTypeFeaturesFromString(font, f"""
         feature kern {{ {kerning(cmap)} }} kern;
+        feature ss02 {{
+            pos [{group("023456789BCDGOPQRSUo")}] -20;
+            pos {cmap[ord("g")]} {cmap[ord("5")]} 24;
+        }} ss02;
+        feature ss03 {{
+            pos [{group("0123456789")}] 80;
+            pos {cmap[58]} <80 0 160 0>;
+        }} ss03;
+        feature ss04 {{
+            pos [{group(" " + chr(160))}] 40;
+        }} ss04;
         feature dlig {{ {" ".join(rules)} }} dlig;
         feature ss01 {{
             featureNames {{ name "Timer spacing"; }};

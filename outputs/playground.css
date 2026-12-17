@@ -1,4 +1,4 @@
-@font-face{font-family:Vydno;src:url(VydnoPilot-Regular.woff2?v=14)}
+@font-face{font-family:Vydno;src:url(VydnoPilot-Regular.woff2?v=15)}
 @font-face{font-family:Inter;src:url(reference/inter/regular.ttf);font-weight:100 900}
 :root{--accent:#2949e9;--ink:#131722;--muted:#565d6c;--rule:#d8dbe2;--paper:#f6f7fa}
 *{box-sizing:border-box}
@@ -56,6 +56,10 @@ article+article{border-top:1px solid color-mix(in srgb,var(--fg) 16%,transparent
 .preview{font-size:var(--size);letter-spacing:var(--spacing);font-weight:400;line-height:1.35;white-space:pre;width:max-content;min-width:100%;font-kerning:normal;font-optical-sizing:none}
 .ligatures .preview{font-variant-ligatures:discretionary-ligatures}
 .timer-spacing .preview.vydno{font-feature-settings:"ss01" 1}
+[data-profile="ss02"] .preview.vydno{font-feature-settings:"ss02" 1}
+[data-profile="ss03"] .preview.vydno{font-feature-settings:"ss03" 1}
+[data-profile="ss04"] .preview.vydno{font-feature-settings:"ss04" 1}
+#profile{font:inherit;color:inherit;background:transparent;border:1px solid currentColor;border-radius:6px;padding:4px}
 .preview,#large,.tile{font-variant-emoji:text}
 .guides .preview:before{content:"";display:inline-block;width:100%;margin-right:-100%;border-top:1px dashed currentColor;opacity:.38;vertical-align:baseline}
 .note{font-size:13px;padding:14px 0}

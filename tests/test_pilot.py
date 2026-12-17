@@ -14,6 +14,14 @@ REQUIRED = " +-./0123456789:BHIOPVacdilnoxyІВНОРЧадикносухії"
 
 
 class PilotChecks(unittest.TestCase):
+    @unittest.skipUnless(features.check("raqm"), "Requires RAQM")
+    def test_optional_profiles(self):
+        face = ImageFont.truetype(str(TTF), 1000)
+        for sample, tag, change in [("B88B", "ss02", -80), ("1Il", "ss02", 0),
+                                    ("12:56", "ss03", 480), ("А Б", "ss04", 40),
+                                    ("А\u00a0Б", "ss04", 40), ("А\u202fБ", "ss04", 0)]:
+            self.assertEqual(face.getlength(sample, features=[tag]) - face.getlength(sample), change)
+
     def test_spaces(self):
         for path in (TTF, WOFF):
             with TTFont(path) as font:
