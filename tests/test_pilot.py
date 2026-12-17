@@ -17,9 +17,17 @@ class PilotChecks(unittest.TestCase):
     @unittest.skipUnless(features.check("raqm"), "Requires RAQM")
     def test_optional_profiles(self):
         face = ImageFont.truetype(str(TTF), 1000)
+        self.assertEqual(face.getlength("0", features=["ss02"]), 594)
+        self.assertEqual(face.getlength("0"), 614)
+        regular = face.getmask("0", mode="L")
+        code = face.getmask("0", mode="L", features=["ss02"])
+        self.assertLess(code.getbbox()[2]-code.getbbox()[0], regular.getbbox()[2]-regular.getbbox()[0])
+        self.assertEqual(code.getbbox(), face.getmask("0", mode="L", features=["ss04"]).getbbox())
+        self.assertEqual(face.getlength("0", features=["ss04"]), 614)
+        self.assertEqual(regular.getbbox(), face.getmask("0", mode="L", features=["ss03"]).getbbox())
         for sample, tag, change in [("B88B", "ss02", -80), ("1Il", "ss02", 0),
-                                    ("12:56", "ss03", 480), ("А Б", "ss04", 40),
-                                    ("А\u00a0Б", "ss04", 40), ("А\u202fБ", "ss04", 0)]:
+                                    ("12:56", "ss03", 480), ("А Б", "ss04", 160),
+                                    ("А\u00a0Б", "ss04", 160), ("А\u202fБ", "ss04", 0)]:
             self.assertEqual(face.getlength(sample, features=[tag]) - face.getlength(sample), change)
 
     def test_spaces(self):

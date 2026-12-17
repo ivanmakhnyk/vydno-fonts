@@ -40,13 +40,13 @@ def distance(a, b):
 
 
 def render(folder, fonts, effects, settings=Settings(), sizes=(12, 16, 20, 28), groups=None, quick=False,
-           profiles=False):
+           profiles=False, corpus=None):
     cases = []
     for path in fonts:
         for px in sizes:
             video = []
             font = ImageFont.truetype(str(path), px)
-            for group, samples in SAMPLES.items():
+            for group, samples in (SAMPLES if corpus is None else corpus).items():
                 if groups and group not in groups:
                     continue
                 for text in samples[:1] if quick else samples:
