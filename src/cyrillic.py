@@ -49,9 +49,5 @@ for letter, base, cx in zip("ĆŃÓŚŹćńóśź", "CNOSZcnosz", [357,367,370,3
 for letter, base in (("Ż","Z"), ("ż","z")):
     w, contour = shape(base)
     add(letter,w,join(contour,oval(w//2,833 if base.isupper() else 692,61,61)))
-for letter, base, x in (("Ą","A",615), ("ą","a",450), ("Ę","E",520), ("ę","e",386)):
-    w, contour = shape(base)
-    hook = "M-33 10 Q-160 -52 -160 -127 Q-160 -224 -47 -224 Q1 -224 49 -198 L30 -133 Q-48 -167 -54 -125 Q-60 -70 49 8Z"
-    add(letter, w, join(contour,shift(hook,x)))
 add("Ł", 590, join(shift(path("L"),32),"M15 265 V370 L405 555 V450Z"))
 add("ł", shape("l")[0] + 55, join(shift(path("l"),42),"M12 254 V352 L341 523 V425Z"))

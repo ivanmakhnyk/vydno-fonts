@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vydno · OCR samples</title>
+<style>
+*{box-sizing:border-box}body{max-width:1180px;margin:auto;padding:3vw;background:#f6f7fa;color:#161a29;font:16px/1.5 sans-serif}
+h1{letter-spacing:-.04em;margin:0}p{color:#4a5269}label{display:inline-grid;margin:0 16px 16px 0;font-size:14px}
+select{max-width:90vw;background:white;color:inherit;padding:9px;border:1px solid #cdd1dc;border-radius:6px;font:inherit}
+section{overflow:auto}table{border-collapse:collapse;min-width:100%;text-align:left;background:white}
+td,th{padding:10px 16px;border:1px solid #d6dae3}thead{background:#233ea9;color:white}tbody th{text-transform:capitalize}
+td{text-align:center;background:#e6e9f1}img{display:block;margin:auto;image-rendering:pixelated}
+</style>
+<h1>Vydno · OCR samples</h1>
+<p>Each row shows the input to recognition. Zoom changes the preview only.</p>
+<label>Sample<select id="sample"></select></label>
+<label>Font size<select id="size"></select></label>
+<label>Zoom<select id="zoom"><option value="1">1×</option><option value="2">2×</option><option value="4">4×</option></select></label>
+<section><table id="grid"></table></section>
+<script>
+const rows = @ROWS@;
+const byId = id => document.getElementById(id);
+const unique = i => [...new Set(rows.map(r => r[i]))];
+const fonts = unique(1);
+for (const text of unique(5)) byId('sample').add(new Option(text,text));
+for (const size of unique(3)) byId('size').add(new Option(size+' px',size));
+function show(){
+  const grid=byId('grid');
+  grid.replaceChildren();
+  const head=grid.createTHead().insertRow();
+  for (const name of ['Condition',...fonts]) head.appendChild(document.createElement('th')).textContent=name;
+  const body=grid.createTBody();
+  const selected=rows.filter(r=>r[5]===byId('sample').value && String(r[3])===byId('size').value);
+  for (const effect of unique(4)){
+    const row=body.insertRow();
+    row.appendChild(document.createElement('th')).textContent=effect;
+    for(const font of fonts){
+      const [key]=selected.find(r=>r[1]===font && r[4]===effect);
+      const img=new Image();
+      img.onload=()=>img.width=img.naturalWidth*Number(byId('zoom').value);
+      img.alt=font+' '+effect;
+      img.src=key+'.png';
+      row.insertCell().append(img);
+    }
+  }
+}
+document.onchange=show;
+show();
+</script></html>

@@ -8,6 +8,7 @@ import json
 import random
 import subprocess
 import sys
+from scoring import accepted
 
 texts = {
     "ukr": ["Їжак і ґедзь", "Єдність України", "Київ і Львів", "Ще одна спроба", "Зберегти зміни", "Ігровий рахунок"],
@@ -98,6 +99,7 @@ if __name__ == "__main__":
     filename = "pairs" if "--pairs" in sys.argv else test.__name__
     with (work / (filename + ".csv")).open("w",encoding="utf8",newline="") as f:
         writer = csv.writer(f)
-        writer.writerow("group font px effect expected read exact".split())
+        writer.writerow("group font px effect expected read exact accepted".split())
         for key, case in cases.items():
-            writer.writerow([*case, reads[key], int(case[-1] == reads[key])])
+            writer.writerow([*case, reads[key], int(case[-1] == reads[key]),
+                             accepted(case[0], case[-1], reads[key])])

@@ -5,7 +5,7 @@ from pathlib import Path
 import unittest
 
 from fontTools.ttLib import TTFont
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageDraw, ImageFont, features
 
 OUT = Path(__file__).resolve().parents[1] / "outputs"
 TTF = OUT / "VydnoPilot-Regular.ttf"
@@ -110,6 +110,27 @@ class PilotChecks(unittest.TestCase):
                 masks = [font.getmask(c, mode="L") for c in group]
                 self.assertTrue(all(m.getbbox() for m in masks))
                 self.assertEqual(len({(m.size, bytes(m)) for m in masks}), len(group))
+
+    def test_letter_margins_and_kerning_table(self):
+        for path in (TTF, WOFF):
+            with TTFont(path) as font:
+                tags = {r.FeatureTag for r in font["GPOS"].table.FeatureList.FeatureRecord}
+                self.assertIn("kern", tags)
+                cmap = font.getBestCmap()
+                for ch in "AĄАVWTТУуyтfлjŁł":
+                    name = cmap[ord(ch)]
+                    width, left = font["hmtx"][name]
+                    self.assertGreaterEqual(left, 44, ch)
+                    self.assertGreaterEqual(width - font["glyf"][name].xMax, 44, ch)
+
+    @unittest.skipUnless(features.check("raqm"), "Requires RAQM")
+    def test_pair_adjustments_preserve_timer_widths(self):
+        face = ImageFont.truetype(str(TTF), 100)
+        for pair in ("AV", "VA", "TA", "ТА", "То", "АУ"):
+            self.assertLess(face.getlength(pair), face.getlength(pair, features=["-kern"]), pair)
+        self.assertGreater(face.getlength("2/"), face.getlength("2/", features=["-kern"]))
+        for text in ("AA", "АА", "VV", "ТТ", "55:38", "0123456789"):
+            self.assertEqual(face.getlength(text), face.getlength(text, features=["-kern"]), text)
 
     def test_yi_dots(self):
         with TTFont(TTF) as font:

@@ -1,0 +1,2017 @@
+engine,font,group,px,effect,expected,read,exact,edits,accepted,adjusted_edits
+paddle,0.012,ukr,12,clean,Їжак і ґедзь,Їжак і ґедзь,1,0,1,0
+paddle,0.012,ukr,12,small,Їжак і ґедзь,Їжак і ґедзь,1,0,1,0
+paddle,0.012,ukr,12,blur,Їжак і ґедзь,Їжак і ґедзь,1,0,1,0
+paddle,0.012,ukr,12,clean,Єдність України,Єдність України,1,0,1,0
+paddle,0.012,ukr,12,small,Єдність України,Єдність України,1,0,1,0
+paddle,0.012,ukr,12,blur,Єдність України,Єдність України,1,0,1,0
+paddle,0.012,ukr,12,clean,Київ і Львів,Ки їв і Львів,0,1,0,1
+paddle,0.012,ukr,12,small,Київ і Львів,Киів і Львів,0,1,0,1
+paddle,0.012,ukr,12,blur,Київ і Львів,Київ і Львів,1,0,1,0
+paddle,0.012,ukr,12,clean,Ще одна спроба,Ще одна спроба,1,0,1,0
+paddle,0.012,ukr,12,small,Ще одна спроба,Ще одна спроба,1,0,1,0
+paddle,0.012,ukr,12,blur,Ще одна спроба,Ще одна спроба,1,0,1,0
+paddle,0.012,ukr,12,clean,Зберегти зміни,Зберег ти зміни,0,1,0,1
+paddle,0.012,ukr,12,small,Зберегти зміни,Зберегти зміни,1,0,1,0
+paddle,0.012,ukr,12,blur,Зберегти зміни,Зберегти зміни,1,0,1,0
+paddle,0.012,ukr,12,clean,Ігровий рахунок,Ігровий рахунок,1,0,1,0
+paddle,0.012,ukr,12,small,Ігровий рахунок,1гровий рахунок,0,1,0,1
+paddle,0.012,ukr,12,blur,Ігровий рахунок,Ігровий рахунок,1,0,1,0
+paddle,0.012,ukr,12,clean,Ґанок,Ґанок,1,0,1,0
+paddle,0.012,ukr,12,small,Ґанок,Ґанок,1,0,1,0
+paddle,0.012,ukr,12,blur,Ґанок,Ґанок,1,0,1,0
+paddle,0.012,ukr,12,clean,Ганок,Ганок,1,0,1,0
+paddle,0.012,ukr,12,small,Ганок,Ганок,1,0,1,0
+paddle,0.012,ukr,12,blur,Ганок,Ганок,1,0,1,0
+paddle,0.012,ukr,12,clean,ґрати,ґрати,1,0,1,0
+paddle,0.012,ukr,12,small,ґрати,грати,0,1,1,0
+paddle,0.012,ukr,12,blur,ґрати,грати,0,1,1,0
+paddle,0.012,ukr,12,clean,грати,гпати,0,1,0,1
+paddle,0.012,ukr,12,small,грати,грати,1,0,1,0
+paddle,0.012,ukr,12,blur,грати,гпати,0,1,0,1
+paddle,0.012,eng,12,clean,Little,Little,1,0,1,0
+paddle,0.012,eng,12,small,Little,Little,1,0,1,0
+paddle,0.012,eng,12,blur,Little,Little,1,0,1,0
+paddle,0.012,eng,12,clean,Library,Library,1,0,1,0
+paddle,0.012,eng,12,small,Library,Library,1,0,1,0
+paddle,0.012,eng,12,blur,Library,Library,1,0,1,0
+paddle,0.012,eng,12,clean,Clock,Clock,1,0,1,0
+paddle,0.012,eng,12,small,Clock,Clock,1,0,1,0
+paddle,0.012,eng,12,blur,Clock,Clock,1,0,1,0
+paddle,0.012,eng,12,clean,Full,Full,1,0,1,0
+paddle,0.012,eng,12,small,Full,Full,1,0,1,0
+paddle,0.012,eng,12,blur,Full,Full,1,0,1,0
+paddle,0.012,eng,12,clean,Classic,Classic,1,0,1,0
+paddle,0.012,eng,12,small,Classic,Classic,1,0,1,0
+paddle,0.012,eng,12,blur,Classic,Classic,1,0,1,0
+paddle,0.012,eng,12,clean,Clear,Clear,1,0,1,0
+paddle,0.012,eng,12,small,Clear,Clear,1,0,1,0
+paddle,0.012,eng,12,blur,Clear,Clear,1,0,1,0
+paddle,0.012,codes,12,clean,0Oo,000,0,2,0,2
+paddle,0.012,codes,12,small,0Oo,000,0,2,0,2
+paddle,0.012,codes,12,blur,0Oo,000,0,2,0,2
+paddle,0.012,codes,12,clean,1Il,1Il,1,0,1,0
+paddle,0.012,codes,12,small,1Il,1Il,1,0,1,0
+paddle,0.012,codes,12,blur,1Il,1Il,1,0,1,0
+paddle,0.012,codes,12,clean,B88B,B88B,1,0,1,0
+paddle,0.012,codes,12,small,B88B,B888,0,1,0,1
+paddle,0.012,codes,12,blur,B88B,B88B,1,0,1,0
+paddle,0.012,codes,12,clean,S55S,S55S,1,0,1,0
+paddle,0.012,codes,12,small,S55S,s55s,0,2,0,2
+paddle,0.012,codes,12,blur,S55S,S55S,1,0,1,0
+paddle,0.012,codes,12,clean,01O8B5S,0108B5S,0,1,0,1
+paddle,0.012,codes,12,small,01O8B5S,010885S,0,2,0,2
+paddle,0.012,codes,12,blur,01O8B5S,0108B5S,0,1,0,1
+paddle,0.012,codes,12,clean,lI11,lI11,1,0,1,0
+paddle,0.012,codes,12,small,lI11,II11,0,1,0,1
+paddle,0.012,codes,12,blur,lI11,lI11,1,0,1,0
+paddle,0.012,timer,12,clean,00:17,00:17,1,0,1,0
+paddle,0.012,timer,12,small,00:17,00:17,1,0,1,0
+paddle,0.012,timer,12,blur,00:17,00:17,1,0,1,0
+paddle,0.012,timer,12,clean,12:56,12:56,1,0,1,0
+paddle,0.012,timer,12,small,12:56,12:56,1,0,1,0
+paddle,0.012,timer,12,blur,12:56,12:56,1,0,1,0
+paddle,0.012,timer,12,clean,59:06,59:06,1,0,1,0
+paddle,0.012,timer,12,small,59:06,59:06,1,0,1,0
+paddle,0.012,timer,12,blur,59:06,59:06,1,0,1,0
+paddle,0.012,timer,12,clean,34:40,34:40,1,0,1,0
+paddle,0.012,timer,12,small,34:40,34:40,1,0,1,0
+paddle,0.012,timer,12,blur,34:40,34:40,1,0,1,0
+paddle,0.012,timer,12,clean,38:12,38:12,1,0,1,0
+paddle,0.012,timer,12,small,38:12,38:12,1,0,1,0
+paddle,0.012,timer,12,blur,38:12,38:12,1,0,1,0
+paddle,0.012,timer,12,clean,53:19,53:19,1,0,1,0
+paddle,0.012,timer,12,small,53:19,53:19,1,0,1,0
+paddle,0.012,timer,12,blur,53:19,53:19,1,0,1,0
+paddle,0.012,ukr,16,clean,Їжак і ґедзь,Їжак і ґедзь,1,0,1,0
+paddle,0.012,ukr,16,small,Їжак і ґедзь,Їжак і ґедзь,1,0,1,0
+paddle,0.012,ukr,16,blur,Їжак і ґедзь,Їжак і ґедзь,1,0,1,0
+paddle,0.012,ukr,16,clean,Єдність України,Єдність України,1,0,1,0
+paddle,0.012,ukr,16,small,Єдність України,Єдність України,1,0,1,0
+paddle,0.012,ukr,16,blur,Єдність України,Єдність України,1,0,1,0
+paddle,0.012,ukr,16,clean,Київ і Львів,Ки їв і Львів,0,1,0,1
+paddle,0.012,ukr,16,small,Київ і Львів,Київ і Львів,1,0,1,0
+paddle,0.012,ukr,16,blur,Київ і Львів,Ки їв і Львів,0,1,0,1
+paddle,0.012,ukr,16,clean,Ще одна спроба,Ще одна спроба,1,0,1,0
+paddle,0.012,ukr,16,small,Ще одна спроба,Ще одна спроба,1,0,1,0
+paddle,0.012,ukr,16,blur,Ще одна спроба,Ще одна спроба,1,0,1,0
+paddle,0.012,ukr,16,clean,Зберегти зміни,Зберегти зміни,1,0,1,0
+paddle,0.012,ukr,16,small,Зберегти зміни,Зберегти зміни,1,0,1,0
+paddle,0.012,ukr,16,blur,Зберегти зміни,Зберегти зміни,1,0,1,0
+paddle,0.012,ukr,16,clean,Ігровий рахунок,Ігровий рахунок,1,0,1,0
+paddle,0.012,ukr,16,small,Ігровий рахунок,Їгровий рахунок,0,1,0,1
+paddle,0.012,ukr,16,blur,Ігровий рахунок,Ігровий рахунок,1,0,1,0
+paddle,0.012,ukr,16,clean,Ґанок,Ґанок,1,0,1,0
+paddle,0.012,ukr,16,small,Ґанок,Ґанок,1,0,1,0
+paddle,0.012,ukr,16,blur,Ґанок,Ґанок,1,0,1,0
+paddle,0.012,ukr,16,clean,Ганок,Ганок,1,0,1,0
+paddle,0.012,ukr,16,small,Ганок,Ганок,1,0,1,0
+paddle,0.012,ukr,16,blur,Ганок,Ганок,1,0,1,0
+paddle,0.012,ukr,16,clean,ґрати,ґрати,1,0,1,0
+paddle,0.012,ukr,16,small,ґрати,ґрати,1,0,1,0
+paddle,0.012,ukr,16,blur,ґрати,ґпати,0,1,0,1
+paddle,0.012,ukr,16,clean,грати,гпати,0,1,0,1
+paddle,0.012,ukr,16,small,грати,грати,1,0,1,0
+paddle,0.012,ukr,16,blur,грати,рпати,0,2,0,2
+paddle,0.012,eng,16,clean,Little,Little,1,0,1,0
+paddle,0.012,eng,16,small,Little,Little,1,0,1,0
+paddle,0.012,eng,16,blur,Little,Little,1,0,1,0
+paddle,0.012,eng,16,clean,Library,Library,1,0,1,0
+paddle,0.012,eng,16,small,Library,Library,1,0,1,0
+paddle,0.012,eng,16,blur,Library,Library,1,0,1,0
+paddle,0.012,eng,16,clean,Clock,Clock,1,0,1,0
+paddle,0.012,eng,16,small,Clock,Clock,1,0,1,0
+paddle,0.012,eng,16,blur,Clock,Clock,1,0,1,0
+paddle,0.012,eng,16,clean,Full,Full,1,0,1,0
+paddle,0.012,eng,16,small,Full,Full,1,0,1,0
+paddle,0.012,eng,16,blur,Full,Full,1,0,1,0
+paddle,0.012,eng,16,clean,Classic,Classic,1,0,1,0
+paddle,0.012,eng,16,small,Classic,Classic,1,0,1,0
+paddle,0.012,eng,16,blur,Classic,Classic,1,0,1,0
+paddle,0.012,eng,16,clean,Clear,Clear,1,0,1,0
+paddle,0.012,eng,16,small,Clear,Clear,1,0,1,0
+paddle,0.012,eng,16,blur,Clear,Clear,1,0,1,0
+paddle,0.012,codes,16,clean,0Oo,000,0,2,0,2
+paddle,0.012,codes,16,small,0Oo,000,0,2,0,2
+paddle,0.012,codes,16,blur,0Oo,000,0,2,0,2
+paddle,0.012,codes,16,clean,1Il,1Il,1,0,1,0
+paddle,0.012,codes,16,small,1Il,1Il,1,0,1,0
+paddle,0.012,codes,16,blur,1Il,1Il,1,0,1,0
+paddle,0.012,codes,16,clean,B88B,B88B,1,0,1,0
+paddle,0.012,codes,16,small,B88B,B88B,1,0,1,0
+paddle,0.012,codes,16,blur,B88B,B88B,1,0,1,0
+paddle,0.012,codes,16,clean,S55S,S55S,1,0,1,0
+paddle,0.012,codes,16,small,S55S,S55S,1,0,1,0
+paddle,0.012,codes,16,blur,S55S,S55S,1,0,1,0
+paddle,0.012,codes,16,clean,01O8B5S,0108B5S,0,1,0,1
+paddle,0.012,codes,16,small,01O8B5S,0108B5S,0,1,0,1
+paddle,0.012,codes,16,blur,01O8B5S,0108B5S,0,1,0,1
+paddle,0.012,codes,16,clean,lI11,lI11,1,0,1,0
+paddle,0.012,codes,16,small,lI11,lI11,1,0,1,0
+paddle,0.012,codes,16,blur,lI11,lI11,1,0,1,0
+paddle,0.012,timer,16,clean,00:17,00:17,1,0,1,0
+paddle,0.012,timer,16,small,00:17,00:17,1,0,1,0
+paddle,0.012,timer,16,blur,00:17,00:17,1,0,1,0
+paddle,0.012,timer,16,clean,12:56,12:56,1,0,1,0
+paddle,0.012,timer,16,small,12:56,12:56,1,0,1,0
+paddle,0.012,timer,16,blur,12:56,12:56,1,0,1,0
+paddle,0.012,timer,16,clean,59:06,59:06,1,0,1,0
+paddle,0.012,timer,16,small,59:06,59:06,1,0,1,0
+paddle,0.012,timer,16,blur,59:06,59:06,1,0,1,0
+paddle,0.012,timer,16,clean,34:40,34:40,1,0,1,0
+paddle,0.012,timer,16,small,34:40,34:40,1,0,1,0
+paddle,0.012,timer,16,blur,34:40,34:40,1,0,1,0
+paddle,0.012,timer,16,clean,38:12,38:12,1,0,1,0
+paddle,0.012,timer,16,small,38:12,38:12,1,0,1,0
+paddle,0.012,timer,16,blur,38:12,38:12,1,0,1,0
+paddle,0.012,timer,16,clean,53:19,53:19,1,0,1,0
+paddle,0.012,timer,16,small,53:19,53:19,1,0,1,0
+paddle,0.012,timer,16,blur,53:19,53:19,1,0,1,0
+paddle,0.012,ukr,20,clean,Їжак і ґедзь,Їжак і ґедзь,1,0,1,0
+paddle,0.012,ukr,20,small,Їжак і ґедзь,Їжак і ґедзь,1,0,1,0
+paddle,0.012,ukr,20,blur,Їжак і ґедзь,Їжак і ґедзь,1,0,1,0
+paddle,0.012,ukr,20,clean,Єдність України,Єдність України,1,0,1,0
+paddle,0.012,ukr,20,small,Єдність України,Єдність України,1,0,1,0
+paddle,0.012,ukr,20,blur,Єдність України,Єдність України,1,0,1,0
+paddle,0.012,ukr,20,clean,Київ і Львів,Київ і Львів,1,0,1,0
+paddle,0.012,ukr,20,small,Київ і Львів,Київ і Львів,1,0,1,0
+paddle,0.012,ukr,20,blur,Київ і Львів,Київ і Львів,1,0,1,0
+paddle,0.012,ukr,20,clean,Ще одна спроба,Ще одна спроба,1,0,1,0
+paddle,0.012,ukr,20,small,Ще одна спроба,Ще одна спроба,1,0,1,0
+paddle,0.012,ukr,20,blur,Ще одна спроба,Ще одна спроба,1,0,1,0
+paddle,0.012,ukr,20,clean,Зберегти зміни,Зберегти зміни,1,0,1,0
+paddle,0.012,ukr,20,small,Зберегти зміни,Зберегти зміни,1,0,1,0
+paddle,0.012,ukr,20,blur,Зберегти зміни,Зберегти зміни,1,0,1,0
+paddle,0.012,ukr,20,clean,Ігровий рахунок,Ігровий рахунок,1,0,1,0
+paddle,0.012,ukr,20,small,Ігровий рахунок,Їгровий рахунок,0,1,0,1
+paddle,0.012,ukr,20,blur,Ігровий рахунок,Ігровий рахунок,1,0,1,0
+paddle,0.012,ukr,20,clean,Ґанок,Ґанок,1,0,1,0
+paddle,0.012,ukr,20,small,Ґанок,Ґанок,1,0,1,0
+paddle,0.012,ukr,20,blur,Ґанок,Ґанок,1,0,1,0
+paddle,0.012,ukr,20,clean,Ганок,Ганок,1,0,1,0
+paddle,0.012,ukr,20,small,Ганок,Ганок,1,0,1,0
+paddle,0.012,ukr,20,blur,Ганок,Ганок,1,0,1,0
+paddle,0.012,ukr,20,clean,ґрати,ґпати,0,1,0,1
+paddle,0.012,ukr,20,small,ґрати,ґрати,1,0,1,0
+paddle,0.012,ukr,20,blur,ґрати,ґпати,0,1,0,1
+paddle,0.012,ukr,20,clean,грати,гпати,0,1,0,1
+paddle,0.012,ukr,20,small,грати,грати,1,0,1,0
+paddle,0.012,ukr,20,blur,грати,рпати,0,2,0,2
+paddle,0.012,eng,20,clean,Little,Little,1,0,1,0
+paddle,0.012,eng,20,small,Little,Little,1,0,1,0
+paddle,0.012,eng,20,blur,Little,Little,1,0,1,0
+paddle,0.012,eng,20,clean,Library,Library,1,0,1,0
+paddle,0.012,eng,20,small,Library,Library,1,0,1,0
+paddle,0.012,eng,20,blur,Library,Library,1,0,1,0
+paddle,0.012,eng,20,clean,Clock,Clock,1,0,1,0
+paddle,0.012,eng,20,small,Clock,Clock,1,0,1,0
+paddle,0.012,eng,20,blur,Clock,Clock,1,0,1,0
+paddle,0.012,eng,20,clean,Full,Full,1,0,1,0
+paddle,0.012,eng,20,small,Full,Full,1,0,1,0
+paddle,0.012,eng,20,blur,Full,Full,1,0,1,0
+paddle,0.012,eng,20,clean,Classic,Classic,1,0,1,0
+paddle,0.012,eng,20,small,Classic,Classic,1,0,1,0
+paddle,0.012,eng,20,blur,Classic,Classic,1,0,1,0
+paddle,0.012,eng,20,clean,Clear,Clear,1,0,1,0
+paddle,0.012,eng,20,small,Clear,Clear,1,0,1,0
+paddle,0.012,eng,20,blur,Clear,Clear,1,0,1,0
+paddle,0.012,codes,20,clean,0Oo,00o,0,1,0,1
+paddle,0.012,codes,20,small,0Oo,000,0,2,0,2
+paddle,0.012,codes,20,blur,0Oo,000,0,2,0,2
+paddle,0.012,codes,20,clean,1Il,1Il,1,0,1,0
+paddle,0.012,codes,20,small,1Il,1Il,1,0,1,0
+paddle,0.012,codes,20,blur,1Il,1Il,1,0,1,0
+paddle,0.012,codes,20,clean,B88B,B88B,1,0,1,0
+paddle,0.012,codes,20,small,B88B,B88B,1,0,1,0
+paddle,0.012,codes,20,blur,B88B,B88B,1,0,1,0
+paddle,0.012,codes,20,clean,S55S,S55S,1,0,1,0
+paddle,0.012,codes,20,small,S55S,S55S,1,0,1,0
+paddle,0.012,codes,20,blur,S55S,S55S,1,0,1,0
+paddle,0.012,codes,20,clean,01O8B5S,0108B5S,0,1,0,1
+paddle,0.012,codes,20,small,01O8B5S,0108B5S,0,1,0,1
+paddle,0.012,codes,20,blur,01O8B5S,0108B5S,0,1,0,1
+paddle,0.012,codes,20,clean,lI11,lI11,1,0,1,0
+paddle,0.012,codes,20,small,lI11,lI11,1,0,1,0
+paddle,0.012,codes,20,blur,lI11,lI11,1,0,1,0
+paddle,0.012,timer,20,clean,00:17,00:17,1,0,1,0
+paddle,0.012,timer,20,small,00:17,00:17,1,0,1,0
+paddle,0.012,timer,20,blur,00:17,00:17,1,0,1,0
+paddle,0.012,timer,20,clean,12:56,12:56,1,0,1,0
+paddle,0.012,timer,20,small,12:56,12:56,1,0,1,0
+paddle,0.012,timer,20,blur,12:56,12:56,1,0,1,0
+paddle,0.012,timer,20,clean,59:06,59:06,1,0,1,0
+paddle,0.012,timer,20,small,59:06,59:06,1,0,1,0
+paddle,0.012,timer,20,blur,59:06,59:06,1,0,1,0
+paddle,0.012,timer,20,clean,34:40,34:40,1,0,1,0
+paddle,0.012,timer,20,small,34:40,34:40,1,0,1,0
+paddle,0.012,timer,20,blur,34:40,34:40,1,0,1,0
+paddle,0.012,timer,20,clean,38:12,38:12,1,0,1,0
+paddle,0.012,timer,20,small,38:12,38:12,1,0,1,0
+paddle,0.012,timer,20,blur,38:12,38:12,1,0,1,0
+paddle,0.012,timer,20,clean,53:19,53:19,1,0,1,0
+paddle,0.012,timer,20,small,53:19,53:19,1,0,1,0
+paddle,0.012,timer,20,blur,53:19,53:19,1,0,1,0
+paddle,0.012,ukr,28,clean,Їжак і ґедзь,Їжак і ґедзь,1,0,1,0
+paddle,0.012,ukr,28,small,Їжак і ґедзь,Їжак і ґедзь,1,0,1,0
+paddle,0.012,ukr,28,blur,Їжак і ґедзь,Їжак і ґедзь,1,0,1,0
+paddle,0.012,ukr,28,clean,Єдність України,Єдність України,1,0,1,0
+paddle,0.012,ukr,28,small,Єдність України,Єдність України,1,0,1,0
+paddle,0.012,ukr,28,blur,Єдність України,Єдність України,1,0,1,0
+paddle,0.012,ukr,28,clean,Київ і Львів,Київ і Львів,1,0,1,0
+paddle,0.012,ukr,28,small,Київ і Львів,Київ і Львів,1,0,1,0
+paddle,0.012,ukr,28,blur,Київ і Львів,Київ і Львів,1,0,1,0
+paddle,0.012,ukr,28,clean,Ще одна спроба,Ще одна спроба,1,0,1,0
+paddle,0.012,ukr,28,small,Ще одна спроба,Ще одна спроба,1,0,1,0
+paddle,0.012,ukr,28,blur,Ще одна спроба,Ще одна спроба,1,0,1,0
+paddle,0.012,ukr,28,clean,Зберегти зміни,Зберегти зміни,1,0,1,0
+paddle,0.012,ukr,28,small,Зберегти зміни,Зберегти зміни,1,0,1,0
+paddle,0.012,ukr,28,blur,Зберегти зміни,Зберегти зміни,1,0,1,0
+paddle,0.012,ukr,28,clean,Ігровий рахунок,Ігровий рахунок,1,0,1,0
+paddle,0.012,ukr,28,small,Ігровий рахунок,Ігровий рахунок,1,0,1,0
+paddle,0.012,ukr,28,blur,Ігровий рахунок,Ігровий рахунок,1,0,1,0
+paddle,0.012,ukr,28,clean,Ґанок,Ґанок,1,0,1,0
+paddle,0.012,ukr,28,small,Ґанок,Ґанок,1,0,1,0
+paddle,0.012,ukr,28,blur,Ґанок,Ґанок,1,0,1,0
+paddle,0.012,ukr,28,clean,Ганок,Ганок,1,0,1,0
+paddle,0.012,ukr,28,small,Ганок,Ганок,1,0,1,0
+paddle,0.012,ukr,28,blur,Ганок,Ганок,1,0,1,0
+paddle,0.012,ukr,28,clean,ґрати,ґпати,0,1,0,1
+paddle,0.012,ukr,28,small,ґрати,ґрати,1,0,1,0
+paddle,0.012,ukr,28,blur,ґрати,ґпати,0,1,0,1
+paddle,0.012,ukr,28,clean,грати,рпати,0,2,0,2
+paddle,0.012,ukr,28,small,грати,грати,1,0,1,0
+paddle,0.012,ukr,28,blur,грати,рпати,0,2,0,2
+paddle,0.012,eng,28,clean,Little,Little,1,0,1,0
+paddle,0.012,eng,28,small,Little,Little,1,0,1,0
+paddle,0.012,eng,28,blur,Little,Little,1,0,1,0
+paddle,0.012,eng,28,clean,Library,Library,1,0,1,0
+paddle,0.012,eng,28,small,Library,Library,1,0,1,0
+paddle,0.012,eng,28,blur,Library,Library,1,0,1,0
+paddle,0.012,eng,28,clean,Clock,Clock,1,0,1,0
+paddle,0.012,eng,28,small,Clock,Clock,1,0,1,0
+paddle,0.012,eng,28,blur,Clock,Clock,1,0,1,0
+paddle,0.012,eng,28,clean,Full,Full,1,0,1,0
+paddle,0.012,eng,28,small,Full,Full,1,0,1,0
+paddle,0.012,eng,28,blur,Full,Full,1,0,1,0
+paddle,0.012,eng,28,clean,Classic,Classic,1,0,1,0
+paddle,0.012,eng,28,small,Classic,Classic,1,0,1,0
+paddle,0.012,eng,28,blur,Classic,Classic,1,0,1,0
+paddle,0.012,eng,28,clean,Clear,Clear,1,0,1,0
+paddle,0.012,eng,28,small,Clear,Clear,1,0,1,0
+paddle,0.012,eng,28,blur,Clear,Clear,1,0,1,0
+paddle,0.012,codes,28,clean,0Oo,000,0,2,0,2
+paddle,0.012,codes,28,small,0Oo,000,0,2,0,2
+paddle,0.012,codes,28,blur,0Oo,000,0,2,0,2
+paddle,0.012,codes,28,clean,1Il,1Il,1,0,1,0
+paddle,0.012,codes,28,small,1Il,1Il,1,0,1,0
+paddle,0.012,codes,28,blur,1Il,1Il,1,0,1,0
+paddle,0.012,codes,28,clean,B88B,B88B,1,0,1,0
+paddle,0.012,codes,28,small,B88B,B88B,1,0,1,0
+paddle,0.012,codes,28,blur,B88B,B88B,1,0,1,0
+paddle,0.012,codes,28,clean,S55S,S55S,1,0,1,0
+paddle,0.012,codes,28,small,S55S,S55S,1,0,1,0
+paddle,0.012,codes,28,blur,S55S,S55S,1,0,1,0
+paddle,0.012,codes,28,clean,01O8B5S,0108B5S,0,1,0,1
+paddle,0.012,codes,28,small,01O8B5S,0108B5S,0,1,0,1
+paddle,0.012,codes,28,blur,01O8B5S,0108B5S,0,1,0,1
+paddle,0.012,codes,28,clean,lI11,lI11,1,0,1,0
+paddle,0.012,codes,28,small,lI11,lI11,1,0,1,0
+paddle,0.012,codes,28,blur,lI11,lI11,1,0,1,0
+paddle,0.012,timer,28,clean,00:17,00:17,1,0,1,0
+paddle,0.012,timer,28,small,00:17,00:17,1,0,1,0
+paddle,0.012,timer,28,blur,00:17,00:17,1,0,1,0
+paddle,0.012,timer,28,clean,12:56,12:56,1,0,1,0
+paddle,0.012,timer,28,small,12:56,12:56,1,0,1,0
+paddle,0.012,timer,28,blur,12:56,12:56,1,0,1,0
+paddle,0.012,timer,28,clean,59:06,59:06,1,0,1,0
+paddle,0.012,timer,28,small,59:06,59:06,1,0,1,0
+paddle,0.012,timer,28,blur,59:06,59:06,1,0,1,0
+paddle,0.012,timer,28,clean,34:40,34:40,1,0,1,0
+paddle,0.012,timer,28,small,34:40,34:40,1,0,1,0
+paddle,0.012,timer,28,blur,34:40,34:40,1,0,1,0
+paddle,0.012,timer,28,clean,38:12,38:12,1,0,1,0
+paddle,0.012,timer,28,small,38:12,38:12,1,0,1,0
+paddle,0.012,timer,28,blur,38:12,38:12,1,0,1,0
+paddle,0.012,timer,28,clean,53:19,53:19,1,0,1,0
+paddle,0.012,timer,28,small,53:19,53:19,1,0,1,0
+paddle,0.012,timer,28,blur,53:19,53:19,1,0,1,0
+easy,0.012,ukr,12,clean,Їжак і ґедзь,іжак і ґедзь,0,1,0,1
+easy,0.012,ukr,12,small,Їжак і ґедзь,Іжак і Гедзь,0,2,0,2
+easy,0.012,ukr,12,blur,Їжак і ґедзь,Іжак 1 гедзь,0,3,0,2
+easy,0.012,ukr,12,clean,Єдність України,Єдніст Украіни,0,2,0,2
+easy,0.012,ukr,12,small,Єдність України,Єднієть Укрліня,0,4,0,4
+easy,0.012,ukr,12,blur,Єдність України,Єдніст Украіни,0,2,0,2
+easy,0.012,ukr,12,clean,Київ і Львів,Киів і Львів,0,1,0,1
+easy,0.012,ukr,12,small,Київ і Львів,Киіа і Львів,0,2,0,2
+easy,0.012,ukr,12,blur,Київ і Львів,Киів і Львів,0,1,0,1
+easy,0.012,ukr,12,clean,Ще одна спроба,Ще одна спроба,1,0,1,0
+easy,0.012,ukr,12,small,Ще одна спроба,Ще аДна @ра&ч,0,7,0,7
+easy,0.012,ukr,12,blur,Ще одна спроба,Ще одна спроба,1,0,1,0
+easy,0.012,ukr,12,clean,Зберегти зміни,Зберегти зміни,1,0,1,0
+easy,0.012,ukr,12,small,Зберегти зміни,ЗБерсгіи тмін м,0,6,0,6
+easy,0.012,ukr,12,blur,Зберегти зміни,Зберегти зміни,1,0,1,0
+easy,0.012,ukr,12,clean,Ігровий рахунок,Ігровий рахунок,1,0,1,0
+easy,0.012,ukr,12,small,Ігровий рахунок,Ігалий ряхуна,0,6,0,6
+easy,0.012,ukr,12,blur,Ігровий рахунок,Ігровий рахунон,0,1,0,1
+easy,0.012,ukr,12,clean,Ґанок,Ґанок,1,0,1,0
+easy,0.012,ukr,12,small,Ґанок,Ґлс,0,4,0,4
+easy,0.012,ukr,12,blur,Ґанок,Ґанон,0,1,0,1
+easy,0.012,ukr,12,clean,Ганок,Ганок,1,0,1,0
+easy,0.012,ukr,12,small,Ганок,Ганон,0,1,0,1
+easy,0.012,ukr,12,blur,Ганок,Ганон,0,1,0,1
+easy,0.012,ukr,12,clean,ґрати,ґрати,1,0,1,0
+easy,0.012,ukr,12,small,ґрати,грам,0,3,0,2
+easy,0.012,ukr,12,blur,ґрати,грат,0,2,0,1
+easy,0.012,ukr,12,clean,грати,грати,1,0,1,0
+easy,0.012,ukr,12,small,грати,грати,1,0,1,0
+easy,0.012,ukr,12,blur,грати,грат,0,1,0,1
+easy,0.012,eng,12,clean,Little,Little,1,0,1,0
+easy,0.012,eng,12,small,Little,Little,1,0,1,0
+easy,0.012,eng,12,blur,Little,Little,1,0,1,0
+easy,0.012,eng,12,clean,Library,Library,1,0,1,0
+easy,0.012,eng,12,small,Library,Library,1,0,1,0
+easy,0.012,eng,12,blur,Library,Library,1,0,1,0
+easy,0.012,eng,12,clean,Clock,Clock,1,0,1,0
+easy,0.012,eng,12,small,Clock,Clodk,0,1,0,1
+easy,0.012,eng,12,blur,Clock,clock,0,1,0,1
+easy,0.012,eng,12,clean,Full,Full,1,0,1,0
+easy,0.012,eng,12,small,Full,Full,1,0,1,0
+easy,0.012,eng,12,blur,Full,Full,1,0,1,0
+easy,0.012,eng,12,clean,Classic,Classic,1,0,1,0
+easy,0.012,eng,12,small,Classic,Clasac,0,2,0,2
+easy,0.012,eng,12,blur,Classic,Classic,1,0,1,0
+easy,0.012,eng,12,clean,Clear,Clear,1,0,1,0
+easy,0.012,eng,12,small,Clear,Clear,1,0,1,0
+easy,0.012,eng,12,blur,Clear,clear,0,1,0,1
+easy,0.012,codes,12,clean,0Oo,00o,0,1,0,1
+easy,0.012,codes,12,small,0Oo,DOo,0,1,0,1
+easy,0.012,codes,12,blur,0Oo,00o,0,1,0,1
+easy,0.012,codes,12,clean,1Il,1IL,0,1,0,1
+easy,0.012,codes,12,small,1Il,HIL,0,2,0,2
+easy,0.012,codes,12,blur,1Il,IIL,0,2,0,2
+easy,0.012,codes,12,clean,B88B,B88B,1,0,1,0
+easy,0.012,codes,12,small,B88B,8838,0,3,0,3
+easy,0.012,codes,12,blur,B88B,BeeB,0,2,0,2
+easy,0.012,codes,12,clean,S55S,S55S,1,0,1,0
+easy,0.012,codes,12,small,S55S,5555,0,2,0,2
+easy,0.012,codes,12,blur,S55S,5555,0,2,0,2
+easy,0.012,codes,12,clean,01O8B5S,01O8B5S,1,0,1,0
+easy,0.012,codes,12,small,01O8B5S,0108855,0,3,0,3
+easy,0.012,codes,12,blur,01O8B5S,0108855,0,3,0,3
+easy,0.012,codes,12,clean,lI11,[I11,0,1,0,1
+easy,0.012,codes,12,small,lI11,411,0,2,0,2
+easy,0.012,codes,12,blur,lI11,MII,0,3,0,3
+easy,0.012,timer,12,clean,00:17,00.17,0,1,0,1
+easy,0.012,timer,12,small,00:17,00;1 7,0,2,0,2
+easy,0.012,timer,12,blur,00:17,00 17,0,1,0,1
+easy,0.012,timer,12,clean,12:56,12.56,0,1,0,1
+easy,0.012,timer,12,small,12:56,"17,56",0,2,0,2
+easy,0.012,timer,12,blur,12:56,12 56,0,1,0,1
+easy,0.012,timer,12,clean,59:06,59.06,0,1,0,1
+easy,0.012,timer,12,small,59:06,"39,06",0,2,0,2
+easy,0.012,timer,12,blur,59:06,"""59 06",0,2,0,2
+easy,0.012,timer,12,clean,34:40,34.40,0,1,0,1
+easy,0.012,timer,12,small,34:40,"36,40",0,2,0,2
+easy,0.012,timer,12,blur,34:40,3440,0,1,0,1
+easy,0.012,timer,12,clean,38:12,38.12,0,1,0,1
+easy,0.012,timer,12,small,38:12,38 17,0,2,0,2
+easy,0.012,timer,12,blur,38:12,38 12,0,1,0,1
+easy,0.012,timer,12,clean,53:19,53.19,0,1,0,1
+easy,0.012,timer,12,small,53:19,9419,0,3,0,3
+easy,0.012,timer,12,blur,53:19,53.19,0,1,0,1
+easy,0.012,ukr,16,clean,Їжак і ґедзь,іжак і ґедзь,0,1,0,1
+easy,0.012,ukr,16,small,Їжак і ґедзь,Іжак і ґедзь,0,1,0,1
+easy,0.012,ukr,16,blur,Їжак і ґедзь,Іжак 1 ґедзь,0,2,0,2
+easy,0.012,ukr,16,clean,Єдність України,Єдніст Украіни,0,2,0,2
+easy,0.012,ukr,16,small,Єдність України,ЄднІсть Украінм,0,3,0,3
+easy,0.012,ukr,16,blur,Єдність України,Єдніст Украіни,0,2,0,2
+easy,0.012,ukr,16,clean,Київ і Львів,Киів і Львів,0,1,0,1
+easy,0.012,ukr,16,small,Київ і Львів,Килв | ЛьвІв,0,3,0,3
+easy,0.012,ukr,16,blur,Київ і Львів,Киів і Львів,0,1,0,1
+easy,0.012,ukr,16,clean,Ще одна спроба,Ще одна спроба,1,0,1,0
+easy,0.012,ukr,16,small,Ще одна спроба,Ще одна спроба,1,0,1,0
+easy,0.012,ukr,16,blur,Ще одна спроба,Ще одна спроба,1,0,1,0
+easy,0.012,ukr,16,clean,Зберегти зміни,Зберегти зміни,1,0,1,0
+easy,0.012,ukr,16,small,Зберегти зміни,Зберегти зміни,1,0,1,0
+easy,0.012,ukr,16,blur,Зберегти зміни,Зберегти зміни,1,0,1,0
+easy,0.012,ukr,16,clean,Ігровий рахунок,Ігровий рахунок,1,0,1,0
+easy,0.012,ukr,16,small,Ігровий рахунок,Ігровий рахунок,1,0,1,0
+easy,0.012,ukr,16,blur,Ігровий рахунок,Ігровий рахунок,1,0,1,0
+easy,0.012,ukr,16,clean,Ґанок,Ґанок,1,0,1,0
+easy,0.012,ukr,16,small,Ґанок,Ґанок,1,0,1,0
+easy,0.012,ukr,16,blur,Ґанок,Ґанок,1,0,1,0
+easy,0.012,ukr,16,clean,Ганок,Ганок,1,0,1,0
+easy,0.012,ukr,16,small,Ганок,Ганак,0,1,0,1
+easy,0.012,ukr,16,blur,Ганок,Ганок,1,0,1,0
+easy,0.012,ukr,16,clean,ґрати,ґрати,1,0,1,0
+easy,0.012,ukr,16,small,ґрати,ґратм,0,1,0,1
+easy,0.012,ukr,16,blur,ґрати,гратм,0,2,0,1
+easy,0.012,ukr,16,clean,грати,грати,1,0,1,0
+easy,0.012,ukr,16,small,грати,трати,0,1,0,1
+easy,0.012,ukr,16,blur,грати,грат,0,1,0,1
+easy,0.012,eng,16,clean,Little,Little,1,0,1,0
+easy,0.012,eng,16,small,Little,Little,1,0,1,0
+easy,0.012,eng,16,blur,Little,Little,1,0,1,0
+easy,0.012,eng,16,clean,Library,Library,1,0,1,0
+easy,0.012,eng,16,small,Library,Library,1,0,1,0
+easy,0.012,eng,16,blur,Library,Library,1,0,1,0
+easy,0.012,eng,16,clean,Clock,Clock,1,0,1,0
+easy,0.012,eng,16,small,Clock,Clock,1,0,1,0
+easy,0.012,eng,16,blur,Clock,Clock,1,0,1,0
+easy,0.012,eng,16,clean,Full,Full,1,0,1,0
+easy,0.012,eng,16,small,Full,Full,1,0,1,0
+easy,0.012,eng,16,blur,Full,Full,1,0,1,0
+easy,0.012,eng,16,clean,Classic,Classic,1,0,1,0
+easy,0.012,eng,16,small,Classic,Classic,1,0,1,0
+easy,0.012,eng,16,blur,Classic,Classic,1,0,1,0
+easy,0.012,eng,16,clean,Clear,Clear,1,0,1,0
+easy,0.012,eng,16,small,Clear,Clear,1,0,1,0
+easy,0.012,eng,16,blur,Clear,Clear,1,0,1,0
+easy,0.012,codes,16,clean,0Oo,0Oo,1,0,1,0
+easy,0.012,codes,16,small,0Oo,00o,0,1,0,1
+easy,0.012,codes,16,blur,0Oo,0Oo,1,0,1,0
+easy,0.012,codes,16,clean,1Il,1IL,0,1,0,1
+easy,0.012,codes,16,small,1Il,1IL,0,1,0,1
+easy,0.012,codes,16,blur,1Il,1IL,0,1,0,1
+easy,0.012,codes,16,clean,B88B,B88B,1,0,1,0
+easy,0.012,codes,16,small,B88B,B88B,1,0,1,0
+easy,0.012,codes,16,blur,B88B,B888,0,1,0,1
+easy,0.012,codes,16,clean,S55S,S5sS,0,1,0,1
+easy,0.012,codes,16,small,S55S,S555,0,1,0,1
+easy,0.012,codes,16,blur,S55S,s5ss,0,3,0,3
+easy,0.012,codes,16,clean,01O8B5S,0108B5S,0,1,0,1
+easy,0.012,codes,16,small,01O8B5S,0108855,0,3,0,3
+easy,0.012,codes,16,blur,01O8B5S,010885S,0,2,0,2
+easy,0.012,codes,16,clean,lI11,UI11,0,1,0,1
+easy,0.012,codes,16,small,lI11,I11,0,1,0,1
+easy,0.012,codes,16,blur,lI11,M11,0,2,0,2
+easy,0.012,timer,16,clean,00:17,00.17,0,1,0,1
+easy,0.012,timer,16,small,00:17,00.17,0,1,0,1
+easy,0.012,timer,16,blur,00:17,00.17,0,1,0,1
+easy,0.012,timer,16,clean,12:56,12.56,0,1,0,1
+easy,0.012,timer,16,small,12:56,"12,56",0,1,0,1
+easy,0.012,timer,16,blur,12:56,12.56,0,1,0,1
+easy,0.012,timer,16,clean,59:06,59.06,0,1,0,1
+easy,0.012,timer,16,small,59:06,"59,06",0,1,0,1
+easy,0.012,timer,16,blur,59:06,59.06,0,1,0,1
+easy,0.012,timer,16,clean,34:40,34.40,0,1,0,1
+easy,0.012,timer,16,small,34:40,"34,40",0,1,0,1
+easy,0.012,timer,16,blur,34:40,34.40,0,1,0,1
+easy,0.012,timer,16,clean,38:12,38.12,0,1,0,1
+easy,0.012,timer,16,small,38:12,"38,12",0,1,0,1
+easy,0.012,timer,16,blur,38:12,38.12,0,1,0,1
+easy,0.012,timer,16,clean,53:19,53.19,0,1,0,1
+easy,0.012,timer,16,small,53:19,53.19,0,1,0,1
+easy,0.012,timer,16,blur,53:19,53.19,0,1,0,1
+easy,0.012,ukr,20,clean,Їжак і ґедзь,Іжак і ґедзь,0,1,0,1
+easy,0.012,ukr,20,small,Їжак і ґедзь,Іжак і ґедзь,0,1,0,1
+easy,0.012,ukr,20,blur,Їжак і ґедзь,Іжак і ґедзь,0,1,0,1
+easy,0.012,ukr,20,clean,Єдність України,Єдність Украіни,0,1,0,1
+easy,0.012,ukr,20,small,Єдність України,Єдність Украіни,0,1,0,1
+easy,0.012,ukr,20,blur,Єдність України,Єдність Украіни,0,1,0,1
+easy,0.012,ukr,20,clean,Київ і Львів,Киів і Львів,0,1,0,1
+easy,0.012,ukr,20,small,Київ і Львів,Киів і Львів,0,1,0,1
+easy,0.012,ukr,20,blur,Київ і Львів,Киів і Львів,0,1,0,1
+easy,0.012,ukr,20,clean,Ще одна спроба,Ще одна спроба,1,0,1,0
+easy,0.012,ukr,20,small,Ще одна спроба,Ще одна спроба,1,0,1,0
+easy,0.012,ukr,20,blur,Ще одна спроба,Ще одна спроба,1,0,1,0
+easy,0.012,ukr,20,clean,Зберегти зміни,Зберегти зміни,1,0,1,0
+easy,0.012,ukr,20,small,Зберегти зміни,Зберегти зміни,1,0,1,0
+easy,0.012,ukr,20,blur,Зберегти зміни,Зберегти зміни,1,0,1,0
+easy,0.012,ukr,20,clean,Ігровий рахунок,Ігровий рахунок,1,0,1,0
+easy,0.012,ukr,20,small,Ігровий рахунок,Ігровий рахунок,1,0,1,0
+easy,0.012,ukr,20,blur,Ігровий рахунок,Ігровий рахунок,1,0,1,0
+easy,0.012,ukr,20,clean,Ґанок,Ґанок,1,0,1,0
+easy,0.012,ukr,20,small,Ґанок,Ґанок,1,0,1,0
+easy,0.012,ukr,20,blur,Ґанок,Ґанок,1,0,1,0
+easy,0.012,ukr,20,clean,Ганок,Ганок,1,0,1,0
+easy,0.012,ukr,20,small,Ганок,Ганок,1,0,1,0
+easy,0.012,ukr,20,blur,Ганок,Ганок,1,0,1,0
+easy,0.012,ukr,20,clean,ґрати,ґрати,1,0,1,0
+easy,0.012,ukr,20,small,ґрати,ґрати,1,0,1,0
+easy,0.012,ukr,20,blur,ґрати,ґрати,1,0,1,0
+easy,0.012,ukr,20,clean,грати,грати,1,0,1,0
+easy,0.012,ukr,20,small,грати,грати,1,0,1,0
+easy,0.012,ukr,20,blur,грати,грати,1,0,1,0
+easy,0.012,eng,20,clean,Little,Little,1,0,1,0
+easy,0.012,eng,20,small,Little,Little,1,0,1,0
+easy,0.012,eng,20,blur,Little,Little,1,0,1,0
+easy,0.012,eng,20,clean,Library,Library,1,0,1,0
+easy,0.012,eng,20,small,Library,Library,1,0,1,0
+easy,0.012,eng,20,blur,Library,Library,1,0,1,0
+easy,0.012,eng,20,clean,Clock,Clock,1,0,1,0
+easy,0.012,eng,20,small,Clock,Clock,1,0,1,0
+easy,0.012,eng,20,blur,Clock,Clock,1,0,1,0
+easy,0.012,eng,20,clean,Full,Full,1,0,1,0
+easy,0.012,eng,20,small,Full,Full,1,0,1,0
+easy,0.012,eng,20,blur,Full,Full,1,0,1,0
+easy,0.012,eng,20,clean,Classic,Classic,1,0,1,0
+easy,0.012,eng,20,small,Classic,Classic,1,0,1,0
+easy,0.012,eng,20,blur,Classic,Classic,1,0,1,0
+easy,0.012,eng,20,clean,Clear,Clear,1,0,1,0
+easy,0.012,eng,20,small,Clear,Clear,1,0,1,0
+easy,0.012,eng,20,blur,Clear,Clear,1,0,1,0
+easy,0.012,codes,20,clean,0Oo,OOo,0,1,0,1
+easy,0.012,codes,20,small,0Oo,OOo,0,1,0,1
+easy,0.012,codes,20,blur,0Oo,Ooo,0,2,0,2
+easy,0.012,codes,20,clean,1Il,1IL,0,1,0,1
+easy,0.012,codes,20,small,1Il,1IL,0,1,0,1
+easy,0.012,codes,20,blur,1Il,1IL,0,1,0,1
+easy,0.012,codes,20,clean,B88B,B88B,1,0,1,0
+easy,0.012,codes,20,small,B88B,B8 8B,0,1,0,1
+easy,0.012,codes,20,blur,B88B,B88B,1,0,1,0
+easy,0.012,codes,20,clean,S55S,S55S,1,0,1,0
+easy,0.012,codes,20,small,S55S,S555,0,1,0,1
+easy,0.012,codes,20,blur,S55S,S55S,1,0,1,0
+easy,0.012,codes,20,clean,01O8B5S,0108B5S,0,1,0,1
+easy,0.012,codes,20,small,01O8B5S,0108B5S,0,1,0,1
+easy,0.012,codes,20,blur,01O8B5S,O108B5S,0,2,0,2
+easy,0.012,codes,20,clean,lI11,I11,0,1,0,1
+easy,0.012,codes,20,small,lI11,(I11,0,1,0,1
+easy,0.012,codes,20,blur,lI11,U11,0,2,0,2
+easy,0.012,timer,20,clean,00:17,00:17,1,0,1,0
+easy,0.012,timer,20,small,00:17,00:17,1,0,1,0
+easy,0.012,timer,20,blur,00:17,00.17,0,1,0,1
+easy,0.012,timer,20,clean,12:56,12.56,0,1,0,1
+easy,0.012,timer,20,small,12:56,12.56,0,1,0,1
+easy,0.012,timer,20,blur,12:56,12.56,0,1,0,1
+easy,0.012,timer,20,clean,59:06,59.06,0,1,0,1
+easy,0.012,timer,20,small,59:06,59.06,0,1,0,1
+easy,0.012,timer,20,blur,59:06,59.06,0,1,0,1
+easy,0.012,timer,20,clean,34:40,34.40,0,1,0,1
+easy,0.012,timer,20,small,34:40,34.40,0,1,0,1
+easy,0.012,timer,20,blur,34:40,34.40,0,1,0,1
+easy,0.012,timer,20,clean,38:12,38.12,0,1,0,1
+easy,0.012,timer,20,small,38:12,38.12,0,1,0,1
+easy,0.012,timer,20,blur,38:12,38.12,0,1,0,1
+easy,0.012,timer,20,clean,53:19,53.19,0,1,0,1
+easy,0.012,timer,20,small,53:19,53.19,0,1,0,1
+easy,0.012,timer,20,blur,53:19,53.19,0,1,0,1
+easy,0.012,ukr,28,clean,Їжак і ґедзь,іжак і ґедзь,0,1,0,1
+easy,0.012,ukr,28,small,Їжак і ґедзь,іжак і ґедзь,0,1,0,1
+easy,0.012,ukr,28,blur,Їжак і ґедзь,іжак і ґедзь,0,1,0,1
+easy,0.012,ukr,28,clean,Єдність України,Єдність Украіни,0,1,0,1
+easy,0.012,ukr,28,small,Єдність України,Єдність Украіни,0,1,0,1
+easy,0.012,ukr,28,blur,Єдність України,Єдність Украіни,0,1,0,1
+easy,0.012,ukr,28,clean,Київ і Львів,Киів і Львів,0,1,0,1
+easy,0.012,ukr,28,small,Київ і Львів,Киів і Львів,0,1,0,1
+easy,0.012,ukr,28,blur,Київ і Львів,Киів і Львів,0,1,0,1
+easy,0.012,ukr,28,clean,Ще одна спроба,Ще одна спроба,1,0,1,0
+easy,0.012,ukr,28,small,Ще одна спроба,Ще одна спроба,1,0,1,0
+easy,0.012,ukr,28,blur,Ще одна спроба,Ще одна спроба,1,0,1,0
+easy,0.012,ukr,28,clean,Зберегти зміни,Зберегти зміни,1,0,1,0
+easy,0.012,ukr,28,small,Зберегти зміни,Зберегти зміни,1,0,1,0
+easy,0.012,ukr,28,blur,Зберегти зміни,Зберегти зміни,1,0,1,0
+easy,0.012,ukr,28,clean,Ігровий рахунок,Ігровий рахунок,1,0,1,0
+easy,0.012,ukr,28,small,Ігровий рахунок,Ігровий рахунок,1,0,1,0
+easy,0.012,ukr,28,blur,Ігровий рахунок,Ігровий рахунок,1,0,1,0
+easy,0.012,ukr,28,clean,Ґанок,Ґанок,1,0,1,0
+easy,0.012,ukr,28,small,Ґанок,Ґанок,1,0,1,0
+easy,0.012,ukr,28,blur,Ґанок,Ґанок,1,0,1,0
+easy,0.012,ukr,28,clean,Ганок,Ганок,1,0,1,0
+easy,0.012,ukr,28,small,Ганок,Ганок,1,0,1,0
+easy,0.012,ukr,28,blur,Ганок,Ганок,1,0,1,0
+easy,0.012,ukr,28,clean,ґрати,ґрати,1,0,1,0
+easy,0.012,ukr,28,small,ґрати,ґрати,1,0,1,0
+easy,0.012,ukr,28,blur,ґрати,ґрати,1,0,1,0
+easy,0.012,ukr,28,clean,грати,грати,1,0,1,0
+easy,0.012,ukr,28,small,грати,грати,1,0,1,0
+easy,0.012,ukr,28,blur,грати,грати,1,0,1,0
+easy,0.012,eng,28,clean,Little,Little,1,0,1,0
+easy,0.012,eng,28,small,Little,Little,1,0,1,0
+easy,0.012,eng,28,blur,Little,Little,1,0,1,0
+easy,0.012,eng,28,clean,Library,Library,1,0,1,0
+easy,0.012,eng,28,small,Library,Library,1,0,1,0
+easy,0.012,eng,28,blur,Library,Library,1,0,1,0
+easy,0.012,eng,28,clean,Clock,Clock,1,0,1,0
+easy,0.012,eng,28,small,Clock,Clock,1,0,1,0
+easy,0.012,eng,28,blur,Clock,Clock,1,0,1,0
+easy,0.012,eng,28,clean,Full,Full,1,0,1,0
+easy,0.012,eng,28,small,Full,Full,1,0,1,0
+easy,0.012,eng,28,blur,Full,Full,1,0,1,0
+easy,0.012,eng,28,clean,Classic,Classic,1,0,1,0
+easy,0.012,eng,28,small,Classic,Classic,1,0,1,0
+easy,0.012,eng,28,blur,Classic,Classic,1,0,1,0
+easy,0.012,eng,28,clean,Clear,Clear,1,0,1,0
+easy,0.012,eng,28,small,Clear,Clear,1,0,1,0
+easy,0.012,eng,28,blur,Clear,Clear,1,0,1,0
+easy,0.012,codes,28,clean,0Oo,00o,0,1,0,1
+easy,0.012,codes,28,small,0Oo,00o,0,1,0,1
+easy,0.012,codes,28,blur,0Oo,0Oo,1,0,1,0
+easy,0.012,codes,28,clean,1Il,1IL,0,1,0,1
+easy,0.012,codes,28,small,1Il,1IL,0,1,0,1
+easy,0.012,codes,28,blur,1Il,1IL,0,1,0,1
+easy,0.012,codes,28,clean,B88B,B88B,1,0,1,0
+easy,0.012,codes,28,small,B88B,B88B,1,0,1,0
+easy,0.012,codes,28,blur,B88B,B88B,1,0,1,0
+easy,0.012,codes,28,clean,S55S,S55S,1,0,1,0
+easy,0.012,codes,28,small,S55S,S55S,1,0,1,0
+easy,0.012,codes,28,blur,S55S,S55S,1,0,1,0
+easy,0.012,codes,28,clean,01O8B5S,0108B5S,0,1,0,1
+easy,0.012,codes,28,small,01O8B5S,0108B5S,0,1,0,1
+easy,0.012,codes,28,blur,01O8B5S,01O8B5S,1,0,1,0
+easy,0.012,codes,28,clean,lI11,U11,0,2,0,2
+easy,0.012,codes,28,small,lI11,U11,0,2,0,2
+easy,0.012,codes,28,blur,lI11,U11,0,2,0,2
+easy,0.012,timer,28,clean,00:17,00:17,1,0,1,0
+easy,0.012,timer,28,small,00:17,00.17,0,1,0,1
+easy,0.012,timer,28,blur,00:17,00:17,1,0,1,0
+easy,0.012,timer,28,clean,12:56,12.56,0,1,0,1
+easy,0.012,timer,28,small,12:56,12.56,0,1,0,1
+easy,0.012,timer,28,blur,12:56,12.56,0,1,0,1
+easy,0.012,timer,28,clean,59:06,59:06,1,0,1,0
+easy,0.012,timer,28,small,59:06,59.06,0,1,0,1
+easy,0.012,timer,28,blur,59:06,59.06,0,1,0,1
+easy,0.012,timer,28,clean,34:40,34.40,0,1,0,1
+easy,0.012,timer,28,small,34:40,34.40,0,1,0,1
+easy,0.012,timer,28,blur,34:40,34.40,0,1,0,1
+easy,0.012,timer,28,clean,38:12,38.12,0,1,0,1
+easy,0.012,timer,28,small,38:12,38.12,0,1,0,1
+easy,0.012,timer,28,blur,38:12,38.12,0,1,0,1
+easy,0.012,timer,28,clean,53:19,53.19,0,1,0,1
+easy,0.012,timer,28,small,53:19,53.19,0,1,0,1
+easy,0.012,timer,28,blur,53:19,53.19,0,1,0,1
+tesseract,0.012,ukr,12,clean,Їжак і ґедзь,Їжак ігедзь,0,2,0,1
+tesseract,0.012,ukr,12,small,Їжак і ґедзь,Їжак ігедзь.,0,3,0,2
+tesseract,0.012,ukr,12,blur,Їжак і ґедзь,Іжак ігедь,0,4,0,3
+tesseract,0.012,ukr,12,clean,Єдність України,Єдність України,1,0,1,0
+tesseract,0.012,ukr,12,small,Єдність України,Єдність України,1,0,1,0
+tesseract,0.012,ukr,12,blur,Єдність України,"""Єдність України",0,1,0,1
+tesseract,0.012,ukr,12,clean,Київ і Львів,Київ і Львів.,0,1,0,1
+tesseract,0.012,ukr,12,small,Київ і Львів,Київі Львів.,0,2,0,2
+tesseract,0.012,ukr,12,blur,Київ і Львів,Київі Львів,0,1,0,1
+tesseract,0.012,ukr,12,clean,Ще одна спроба,Ще одна спроба,1,0,1,0
+tesseract,0.012,ukr,12,small,Ще одна спроба,Ще одна спроба,1,0,1,0
+tesseract,0.012,ukr,12,blur,Ще одна спроба,Ще одна спроба,1,0,1,0
+tesseract,0.012,ukr,12,clean,Зберегти зміни,Зберегти зміни,1,0,1,0
+tesseract,0.012,ukr,12,small,Зберегти зміни,зберегти зміни,0,1,0,1
+tesseract,0.012,ukr,12,blur,Зберегти зміни,Зберегти зміни.,0,1,0,1
+tesseract,0.012,ukr,12,clean,Ігровий рахунок,Ігровий рахунок,1,0,1,0
+tesseract,0.012,ukr,12,small,Ігровий рахунок,Ігровий рахунок.,0,1,0,1
+tesseract,0.012,ukr,12,blur,Ігровий рахунок,Ігровий рахунок,1,0,1,0
+tesseract,0.012,ukr,12,clean,Ґанок,Ганок,0,1,1,0
+tesseract,0.012,ukr,12,small,Ґанок,Ганок,0,1,1,0
+tesseract,0.012,ukr,12,blur,Ґанок,Ганок,0,1,1,0
+tesseract,0.012,ukr,12,clean,Ганок,Ганок,1,0,1,0
+tesseract,0.012,ukr,12,small,Ганок,,0,5,0,5
+tesseract,0.012,ukr,12,blur,Ганок,Ганок,1,0,1,0
+tesseract,0.012,ukr,12,clean,ґрати,грати,0,1,1,0
+tesseract,0.012,ukr,12,small,ґрати,грати.,0,2,0,1
+tesseract,0.012,ukr,12,blur,ґрати,грати,0,1,1,0
+tesseract,0.012,ukr,12,clean,грати,трати,0,1,0,1
+tesseract,0.012,ukr,12,small,грати,грати,1,0,1,0
+tesseract,0.012,ukr,12,blur,грати,грати,1,0,1,0
+tesseract,0.012,eng,12,clean,Little,Little,1,0,1,0
+tesseract,0.012,eng,12,small,Little,Little:,0,1,0,1
+tesseract,0.012,eng,12,blur,Little,Little,1,0,1,0
+tesseract,0.012,eng,12,clean,Library,Library,1,0,1,0
+tesseract,0.012,eng,12,small,Library,Library,1,0,1,0
+tesseract,0.012,eng,12,blur,Library,Library,1,0,1,0
+tesseract,0.012,eng,12,clean,Clock,Clock,1,0,1,0
+tesseract,0.012,eng,12,small,Clock,Clock,1,0,1,0
+tesseract,0.012,eng,12,blur,Clock,Clod,0,2,0,2
+tesseract,0.012,eng,12,clean,Full,Full,1,0,1,0
+tesseract,0.012,eng,12,small,Full,"Full,",0,1,0,1
+tesseract,0.012,eng,12,blur,Full,Full:,0,1,0,1
+tesseract,0.012,eng,12,clean,Classic,Classic,1,0,1,0
+tesseract,0.012,eng,12,small,Classic,Classic,1,0,1,0
+tesseract,0.012,eng,12,blur,Classic,‘Classic,0,1,0,1
+tesseract,0.012,eng,12,clean,Clear,Clear,1,0,1,0
+tesseract,0.012,eng,12,small,Clear,"Clear,",0,1,0,1
+tesseract,0.012,eng,12,blur,Clear,Clear,1,0,1,0
+tesseract,0.012,codes,12,clean,0Oo,000,0,2,0,2
+tesseract,0.012,codes,12,small,0Oo,On,0,2,0,2
+tesseract,0.012,codes,12,blur,0Oo,Oo,0,1,0,1
+tesseract,0.012,codes,12,clean,1Il,11l,0,1,0,1
+tesseract,0.012,codes,12,small,1Il,an,0,3,0,3
+tesseract,0.012,codes,12,blur,1Il,in,0,3,0,3
+tesseract,0.012,codes,12,clean,B88B,Bess,0,3,0,3
+tesseract,0.012,codes,12,small,B88B,6888,0,2,0,2
+tesseract,0.012,codes,12,blur,B88B,Bese,0,3,0,3
+tesseract,0.012,codes,12,clean,S55S,S$55S,0,1,0,1
+tesseract,0.012,codes,12,small,S55S,‘s$sss,0,6,0,6
+tesseract,0.012,codes,12,blur,S55S,‘ssss,0,5,0,5
+tesseract,0.012,codes,12,clean,01O8B5S,6108B5S,0,2,0,2
+tesseract,0.012,codes,12,small,01O8B5S,010885S,0,2,0,2
+tesseract,0.012,codes,12,blur,01O8B5S,010885S,0,2,0,2
+tesseract,0.012,codes,12,clean,lI11,ui.,0,4,0,4
+tesseract,0.012,codes,12,small,lI11,uu,0,4,0,4
+tesseract,0.012,codes,12,blur,lI11,Wu,0,4,0,4
+tesseract,0.012,timer,12,clean,00:17,00:17,1,0,1,0
+tesseract,0.012,timer,12,small,00:17,06:17,0,1,0,1
+tesseract,0.012,timer,12,blur,00:17,00:17,1,0,1,0
+tesseract,0.012,timer,12,clean,12:56,12:56,1,0,1,0
+tesseract,0.012,timer,12,small,12:56,12:56,1,0,1,0
+tesseract,0.012,timer,12,blur,12:56,12:56,1,0,1,0
+tesseract,0.012,timer,12,clean,59:06,59:06,1,0,1,0
+tesseract,0.012,timer,12,small,59:06,§9:06,0,1,0,1
+tesseract,0.012,timer,12,blur,59:06,59:06,1,0,1,0
+tesseract,0.012,timer,12,clean,34:40,34:40,1,0,1,0
+tesseract,0.012,timer,12,small,34:40,34:48,0,1,0,1
+tesseract,0.012,timer,12,blur,34:40,34:40,1,0,1,0
+tesseract,0.012,timer,12,clean,38:12,38:12,1,0,1,0
+tesseract,0.012,timer,12,small,38:12,36:12,0,1,0,1
+tesseract,0.012,timer,12,blur,38:12,3812,0,1,0,1
+tesseract,0.012,timer,12,clean,53:19,53:19,1,0,1,0
+tesseract,0.012,timer,12,small,53:19,$319,0,2,0,2
+tesseract,0.012,timer,12,blur,53:19,sa9,0,4,0,4
+tesseract,0.012,ukr,16,clean,Їжак і ґедзь,Їжак ігедзь,0,2,0,1
+tesseract,0.012,ukr,16,small,Їжак і ґедзь,Їжак і гедзь,0,1,1,0
+tesseract,0.012,ukr,16,blur,Їжак і ґедзь,Їжак ігедзь,0,2,0,1
+tesseract,0.012,ukr,16,clean,Єдність України,Єдність України,1,0,1,0
+tesseract,0.012,ukr,16,small,Єдність України,Єдність України,1,0,1,0
+tesseract,0.012,ukr,16,blur,Єдність України,Єдність України,1,0,1,0
+tesseract,0.012,ukr,16,clean,Київ і Львів,Київі Львів,0,1,0,1
+tesseract,0.012,ukr,16,small,Київ і Львів,Київі Львів,0,1,0,1
+tesseract,0.012,ukr,16,blur,Київ і Львів,Київі Львів,0,1,0,1
+tesseract,0.012,ukr,16,clean,Ще одна спроба,Ще одна спроба,1,0,1,0
+tesseract,0.012,ukr,16,small,Ще одна спроба,Ще одна спроба,1,0,1,0
+tesseract,0.012,ukr,16,blur,Ще одна спроба,Ще одна спроба,1,0,1,0
+tesseract,0.012,ukr,16,clean,Зберегти зміни,Зберегти зміни,1,0,1,0
+tesseract,0.012,ukr,16,small,Зберегти зміни,Зберегти зміни,1,0,1,0
+tesseract,0.012,ukr,16,blur,Зберегти зміни,Зберегти зміни,1,0,1,0
+tesseract,0.012,ukr,16,clean,Ігровий рахунок,Ігровий рахунок,1,0,1,0
+tesseract,0.012,ukr,16,small,Ігровий рахунок,Ігровий рахунок,1,0,1,0
+tesseract,0.012,ukr,16,blur,Ігровий рахунок,Ігровий рахунок,1,0,1,0
+tesseract,0.012,ukr,16,clean,Ґанок,Ганок,0,1,1,0
+tesseract,0.012,ukr,16,small,Ґанок,Ганок,0,1,1,0
+tesseract,0.012,ukr,16,blur,Ґанок,Ганок,0,1,1,0
+tesseract,0.012,ukr,16,clean,Ганок,Ганок,1,0,1,0
+tesseract,0.012,ukr,16,small,Ганок,Ганок,1,0,1,0
+tesseract,0.012,ukr,16,blur,Ганок,Ганок,1,0,1,0
+tesseract,0.012,ukr,16,clean,ґрати,грати,0,1,1,0
+tesseract,0.012,ukr,16,small,ґрати,грати,0,1,1,0
+tesseract,0.012,ukr,16,blur,ґрати,грати,0,1,1,0
+tesseract,0.012,ukr,16,clean,грати,грати,1,0,1,0
+tesseract,0.012,ukr,16,small,грати,грати,1,0,1,0
+tesseract,0.012,ukr,16,blur,грати,грати,1,0,1,0
+tesseract,0.012,eng,16,clean,Little,Little,1,0,1,0
+tesseract,0.012,eng,16,small,Little,Little,1,0,1,0
+tesseract,0.012,eng,16,blur,Little,Little,1,0,1,0
+tesseract,0.012,eng,16,clean,Library,Library,1,0,1,0
+tesseract,0.012,eng,16,small,Library,Library,1,0,1,0
+tesseract,0.012,eng,16,blur,Library,Library,1,0,1,0
+tesseract,0.012,eng,16,clean,Clock,Clock,1,0,1,0
+tesseract,0.012,eng,16,small,Clock,Clock,1,0,1,0
+tesseract,0.012,eng,16,blur,Clock,Clock,1,0,1,0
+tesseract,0.012,eng,16,clean,Full,Full,1,0,1,0
+tesseract,0.012,eng,16,small,Full,Full,1,0,1,0
+tesseract,0.012,eng,16,blur,Full,Full,1,0,1,0
+tesseract,0.012,eng,16,clean,Classic,Classic,1,0,1,0
+tesseract,0.012,eng,16,small,Classic,Classic,1,0,1,0
+tesseract,0.012,eng,16,blur,Classic,Classic,1,0,1,0
+tesseract,0.012,eng,16,clean,Clear,Clear,1,0,1,0
+tesseract,0.012,eng,16,small,Clear,Clear,1,0,1,0
+tesseract,0.012,eng,16,blur,Clear,Clear,1,0,1,0
+tesseract,0.012,codes,16,clean,0Oo,000,0,2,0,2
+tesseract,0.012,codes,16,small,0Oo,000,0,2,0,2
+tesseract,0.012,codes,16,blur,0Oo,000,0,2,0,2
+tesseract,0.012,codes,16,clean,1Il,1Il,1,0,1,0
+tesseract,0.012,codes,16,small,1Il,in,0,3,0,3
+tesseract,0.012,codes,16,blur,1Il,in,0,3,0,3
+tesseract,0.012,codes,16,clean,B88B,B88B,1,0,1,0
+tesseract,0.012,codes,16,small,B88B,BssB,0,2,0,2
+tesseract,0.012,codes,16,blur,B88B,BssB,0,2,0,2
+tesseract,0.012,codes,16,clean,S55S,S55S,1,0,1,0
+tesseract,0.012,codes,16,small,S55S,SS55S,0,1,0,1
+tesseract,0.012,codes,16,blur,S55S,ss55S,0,2,0,2
+tesseract,0.012,codes,16,clean,01O8B5S,0108B5S,0,1,0,1
+tesseract,0.012,codes,16,small,01O8B5S,6108B5S,0,2,0,2
+tesseract,0.012,codes,16,blur,01O8B5S,0108B5S,0,1,0,1
+tesseract,0.012,codes,16,clean,lI11,11,0,2,0,2
+tesseract,0.012,codes,16,small,lI11,11,0,2,0,2
+tesseract,0.012,codes,16,blur,lI11,11,0,2,0,2
+tesseract,0.012,timer,16,clean,00:17,00:17,1,0,1,0
+tesseract,0.012,timer,16,small,00:17,00:17,1,0,1,0
+tesseract,0.012,timer,16,blur,00:17,00:17,1,0,1,0
+tesseract,0.012,timer,16,clean,12:56,12:56,1,0,1,0
+tesseract,0.012,timer,16,small,12:56,12:56,1,0,1,0
+tesseract,0.012,timer,16,blur,12:56,12:56,1,0,1,0
+tesseract,0.012,timer,16,clean,59:06,59:06,1,0,1,0
+tesseract,0.012,timer,16,small,59:06,59:06,1,0,1,0
+tesseract,0.012,timer,16,blur,59:06,59:06,1,0,1,0
+tesseract,0.012,timer,16,clean,34:40,34:40,1,0,1,0
+tesseract,0.012,timer,16,small,34:40,34:40,1,0,1,0
+tesseract,0.012,timer,16,blur,34:40,34:40,1,0,1,0
+tesseract,0.012,timer,16,clean,38:12,38:12,1,0,1,0
+tesseract,0.012,timer,16,small,38:12,38:12,1,0,1,0
+tesseract,0.012,timer,16,blur,38:12,38:12,1,0,1,0
+tesseract,0.012,timer,16,clean,53:19,53:19,1,0,1,0
+tesseract,0.012,timer,16,small,53:19,53:19,1,0,1,0
+tesseract,0.012,timer,16,blur,53:19,53:19,1,0,1,0
+tesseract,0.012,ukr,20,clean,Їжак і ґедзь,Їжак і гедзь,0,1,1,0
+tesseract,0.012,ukr,20,small,Їжак і ґедзь,Їжак і гедзь,0,1,1,0
+tesseract,0.012,ukr,20,blur,Їжак і ґедзь,Їжак і гедзь,0,1,1,0
+tesseract,0.012,ukr,20,clean,Єдність України,Єдність України,1,0,1,0
+tesseract,0.012,ukr,20,small,Єдність України,Єдність України,1,0,1,0
+tesseract,0.012,ukr,20,blur,Єдність України,Єдність України,1,0,1,0
+tesseract,0.012,ukr,20,clean,Київ і Львів,Київ і Львів,1,0,1,0
+tesseract,0.012,ukr,20,small,Київ і Львів,Київі Львів,0,1,0,1
+tesseract,0.012,ukr,20,blur,Київ і Львів,Київ і Львів,1,0,1,0
+tesseract,0.012,ukr,20,clean,Ще одна спроба,Ще одна спроба,1,0,1,0
+tesseract,0.012,ukr,20,small,Ще одна спроба,Ще одна спроба,1,0,1,0
+tesseract,0.012,ukr,20,blur,Ще одна спроба,Ще одна спроба,1,0,1,0
+tesseract,0.012,ukr,20,clean,Зберегти зміни,Зберегти зміни,1,0,1,0
+tesseract,0.012,ukr,20,small,Зберегти зміни,Зберегти зміни,1,0,1,0
+tesseract,0.012,ukr,20,blur,Зберегти зміни,Зберегти зміни,1,0,1,0
+tesseract,0.012,ukr,20,clean,Ігровий рахунок,Ігровий рахунок,1,0,1,0
+tesseract,0.012,ukr,20,small,Ігровий рахунок,Ігровий рахунок,1,0,1,0
+tesseract,0.012,ukr,20,blur,Ігровий рахунок,Ігровий рахунок,1,0,1,0
+tesseract,0.012,ukr,20,clean,Ґанок,Ганок,0,1,1,0
+tesseract,0.012,ukr,20,small,Ґанок,Ганок,0,1,1,0
+tesseract,0.012,ukr,20,blur,Ґанок,Ганок,0,1,1,0
+tesseract,0.012,ukr,20,clean,Ганок,Ганок,1,0,1,0
+tesseract,0.012,ukr,20,small,Ганок,Ганок,1,0,1,0
+tesseract,0.012,ukr,20,blur,Ганок,Ганок,1,0,1,0
+tesseract,0.012,ukr,20,clean,ґрати,грати,0,1,1,0
+tesseract,0.012,ukr,20,small,ґрати,грати,0,1,1,0
+tesseract,0.012,ukr,20,blur,ґрати,грати,0,1,1,0
+tesseract,0.012,ukr,20,clean,грати,грати,1,0,1,0
+tesseract,0.012,ukr,20,small,грати,грати,1,0,1,0
+tesseract,0.012,ukr,20,blur,грати,грати,1,0,1,0
+tesseract,0.012,eng,20,clean,Little,Little,1,0,1,0
+tesseract,0.012,eng,20,small,Little,Little,1,0,1,0
+tesseract,0.012,eng,20,blur,Little,Little,1,0,1,0
+tesseract,0.012,eng,20,clean,Library,Library,1,0,1,0
+tesseract,0.012,eng,20,small,Library,Library,1,0,1,0
+tesseract,0.012,eng,20,blur,Library,Library,1,0,1,0
+tesseract,0.012,eng,20,clean,Clock,Clock,1,0,1,0
+tesseract,0.012,eng,20,small,Clock,Clock,1,0,1,0
+tesseract,0.012,eng,20,blur,Clock,Clock,1,0,1,0
+tesseract,0.012,eng,20,clean,Full,Full,1,0,1,0
+tesseract,0.012,eng,20,small,Full,Full,1,0,1,0
+tesseract,0.012,eng,20,blur,Full,Full,1,0,1,0
+tesseract,0.012,eng,20,clean,Classic,Classic,1,0,1,0
+tesseract,0.012,eng,20,small,Classic,Classic,1,0,1,0
+tesseract,0.012,eng,20,blur,Classic,Classic,1,0,1,0
+tesseract,0.012,eng,20,clean,Clear,Clear,1,0,1,0
+tesseract,0.012,eng,20,small,Clear,Clear,1,0,1,0
+tesseract,0.012,eng,20,blur,Clear,Clear,1,0,1,0
+tesseract,0.012,codes,20,clean,0Oo,000,0,2,0,2
+tesseract,0.012,codes,20,small,0Oo,000,0,2,0,2
+tesseract,0.012,codes,20,blur,0Oo,000,0,2,0,2
+tesseract,0.012,codes,20,clean,1Il,LIL,0,2,0,2
+tesseract,0.012,codes,20,small,1Il,iit,0,3,0,3
+tesseract,0.012,codes,20,blur,1Il,1Il,1,0,1,0
+tesseract,0.012,codes,20,clean,B88B,B88B,1,0,1,0
+tesseract,0.012,codes,20,small,B88B,B88B,1,0,1,0
+tesseract,0.012,codes,20,blur,B88B,B88B,1,0,1,0
+tesseract,0.012,codes,20,clean,S55S,S55S,1,0,1,0
+tesseract,0.012,codes,20,small,S55S,S55S,1,0,1,0
+tesseract,0.012,codes,20,blur,S55S,S55S,1,0,1,0
+tesseract,0.012,codes,20,clean,01O8B5S,0108B5S,0,1,0,1
+tesseract,0.012,codes,20,small,01O8B5S,0108B5S,0,1,0,1
+tesseract,0.012,codes,20,blur,01O8B5S,0108B5S,0,1,0,1
+tesseract,0.012,codes,20,clean,lI11,11,0,2,0,2
+tesseract,0.012,codes,20,small,lI11,Ui.,0,4,0,4
+tesseract,0.012,codes,20,blur,lI11,ui1,0,3,0,3
+tesseract,0.012,timer,20,clean,00:17,00:17,1,0,1,0
+tesseract,0.012,timer,20,small,00:17,00:17,1,0,1,0
+tesseract,0.012,timer,20,blur,00:17,00:17,1,0,1,0
+tesseract,0.012,timer,20,clean,12:56,12:56,1,0,1,0
+tesseract,0.012,timer,20,small,12:56,12:56,1,0,1,0
+tesseract,0.012,timer,20,blur,12:56,12:56,1,0,1,0
+tesseract,0.012,timer,20,clean,59:06,59:06,1,0,1,0
+tesseract,0.012,timer,20,small,59:06,59:06,1,0,1,0
+tesseract,0.012,timer,20,blur,59:06,59:06,1,0,1,0
+tesseract,0.012,timer,20,clean,34:40,34:40,1,0,1,0
+tesseract,0.012,timer,20,small,34:40,34:40,1,0,1,0
+tesseract,0.012,timer,20,blur,34:40,34:40,1,0,1,0
+tesseract,0.012,timer,20,clean,38:12,38:12,1,0,1,0
+tesseract,0.012,timer,20,small,38:12,38:12,1,0,1,0
+tesseract,0.012,timer,20,blur,38:12,38:12,1,0,1,0
+tesseract,0.012,timer,20,clean,53:19,53:19,1,0,1,0
+tesseract,0.012,timer,20,small,53:19,53:19,1,0,1,0
+tesseract,0.012,timer,20,blur,53:19,53:19,1,0,1,0
+tesseract,0.012,ukr,28,clean,Їжак і ґедзь,Їжак і гедзь,0,1,1,0
+tesseract,0.012,ukr,28,small,Їжак і ґедзь,Їжак і гедзь,0,1,1,0
+tesseract,0.012,ukr,28,blur,Їжак і ґедзь,Їжак і гедзь,0,1,1,0
+tesseract,0.012,ukr,28,clean,Єдність України,Єдність України,1,0,1,0
+tesseract,0.012,ukr,28,small,Єдність України,Єдність України,1,0,1,0
+tesseract,0.012,ukr,28,blur,Єдність України,Єдність України,1,0,1,0
+tesseract,0.012,ukr,28,clean,Київ і Львів,Київ і Львів,1,0,1,0
+tesseract,0.012,ukr,28,small,Київ і Львів,Київ і Львів,1,0,1,0
+tesseract,0.012,ukr,28,blur,Київ і Львів,Київ і Львів,1,0,1,0
+tesseract,0.012,ukr,28,clean,Ще одна спроба,Ще одна спроба,1,0,1,0
+tesseract,0.012,ukr,28,small,Ще одна спроба,Ще одна спроба,1,0,1,0
+tesseract,0.012,ukr,28,blur,Ще одна спроба,Ще одна спроба,1,0,1,0
+tesseract,0.012,ukr,28,clean,Зберегти зміни,Зберегти зміни,1,0,1,0
+tesseract,0.012,ukr,28,small,Зберегти зміни,Зберегти зміни,1,0,1,0
+tesseract,0.012,ukr,28,blur,Зберегти зміни,Зберегти зміни,1,0,1,0
+tesseract,0.012,ukr,28,clean,Ігровий рахунок,Ігровий рахунок,1,0,1,0
+tesseract,0.012,ukr,28,small,Ігровий рахунок,Ігровий рахунок,1,0,1,0
+tesseract,0.012,ukr,28,blur,Ігровий рахунок,Ігровий рахунок,1,0,1,0
+tesseract,0.012,ukr,28,clean,Ґанок,Ганок,0,1,1,0
+tesseract,0.012,ukr,28,small,Ґанок,Ганок,0,1,1,0
+tesseract,0.012,ukr,28,blur,Ґанок,Ганок,0,1,1,0
+tesseract,0.012,ukr,28,clean,Ганок,Ганок,1,0,1,0
+tesseract,0.012,ukr,28,small,Ганок,Ганок,1,0,1,0
+tesseract,0.012,ukr,28,blur,Ганок,Ганок,1,0,1,0
+tesseract,0.012,ukr,28,clean,ґрати,грати,0,1,1,0
+tesseract,0.012,ukr,28,small,ґрати,грати,0,1,1,0
+tesseract,0.012,ukr,28,blur,ґрати,грати,0,1,1,0
+tesseract,0.012,ukr,28,clean,грати,грати,1,0,1,0
+tesseract,0.012,ukr,28,small,грати,грати,1,0,1,0
+tesseract,0.012,ukr,28,blur,грати,грати,1,0,1,0
+tesseract,0.012,eng,28,clean,Little,Little,1,0,1,0
+tesseract,0.012,eng,28,small,Little,Little,1,0,1,0
+tesseract,0.012,eng,28,blur,Little,Little,1,0,1,0
+tesseract,0.012,eng,28,clean,Library,Library,1,0,1,0
+tesseract,0.012,eng,28,small,Library,Library,1,0,1,0
+tesseract,0.012,eng,28,blur,Library,Library,1,0,1,0
+tesseract,0.012,eng,28,clean,Clock,Clock,1,0,1,0
+tesseract,0.012,eng,28,small,Clock,Clock,1,0,1,0
+tesseract,0.012,eng,28,blur,Clock,Clock,1,0,1,0
+tesseract,0.012,eng,28,clean,Full,Full,1,0,1,0
+tesseract,0.012,eng,28,small,Full,Full,1,0,1,0
+tesseract,0.012,eng,28,blur,Full,Full,1,0,1,0
+tesseract,0.012,eng,28,clean,Classic,Classic,1,0,1,0
+tesseract,0.012,eng,28,small,Classic,Classic,1,0,1,0
+tesseract,0.012,eng,28,blur,Classic,Classic,1,0,1,0
+tesseract,0.012,eng,28,clean,Clear,Clear,1,0,1,0
+tesseract,0.012,eng,28,small,Clear,Clear,1,0,1,0
+tesseract,0.012,eng,28,blur,Clear,Clear,1,0,1,0
+tesseract,0.012,codes,28,clean,0Oo,000,0,2,0,2
+tesseract,0.012,codes,28,small,0Oo,000,0,2,0,2
+tesseract,0.012,codes,28,blur,0Oo,000,0,2,0,2
+tesseract,0.012,codes,28,clean,1Il,1IL,0,1,0,1
+tesseract,0.012,codes,28,small,1Il,1Il,1,0,1,0
+tesseract,0.012,codes,28,blur,1Il,1Il,1,0,1,0
+tesseract,0.012,codes,28,clean,B88B,B88B,1,0,1,0
+tesseract,0.012,codes,28,small,B88B,B88B,1,0,1,0
+tesseract,0.012,codes,28,blur,B88B,B88B,1,0,1,0
+tesseract,0.012,codes,28,clean,S55S,S55S,1,0,1,0
+tesseract,0.012,codes,28,small,S55S,S55S,1,0,1,0
+tesseract,0.012,codes,28,blur,S55S,S55S,1,0,1,0
+tesseract,0.012,codes,28,clean,01O8B5S,0108B5S,0,1,0,1
+tesseract,0.012,codes,28,small,01O8B5S,0108B5S,0,1,0,1
+tesseract,0.012,codes,28,blur,01O8B5S,0108B5S,0,1,0,1
+tesseract,0.012,codes,28,clean,lI11,111,0,2,0,2
+tesseract,0.012,codes,28,small,lI11,W111,0,2,0,2
+tesseract,0.012,codes,28,blur,lI11,111,0,2,0,2
+tesseract,0.012,timer,28,clean,00:17,00:17,1,0,1,0
+tesseract,0.012,timer,28,small,00:17,00:17,1,0,1,0
+tesseract,0.012,timer,28,blur,00:17,00:17,1,0,1,0
+tesseract,0.012,timer,28,clean,12:56,12:56,1,0,1,0
+tesseract,0.012,timer,28,small,12:56,12:56,1,0,1,0
+tesseract,0.012,timer,28,blur,12:56,12:56,1,0,1,0
+tesseract,0.012,timer,28,clean,59:06,59:06,1,0,1,0
+tesseract,0.012,timer,28,small,59:06,59:06,1,0,1,0
+tesseract,0.012,timer,28,blur,59:06,59:06,1,0,1,0
+tesseract,0.012,timer,28,clean,34:40,34:40,1,0,1,0
+tesseract,0.012,timer,28,small,34:40,34:40,1,0,1,0
+tesseract,0.012,timer,28,blur,34:40,34:40,1,0,1,0
+tesseract,0.012,timer,28,clean,38:12,38:12,1,0,1,0
+tesseract,0.012,timer,28,small,38:12,38:12,1,0,1,0
+tesseract,0.012,timer,28,blur,38:12,38:12,1,0,1,0
+tesseract,0.012,timer,28,clean,53:19,53:19,1,0,1,0
+tesseract,0.012,timer,28,small,53:19,53:19,1,0,1,0
+tesseract,0.012,timer,28,blur,53:19,53:19,1,0,1,0
+paddle,0.013,ukr,12,clean,Їжак і ґедзь,Їжак і ґедзь,1,0,1,0
+paddle,0.013,ukr,12,small,Їжак і ґедзь,Їжакі ґедз,0,2,0,2
+paddle,0.013,ukr,12,blur,Їжак і ґедзь,Їжак і ґедзь,1,0,1,0
+paddle,0.013,ukr,12,clean,Єдність України,Єдність України,1,0,1,0
+paddle,0.013,ukr,12,small,Єдність України,Єдність Украіни,0,1,0,1
+paddle,0.013,ukr,12,blur,Єдність України,Єдність України,1,0,1,0
+paddle,0.013,ukr,12,clean,Київ і Львів,Київ і Львів,1,0,1,0
+paddle,0.013,ukr,12,small,Київ і Львів,Киіві Львів,0,2,0,2
+paddle,0.013,ukr,12,blur,Київ і Львів,Київ і Львів,1,0,1,0
+paddle,0.013,ukr,12,clean,Ще одна спроба,Ще одна спроба,1,0,1,0
+paddle,0.013,ukr,12,small,Ще одна спроба,Ще одна спроба,1,0,1,0
+paddle,0.013,ukr,12,blur,Ще одна спроба,Ще одна спроба,1,0,1,0
+paddle,0.013,ukr,12,clean,Зберегти зміни,Зберегти зміни,1,0,1,0
+paddle,0.013,ukr,12,small,Зберегти зміни,Зберегти зміни,1,0,1,0
+paddle,0.013,ukr,12,blur,Зберегти зміни,Зберегти зміни,1,0,1,0
+paddle,0.013,ukr,12,clean,Ігровий рахунок,Ігровий рахунок,1,0,1,0
+paddle,0.013,ukr,12,small,Ігровий рахунок,1гровий рахунок,0,1,0,1
+paddle,0.013,ukr,12,blur,Ігровий рахунок,Ігровий рахунок,1,0,1,0
+paddle,0.013,ukr,12,clean,Ґанок,Ґанок,1,0,1,0
+paddle,0.013,ukr,12,small,Ґанок,Ґанок,1,0,1,0
+paddle,0.013,ukr,12,blur,Ґанок,Ґанок,1,0,1,0
+paddle,0.013,ukr,12,clean,Ганок,Ганок,1,0,1,0
+paddle,0.013,ukr,12,small,Ганок,Ганок,1,0,1,0
+paddle,0.013,ukr,12,blur,Ганок,Ганок,1,0,1,0
+paddle,0.013,ukr,12,clean,ґрати,ґрати,1,0,1,0
+paddle,0.013,ukr,12,small,ґрати,ґрати,1,0,1,0
+paddle,0.013,ukr,12,blur,ґрати,ґрати,1,0,1,0
+paddle,0.013,ukr,12,clean,грати,грати,1,0,1,0
+paddle,0.013,ukr,12,small,грати,рпати,0,2,0,2
+paddle,0.013,ukr,12,blur,грати,гпати,0,1,0,1
+paddle,0.013,eng,12,clean,Little,Little,1,0,1,0
+paddle,0.013,eng,12,small,Little,Little,1,0,1,0
+paddle,0.013,eng,12,blur,Little,Little,1,0,1,0
+paddle,0.013,eng,12,clean,Library,Library,1,0,1,0
+paddle,0.013,eng,12,small,Library,Library,1,0,1,0
+paddle,0.013,eng,12,blur,Library,Library,1,0,1,0
+paddle,0.013,eng,12,clean,Clock,clock,0,1,0,1
+paddle,0.013,eng,12,small,Clock,Clock,1,0,1,0
+paddle,0.013,eng,12,blur,Clock,Clock,1,0,1,0
+paddle,0.013,eng,12,clean,Full,Full,1,0,1,0
+paddle,0.013,eng,12,small,Full,Full,1,0,1,0
+paddle,0.013,eng,12,blur,Full,Full,1,0,1,0
+paddle,0.013,eng,12,clean,Classic,Classic,1,0,1,0
+paddle,0.013,eng,12,small,Classic,Classic,1,0,1,0
+paddle,0.013,eng,12,blur,Classic,Classic,1,0,1,0
+paddle,0.013,eng,12,clean,Clear,Clear,1,0,1,0
+paddle,0.013,eng,12,small,Clear,Clear,1,0,1,0
+paddle,0.013,eng,12,blur,Clear,Clear,1,0,1,0
+paddle,0.013,codes,12,clean,0Oo,000,0,2,0,2
+paddle,0.013,codes,12,small,0Oo,000,0,2,0,2
+paddle,0.013,codes,12,blur,0Oo,000,0,2,0,2
+paddle,0.013,codes,12,clean,1Il,1Il,1,0,1,0
+paddle,0.013,codes,12,small,1Il,1Il,1,0,1,0
+paddle,0.013,codes,12,blur,1Il,1Il,1,0,1,0
+paddle,0.013,codes,12,clean,B88B,B88B,1,0,1,0
+paddle,0.013,codes,12,small,B88B,B888,0,1,0,1
+paddle,0.013,codes,12,blur,B88B,B88B,1,0,1,0
+paddle,0.013,codes,12,clean,S55S,S55S,1,0,1,0
+paddle,0.013,codes,12,small,S55S,S55S,1,0,1,0
+paddle,0.013,codes,12,blur,S55S,S55S,1,0,1,0
+paddle,0.013,codes,12,clean,01O8B5S,0108B5S,0,1,0,1
+paddle,0.013,codes,12,small,01O8B5S,010885S,0,2,0,2
+paddle,0.013,codes,12,blur,01O8B5S,0108B5S,0,1,0,1
+paddle,0.013,codes,12,clean,lI11,lI11,1,0,1,0
+paddle,0.013,codes,12,small,lI11,II11,0,1,0,1
+paddle,0.013,codes,12,blur,lI11,lI11,1,0,1,0
+paddle,0.013,timer,12,clean,00:17,00:17,1,0,1,0
+paddle,0.013,timer,12,small,00:17,00:17,1,0,1,0
+paddle,0.013,timer,12,blur,00:17,00:17,1,0,1,0
+paddle,0.013,timer,12,clean,12:56,12:56,1,0,1,0
+paddle,0.013,timer,12,small,12:56,12:56,1,0,1,0
+paddle,0.013,timer,12,blur,12:56,12:56,1,0,1,0
+paddle,0.013,timer,12,clean,59:06,59:06,1,0,1,0
+paddle,0.013,timer,12,small,59:06,59:06,1,0,1,0
+paddle,0.013,timer,12,blur,59:06,59:06,1,0,1,0
+paddle,0.013,timer,12,clean,34:40,34:40,1,0,1,0
+paddle,0.013,timer,12,small,34:40,34:40,1,0,1,0
+paddle,0.013,timer,12,blur,34:40,34:40,1,0,1,0
+paddle,0.013,timer,12,clean,38:12,38:12,1,0,1,0
+paddle,0.013,timer,12,small,38:12,38:12,1,0,1,0
+paddle,0.013,timer,12,blur,38:12,38:12,1,0,1,0
+paddle,0.013,timer,12,clean,53:19,53:19,1,0,1,0
+paddle,0.013,timer,12,small,53:19,53:19,1,0,1,0
+paddle,0.013,timer,12,blur,53:19,53:19,1,0,1,0
+paddle,0.013,ukr,16,clean,Їжак і ґедзь,Їжак і ґедзь,1,0,1,0
+paddle,0.013,ukr,16,small,Їжак і ґедзь,Їжакі ґедзь,0,1,0,1
+paddle,0.013,ukr,16,blur,Їжак і ґедзь,Їжак і ґедзь,1,0,1,0
+paddle,0.013,ukr,16,clean,Єдність України,Єдність України,1,0,1,0
+paddle,0.013,ukr,16,small,Єдність України,Єдність України,1,0,1,0
+paddle,0.013,ukr,16,blur,Єдність України,Єдність України,1,0,1,0
+paddle,0.013,ukr,16,clean,Київ і Львів,Київ і Львів,1,0,1,0
+paddle,0.013,ukr,16,small,Київ і Львів,Київі Львів,0,1,0,1
+paddle,0.013,ukr,16,blur,Київ і Львів,Київ і Львів,1,0,1,0
+paddle,0.013,ukr,16,clean,Ще одна спроба,Ще одна спроба,1,0,1,0
+paddle,0.013,ukr,16,small,Ще одна спроба,Ще одна спроба,1,0,1,0
+paddle,0.013,ukr,16,blur,Ще одна спроба,Ще одна спроба,1,0,1,0
+paddle,0.013,ukr,16,clean,Зберегти зміни,Зберегти зміни,1,0,1,0
+paddle,0.013,ukr,16,small,Зберегти зміни,Зберегти зміни,1,0,1,0
+paddle,0.013,ukr,16,blur,Зберегти зміни,Зберегти зміни,1,0,1,0
+paddle,0.013,ukr,16,clean,Ігровий рахунок,Ігровий рахунок,1,0,1,0
+paddle,0.013,ukr,16,small,Ігровий рахунок,Їгровий рахунок,0,1,0,1
+paddle,0.013,ukr,16,blur,Ігровий рахунок,Ігровий рахунок,1,0,1,0
+paddle,0.013,ukr,16,clean,Ґанок,Ґанок,1,0,1,0
+paddle,0.013,ukr,16,small,Ґанок,Ґанок,1,0,1,0
+paddle,0.013,ukr,16,blur,Ґанок,Ґанок,1,0,1,0
+paddle,0.013,ukr,16,clean,Ганок,Ганок,1,0,1,0
+paddle,0.013,ukr,16,small,Ганок,Ганок,1,0,1,0
+paddle,0.013,ukr,16,blur,Ганок,Ганок,1,0,1,0
+paddle,0.013,ukr,16,clean,ґрати,ґрати,1,0,1,0
+paddle,0.013,ukr,16,small,ґрати,ґрати,1,0,1,0
+paddle,0.013,ukr,16,blur,ґрати,ґрати,1,0,1,0
+paddle,0.013,ukr,16,clean,грати,грати,1,0,1,0
+paddle,0.013,ukr,16,small,грати,грати,1,0,1,0
+paddle,0.013,ukr,16,blur,грати,гпати,0,1,0,1
+paddle,0.013,eng,16,clean,Little,Little,1,0,1,0
+paddle,0.013,eng,16,small,Little,Little,1,0,1,0
+paddle,0.013,eng,16,blur,Little,Little,1,0,1,0
+paddle,0.013,eng,16,clean,Library,Library,1,0,1,0
+paddle,0.013,eng,16,small,Library,Library,1,0,1,0
+paddle,0.013,eng,16,blur,Library,Library,1,0,1,0
+paddle,0.013,eng,16,clean,Clock,Clock,1,0,1,0
+paddle,0.013,eng,16,small,Clock,Clock,1,0,1,0
+paddle,0.013,eng,16,blur,Clock,Clock,1,0,1,0
+paddle,0.013,eng,16,clean,Full,Full,1,0,1,0
+paddle,0.013,eng,16,small,Full,Full,1,0,1,0
+paddle,0.013,eng,16,blur,Full,Full,1,0,1,0
+paddle,0.013,eng,16,clean,Classic,Classic,1,0,1,0
+paddle,0.013,eng,16,small,Classic,Classic,1,0,1,0
+paddle,0.013,eng,16,blur,Classic,Classic,1,0,1,0
+paddle,0.013,eng,16,clean,Clear,Clear,1,0,1,0
+paddle,0.013,eng,16,small,Clear,Clear,1,0,1,0
+paddle,0.013,eng,16,blur,Clear,Clear,1,0,1,0
+paddle,0.013,codes,16,clean,0Oo,000,0,2,0,2
+paddle,0.013,codes,16,small,0Oo,000,0,2,0,2
+paddle,0.013,codes,16,blur,0Oo,000,0,2,0,2
+paddle,0.013,codes,16,clean,1Il,1Il,1,0,1,0
+paddle,0.013,codes,16,small,1Il,1Il,1,0,1,0
+paddle,0.013,codes,16,blur,1Il,1Il,1,0,1,0
+paddle,0.013,codes,16,clean,B88B,B88B,1,0,1,0
+paddle,0.013,codes,16,small,B88B,B88B,1,0,1,0
+paddle,0.013,codes,16,blur,B88B,B88B,1,0,1,0
+paddle,0.013,codes,16,clean,S55S,S55S,1,0,1,0
+paddle,0.013,codes,16,small,S55S,S55S,1,0,1,0
+paddle,0.013,codes,16,blur,S55S,S55S,1,0,1,0
+paddle,0.013,codes,16,clean,01O8B5S,0108B5S,0,1,0,1
+paddle,0.013,codes,16,small,01O8B5S,0108B5S,0,1,0,1
+paddle,0.013,codes,16,blur,01O8B5S,0108B5S,0,1,0,1
+paddle,0.013,codes,16,clean,lI11,lI11,1,0,1,0
+paddle,0.013,codes,16,small,lI11,1I11,0,1,0,1
+paddle,0.013,codes,16,blur,lI11,lI11,1,0,1,0
+paddle,0.013,timer,16,clean,00:17,00:17,1,0,1,0
+paddle,0.013,timer,16,small,00:17,00:17,1,0,1,0
+paddle,0.013,timer,16,blur,00:17,00:17,1,0,1,0
+paddle,0.013,timer,16,clean,12:56,12:56,1,0,1,0
+paddle,0.013,timer,16,small,12:56,12:56,1,0,1,0
+paddle,0.013,timer,16,blur,12:56,12:56,1,0,1,0
+paddle,0.013,timer,16,clean,59:06,59:06,1,0,1,0
+paddle,0.013,timer,16,small,59:06,59:06,1,0,1,0
+paddle,0.013,timer,16,blur,59:06,59:06,1,0,1,0
+paddle,0.013,timer,16,clean,34:40,34:40,1,0,1,0
+paddle,0.013,timer,16,small,34:40,34:40,1,0,1,0
+paddle,0.013,timer,16,blur,34:40,34:40,1,0,1,0
+paddle,0.013,timer,16,clean,38:12,38:12,1,0,1,0
+paddle,0.013,timer,16,small,38:12,38:12,1,0,1,0
+paddle,0.013,timer,16,blur,38:12,38:12,1,0,1,0
+paddle,0.013,timer,16,clean,53:19,53:19,1,0,1,0
+paddle,0.013,timer,16,small,53:19,53:19,1,0,1,0
+paddle,0.013,timer,16,blur,53:19,53:19,1,0,1,0
+paddle,0.013,ukr,20,clean,Їжак і ґедзь,Їжак і ґедзь,1,0,1,0
+paddle,0.013,ukr,20,small,Їжак і ґедзь,Їжак і ґедзь,1,0,1,0
+paddle,0.013,ukr,20,blur,Їжак і ґедзь,Їжак і ґедзь,1,0,1,0
+paddle,0.013,ukr,20,clean,Єдність України,Єдність України,1,0,1,0
+paddle,0.013,ukr,20,small,Єдність України,Єдність України,1,0,1,0
+paddle,0.013,ukr,20,blur,Єдність України,Єдність України,1,0,1,0
+paddle,0.013,ukr,20,clean,Київ і Львів,Київ і Львів,1,0,1,0
+paddle,0.013,ukr,20,small,Київ і Львів,Київі Львів,0,1,0,1
+paddle,0.013,ukr,20,blur,Київ і Львів,Київ і Львів,1,0,1,0
+paddle,0.013,ukr,20,clean,Ще одна спроба,Ще одна спроба,1,0,1,0
+paddle,0.013,ukr,20,small,Ще одна спроба,Ще одна спроба,1,0,1,0
+paddle,0.013,ukr,20,blur,Ще одна спроба,Ще одна спроба,1,0,1,0
+paddle,0.013,ukr,20,clean,Зберегти зміни,Зберегти зміни,1,0,1,0
+paddle,0.013,ukr,20,small,Зберегти зміни,Зберегти зміни,1,0,1,0
+paddle,0.013,ukr,20,blur,Зберегти зміни,Зберегти зміни,1,0,1,0
+paddle,0.013,ukr,20,clean,Ігровий рахунок,Ігровий рахунок,1,0,1,0
+paddle,0.013,ukr,20,small,Ігровий рахунок,Їгровий рахунок,0,1,0,1
+paddle,0.013,ukr,20,blur,Ігровий рахунок,Ігровий рахунок,1,0,1,0
+paddle,0.013,ukr,20,clean,Ґанок,Ґанок,1,0,1,0
+paddle,0.013,ukr,20,small,Ґанок,Ґанок,1,0,1,0
+paddle,0.013,ukr,20,blur,Ґанок,Ґанок,1,0,1,0
+paddle,0.013,ukr,20,clean,Ганок,Ганок,1,0,1,0
+paddle,0.013,ukr,20,small,Ганок,Ганок,1,0,1,0
+paddle,0.013,ukr,20,blur,Ганок,Ганок,1,0,1,0
+paddle,0.013,ukr,20,clean,ґрати,ґрати,1,0,1,0
+paddle,0.013,ukr,20,small,ґрати,ґрати,1,0,1,0
+paddle,0.013,ukr,20,blur,ґрати,ґрати,1,0,1,0
+paddle,0.013,ukr,20,clean,грати,рпати,0,2,0,2
+paddle,0.013,ukr,20,small,грати,грати,1,0,1,0
+paddle,0.013,ukr,20,blur,грати,рпати,0,2,0,2
+paddle,0.013,eng,20,clean,Little,Little,1,0,1,0
+paddle,0.013,eng,20,small,Little,Little,1,0,1,0
+paddle,0.013,eng,20,blur,Little,Little,1,0,1,0
+paddle,0.013,eng,20,clean,Library,Library,1,0,1,0
+paddle,0.013,eng,20,small,Library,Library,1,0,1,0
+paddle,0.013,eng,20,blur,Library,Library,1,0,1,0
+paddle,0.013,eng,20,clean,Clock,Clock,1,0,1,0
+paddle,0.013,eng,20,small,Clock,Clock,1,0,1,0
+paddle,0.013,eng,20,blur,Clock,Clock,1,0,1,0
+paddle,0.013,eng,20,clean,Full,Full,1,0,1,0
+paddle,0.013,eng,20,small,Full,Full,1,0,1,0
+paddle,0.013,eng,20,blur,Full,Full,1,0,1,0
+paddle,0.013,eng,20,clean,Classic,Classic,1,0,1,0
+paddle,0.013,eng,20,small,Classic,Classic,1,0,1,0
+paddle,0.013,eng,20,blur,Classic,Classic,1,0,1,0
+paddle,0.013,eng,20,clean,Clear,Clear,1,0,1,0
+paddle,0.013,eng,20,small,Clear,Clear,1,0,1,0
+paddle,0.013,eng,20,blur,Clear,Clear,1,0,1,0
+paddle,0.013,codes,20,clean,0Oo,00o,0,1,0,1
+paddle,0.013,codes,20,small,0Oo,000,0,2,0,2
+paddle,0.013,codes,20,blur,0Oo,000,0,2,0,2
+paddle,0.013,codes,20,clean,1Il,1Il,1,0,1,0
+paddle,0.013,codes,20,small,1Il,1Il,1,0,1,0
+paddle,0.013,codes,20,blur,1Il,1Il,1,0,1,0
+paddle,0.013,codes,20,clean,B88B,B88B,1,0,1,0
+paddle,0.013,codes,20,small,B88B,B88B,1,0,1,0
+paddle,0.013,codes,20,blur,B88B,B88B,1,0,1,0
+paddle,0.013,codes,20,clean,S55S,S55S,1,0,1,0
+paddle,0.013,codes,20,small,S55S,S55S,1,0,1,0
+paddle,0.013,codes,20,blur,S55S,S55S,1,0,1,0
+paddle,0.013,codes,20,clean,01O8B5S,0108B5S,0,1,0,1
+paddle,0.013,codes,20,small,01O8B5S,0108B5S,0,1,0,1
+paddle,0.013,codes,20,blur,01O8B5S,0108B5S,0,1,0,1
+paddle,0.013,codes,20,clean,lI11,lI11,1,0,1,0
+paddle,0.013,codes,20,small,lI11,lI11,1,0,1,0
+paddle,0.013,codes,20,blur,lI11,lI11,1,0,1,0
+paddle,0.013,timer,20,clean,00:17,00:17,1,0,1,0
+paddle,0.013,timer,20,small,00:17,00:17,1,0,1,0
+paddle,0.013,timer,20,blur,00:17,00:17,1,0,1,0
+paddle,0.013,timer,20,clean,12:56,12:56,1,0,1,0
+paddle,0.013,timer,20,small,12:56,12:56,1,0,1,0
+paddle,0.013,timer,20,blur,12:56,12:56,1,0,1,0
+paddle,0.013,timer,20,clean,59:06,59:06,1,0,1,0
+paddle,0.013,timer,20,small,59:06,59:06,1,0,1,0
+paddle,0.013,timer,20,blur,59:06,59:06,1,0,1,0
+paddle,0.013,timer,20,clean,34:40,34:40,1,0,1,0
+paddle,0.013,timer,20,small,34:40,34:40,1,0,1,0
+paddle,0.013,timer,20,blur,34:40,34:40,1,0,1,0
+paddle,0.013,timer,20,clean,38:12,38:12,1,0,1,0
+paddle,0.013,timer,20,small,38:12,38:12,1,0,1,0
+paddle,0.013,timer,20,blur,38:12,38:12,1,0,1,0
+paddle,0.013,timer,20,clean,53:19,53:19,1,0,1,0
+paddle,0.013,timer,20,small,53:19,53:19,1,0,1,0
+paddle,0.013,timer,20,blur,53:19,53:19,1,0,1,0
+paddle,0.013,ukr,28,clean,Їжак і ґедзь,Їжак і ґедзь,1,0,1,0
+paddle,0.013,ukr,28,small,Їжак і ґедзь,Їжак і ґедзь,1,0,1,0
+paddle,0.013,ukr,28,blur,Їжак і ґедзь,Їжак і ґедзь,1,0,1,0
+paddle,0.013,ukr,28,clean,Єдність України,Єдність УкраЇни,0,1,0,1
+paddle,0.013,ukr,28,small,Єдність України,Єдність України,1,0,1,0
+paddle,0.013,ukr,28,blur,Єдність України,Єдність України,1,0,1,0
+paddle,0.013,ukr,28,clean,Київ і Львів,Київ і Львів,1,0,1,0
+paddle,0.013,ukr,28,small,Київ і Львів,Київ і Львів,1,0,1,0
+paddle,0.013,ukr,28,blur,Київ і Львів,Київ і Львів,1,0,1,0
+paddle,0.013,ukr,28,clean,Ще одна спроба,Ще одна спроба,1,0,1,0
+paddle,0.013,ukr,28,small,Ще одна спроба,Ще одна спроба,1,0,1,0
+paddle,0.013,ukr,28,blur,Ще одна спроба,Ще одна спроба,1,0,1,0
+paddle,0.013,ukr,28,clean,Зберегти зміни,Зберегти зміни,1,0,1,0
+paddle,0.013,ukr,28,small,Зберегти зміни,Зберегти зміни,1,0,1,0
+paddle,0.013,ukr,28,blur,Зберегти зміни,Зберегти зміни,1,0,1,0
+paddle,0.013,ukr,28,clean,Ігровий рахунок,Ігровий рахунок,1,0,1,0
+paddle,0.013,ukr,28,small,Ігровий рахунок,Ігровий рахунок,1,0,1,0
+paddle,0.013,ukr,28,blur,Ігровий рахунок,Ігровий рахунок,1,0,1,0
+paddle,0.013,ukr,28,clean,Ґанок,Ґанок,1,0,1,0
+paddle,0.013,ukr,28,small,Ґанок,Ґанок,1,0,1,0
+paddle,0.013,ukr,28,blur,Ґанок,Ґанок,1,0,1,0
+paddle,0.013,ukr,28,clean,Ганок,Ганок,1,0,1,0
+paddle,0.013,ukr,28,small,Ганок,Ганок,1,0,1,0
+paddle,0.013,ukr,28,blur,Ганок,Ганок,1,0,1,0
+paddle,0.013,ukr,28,clean,ґрати,ґпати,0,1,0,1
+paddle,0.013,ukr,28,small,ґрати,ґрати,1,0,1,0
+paddle,0.013,ukr,28,blur,ґрати,ґпати,0,1,0,1
+paddle,0.013,ukr,28,clean,грати,рпати,0,2,0,2
+paddle,0.013,ukr,28,small,грати,грати,1,0,1,0
+paddle,0.013,ukr,28,blur,грати,рпати,0,2,0,2
+paddle,0.013,eng,28,clean,Little,Little,1,0,1,0
+paddle,0.013,eng,28,small,Little,Little,1,0,1,0
+paddle,0.013,eng,28,blur,Little,Little,1,0,1,0
+paddle,0.013,eng,28,clean,Library,Library,1,0,1,0
+paddle,0.013,eng,28,small,Library,Library,1,0,1,0
+paddle,0.013,eng,28,blur,Library,Library,1,0,1,0
+paddle,0.013,eng,28,clean,Clock,Clock,1,0,1,0
+paddle,0.013,eng,28,small,Clock,Clock,1,0,1,0
+paddle,0.013,eng,28,blur,Clock,Clock,1,0,1,0
+paddle,0.013,eng,28,clean,Full,Full,1,0,1,0
+paddle,0.013,eng,28,small,Full,Full,1,0,1,0
+paddle,0.013,eng,28,blur,Full,Full,1,0,1,0
+paddle,0.013,eng,28,clean,Classic,Classic,1,0,1,0
+paddle,0.013,eng,28,small,Classic,Classic,1,0,1,0
+paddle,0.013,eng,28,blur,Classic,Classic,1,0,1,0
+paddle,0.013,eng,28,clean,Clear,Clear,1,0,1,0
+paddle,0.013,eng,28,small,Clear,Clear,1,0,1,0
+paddle,0.013,eng,28,blur,Clear,Clear,1,0,1,0
+paddle,0.013,codes,28,clean,0Oo,000,0,2,0,2
+paddle,0.013,codes,28,small,0Oo,000,0,2,0,2
+paddle,0.013,codes,28,blur,0Oo,000,0,2,0,2
+paddle,0.013,codes,28,clean,1Il,1Il,1,0,1,0
+paddle,0.013,codes,28,small,1Il,1Il,1,0,1,0
+paddle,0.013,codes,28,blur,1Il,1Il,1,0,1,0
+paddle,0.013,codes,28,clean,B88B,B88B,1,0,1,0
+paddle,0.013,codes,28,small,B88B,B88B,1,0,1,0
+paddle,0.013,codes,28,blur,B88B,B88B,1,0,1,0
+paddle,0.013,codes,28,clean,S55S,S55S,1,0,1,0
+paddle,0.013,codes,28,small,S55S,S55S,1,0,1,0
+paddle,0.013,codes,28,blur,S55S,S55S,1,0,1,0
+paddle,0.013,codes,28,clean,01O8B5S,0108B5S,0,1,0,1
+paddle,0.013,codes,28,small,01O8B5S,0108B5S,0,1,0,1
+paddle,0.013,codes,28,blur,01O8B5S,0108B5S,0,1,0,1
+paddle,0.013,codes,28,clean,lI11,lI11,1,0,1,0
+paddle,0.013,codes,28,small,lI11,lI11,1,0,1,0
+paddle,0.013,codes,28,blur,lI11,lI11,1,0,1,0
+paddle,0.013,timer,28,clean,00:17,00:17,1,0,1,0
+paddle,0.013,timer,28,small,00:17,00:17,1,0,1,0
+paddle,0.013,timer,28,blur,00:17,00:17,1,0,1,0
+paddle,0.013,timer,28,clean,12:56,12:56,1,0,1,0
+paddle,0.013,timer,28,small,12:56,12:56,1,0,1,0
+paddle,0.013,timer,28,blur,12:56,12:56,1,0,1,0
+paddle,0.013,timer,28,clean,59:06,59:06,1,0,1,0
+paddle,0.013,timer,28,small,59:06,59:06,1,0,1,0
+paddle,0.013,timer,28,blur,59:06,59:06,1,0,1,0
+paddle,0.013,timer,28,clean,34:40,34:40,1,0,1,0
+paddle,0.013,timer,28,small,34:40,34:40,1,0,1,0
+paddle,0.013,timer,28,blur,34:40,34:40,1,0,1,0
+paddle,0.013,timer,28,clean,38:12,38:12,1,0,1,0
+paddle,0.013,timer,28,small,38:12,38:12,1,0,1,0
+paddle,0.013,timer,28,blur,38:12,38:12,1,0,1,0
+paddle,0.013,timer,28,clean,53:19,53:19,1,0,1,0
+paddle,0.013,timer,28,small,53:19,53:19,1,0,1,0
+paddle,0.013,timer,28,blur,53:19,53:19,1,0,1,0
+easy,0.013,ukr,12,clean,Їжак і ґедзь,іжак і ґедзь,0,1,0,1
+easy,0.013,ukr,12,small,Їжак і ґедзь,Інакігедь,0,6,0,5
+easy,0.013,ukr,12,blur,Їжак і ґедзь,Іжак 1 гедз,0,4,0,3
+easy,0.013,ukr,12,clean,Єдність України,Єдність Украіни,0,1,0,1
+easy,0.013,ukr,12,small,Єдність України,Єдні ста Украіни,0,3,0,3
+easy,0.013,ukr,12,blur,Єдність України,Єдність Украіни,0,1,0,1
+easy,0.013,ukr,12,clean,Київ і Львів,Киів і Львів,0,1,0,1
+easy,0.013,ukr,12,small,Київ і Львів,КиІві Ловів,0,3,0,3
+easy,0.013,ukr,12,blur,Київ і Львів,Киів 1 Львів,0,2,0,2
+easy,0.013,ukr,12,clean,Ще одна спроба,Ще одна спроба,1,0,1,0
+easy,0.013,ukr,12,small,Ще одна спроба,Ще одна &раб,0,4,0,4
+easy,0.013,ukr,12,blur,Ще одна спроба,Ще одна спроба,1,0,1,0
+easy,0.013,ukr,12,clean,Зберегти зміни,зберегти зміни,0,1,0,1
+easy,0.013,ukr,12,small,Зберегти зміни,зБерегтя іміни,0,4,0,4
+easy,0.013,ukr,12,blur,Зберегти зміни,зберегти іміни,0,2,0,2
+easy,0.013,ukr,12,clean,Ігровий рахунок,Ігровий рахун ок,0,1,0,1
+easy,0.013,ukr,12,small,Ігровий рахунок,Ігролий рахуна;,0,3,0,3
+easy,0.013,ukr,12,blur,Ігровий рахунок,Іговий рахунон,0,2,0,2
+easy,0.013,ukr,12,clean,Ґанок,Ґанок,1,0,1,0
+easy,0.013,ukr,12,small,Ґанок,Ґано,0,1,0,1
+easy,0.013,ukr,12,blur,Ґанок,Ґанон,0,1,0,1
+easy,0.013,ukr,12,clean,Ганок,Ганок,1,0,1,0
+easy,0.013,ukr,12,small,Ганок,Ганон,0,1,0,1
+easy,0.013,ukr,12,blur,Ганок,Ганон,0,1,0,1
+easy,0.013,ukr,12,clean,ґрати,ґрати,1,0,1,0
+easy,0.013,ukr,12,small,ґрати,Грати,0,1,0,1
+easy,0.013,ukr,12,blur,ґрати,грати,0,1,1,0
+easy,0.013,ukr,12,clean,грати,грати,1,0,1,0
+easy,0.013,ukr,12,small,грати,гратн,0,1,0,1
+easy,0.013,ukr,12,blur,грати,грати,1,0,1,0
+easy,0.013,eng,12,clean,Little,Little,1,0,1,0
+easy,0.013,eng,12,small,Little,Little,1,0,1,0
+easy,0.013,eng,12,blur,Little,Litde,0,2,0,2
+easy,0.013,eng,12,clean,Library,Library,1,0,1,0
+easy,0.013,eng,12,small,Library,Library,1,0,1,0
+easy,0.013,eng,12,blur,Library,Library,1,0,1,0
+easy,0.013,eng,12,clean,Clock,Clock,1,0,1,0
+easy,0.013,eng,12,small,Clock,dlock,0,1,0,1
+easy,0.013,eng,12,blur,Clock,clock,0,1,0,1
+easy,0.013,eng,12,clean,Full,Full,1,0,1,0
+easy,0.013,eng,12,small,Full,Full,1,0,1,0
+easy,0.013,eng,12,blur,Full,Full,1,0,1,0
+easy,0.013,eng,12,clean,Classic,Classic,1,0,1,0
+easy,0.013,eng,12,small,Classic,Clasc,0,2,0,2
+easy,0.013,eng,12,blur,Classic,classic,0,1,0,1
+easy,0.013,eng,12,clean,Clear,Clear,1,0,1,0
+easy,0.013,eng,12,small,Clear,dear,0,2,0,2
+easy,0.013,eng,12,blur,Clear,cllear,0,2,0,2
+easy,0.013,codes,12,clean,0Oo,00o,0,1,0,1
+easy,0.013,codes,12,small,0Oo,DOo,0,1,0,1
+easy,0.013,codes,12,blur,0Oo,00o,0,1,0,1
+easy,0.013,codes,12,clean,1Il,1IL,0,1,0,1
+easy,0.013,codes,12,small,1Il,HIL,0,2,0,2
+easy,0.013,codes,12,blur,1Il,IIL,0,2,0,2
+easy,0.013,codes,12,clean,B88B,B88B,1,0,1,0
+easy,0.013,codes,12,small,B88B,8e38,0,4,0,4
+easy,0.013,codes,12,blur,B88B,BeeB,0,2,0,2
+easy,0.013,codes,12,clean,S55S,S555,0,1,0,1
+easy,0.013,codes,12,small,S55S,595,0,3,0,3
+easy,0.013,codes,12,blur,S55S,5555,0,2,0,2
+easy,0.013,codes,12,clean,01O8B5S,01O8B5S,1,0,1,0
+easy,0.013,codes,12,small,01O8B5S,0108895,0,4,0,4
+easy,0.013,codes,12,blur,01O8B5S,010eB5s,0,3,0,3
+easy,0.013,codes,12,clean,lI11,[I11,0,1,0,1
+easy,0.013,codes,12,small,lI11,411,0,2,0,2
+easy,0.013,codes,12,blur,lI11,MII,0,3,0,3
+easy,0.013,timer,12,clean,00:17,00.17,0,1,0,1
+easy,0.013,timer,12,small,00:17,00;1 7,0,2,0,2
+easy,0.013,timer,12,blur,00:17,00 17,0,1,0,1
+easy,0.013,timer,12,clean,12:56,"12,56",0,1,0,1
+easy,0.013,timer,12,small,12:56,1756,0,2,0,2
+easy,0.013,timer,12,blur,12:56,12 56,0,1,0,1
+easy,0.013,timer,12,clean,59:06,59.06,0,1,0,1
+easy,0.013,timer,12,small,59:06,"59,06",0,1,0,1
+easy,0.013,timer,12,blur,59:06,59 06,0,1,0,1
+easy,0.013,timer,12,clean,34:40,34.40,0,1,0,1
+easy,0.013,timer,12,small,34:40,"36,40",0,2,0,2
+easy,0.013,timer,12,blur,34:40,3440,0,1,0,1
+easy,0.013,timer,12,clean,38:12,38.12,0,1,0,1
+easy,0.013,timer,12,small,38:12,38 17,0,2,0,2
+easy,0.013,timer,12,blur,38:12,38 12,0,1,0,1
+easy,0.013,timer,12,clean,53:19,53.19,0,1,0,1
+easy,0.013,timer,12,small,53:19,"53,19",0,1,0,1
+easy,0.013,timer,12,blur,53:19,53 19,0,1,0,1
+easy,0.013,ukr,16,clean,Їжак і ґедзь,іжак і ґедзь,0,1,0,1
+easy,0.013,ukr,16,small,Їжак і ґедзь,Іжак і ґедзь,0,1,0,1
+easy,0.013,ukr,16,blur,Їжак і ґедзь,Іжак 1 ґедзь,0,2,0,2
+easy,0.013,ukr,16,clean,Єдність України,Єдність Украіни,0,1,0,1
+easy,0.013,ukr,16,small,Єдність України,ЄднІсть Укра інм,0,4,0,4
+easy,0.013,ukr,16,blur,Єдність України,Єдність Украіни,0,1,0,1
+easy,0.013,ukr,16,clean,Київ і Львів,Киів і Львів,0,1,0,1
+easy,0.013,ukr,16,small,Київ і Львів,Киів 1 Львів,0,2,0,2
+easy,0.013,ukr,16,blur,Київ і Львів,Киів і Львів,0,1,0,1
+easy,0.013,ukr,16,clean,Ще одна спроба,Ще одна спроба,1,0,1,0
+easy,0.013,ukr,16,small,Ще одна спроба,Ще одна спроба,1,0,1,0
+easy,0.013,ukr,16,blur,Ще одна спроба,Ще одна спроба,1,0,1,0
+easy,0.013,ukr,16,clean,Зберегти зміни,Зберегти зміни,1,0,1,0
+easy,0.013,ukr,16,small,Зберегти зміни,Зберегти змінм,0,1,0,1
+easy,0.013,ukr,16,blur,Зберегти зміни,Зберегти зміни,1,0,1,0
+easy,0.013,ukr,16,clean,Ігровий рахунок,Ігровий рахунок,1,0,1,0
+easy,0.013,ukr,16,small,Ігровий рахунок,Ігровий рахунок,1,0,1,0
+easy,0.013,ukr,16,blur,Ігровий рахунок,Ігровий рахунок,1,0,1,0
+easy,0.013,ukr,16,clean,Ґанок,Ґанок,1,0,1,0
+easy,0.013,ukr,16,small,Ґанок,Ґанок,1,0,1,0
+easy,0.013,ukr,16,blur,Ґанок,Ґанок,1,0,1,0
+easy,0.013,ukr,16,clean,Ганок,Ганок,1,0,1,0
+easy,0.013,ukr,16,small,Ганок,Ганак,0,1,0,1
+easy,0.013,ukr,16,blur,Ганок,Ганок,1,0,1,0
+easy,0.013,ukr,16,clean,ґрати,ґрати,1,0,1,0
+easy,0.013,ukr,16,small,ґрати,ґрати,1,0,1,0
+easy,0.013,ukr,16,blur,ґрати,ґрати,1,0,1,0
+easy,0.013,ukr,16,clean,грати,грати,1,0,1,0
+easy,0.013,ukr,16,small,грати,грати,1,0,1,0
+easy,0.013,ukr,16,blur,грати,грати,1,0,1,0
+easy,0.013,eng,16,clean,Little,Little,1,0,1,0
+easy,0.013,eng,16,small,Little,Little,1,0,1,0
+easy,0.013,eng,16,blur,Little,Little,1,0,1,0
+easy,0.013,eng,16,clean,Library,Library,1,0,1,0
+easy,0.013,eng,16,small,Library,Library,1,0,1,0
+easy,0.013,eng,16,blur,Library,Library,1,0,1,0
+easy,0.013,eng,16,clean,Clock,Clock,1,0,1,0
+easy,0.013,eng,16,small,Clock,Clock,1,0,1,0
+easy,0.013,eng,16,blur,Clock,Clock,1,0,1,0
+easy,0.013,eng,16,clean,Full,Full,1,0,1,0
+easy,0.013,eng,16,small,Full,Full,1,0,1,0
+easy,0.013,eng,16,blur,Full,Full,1,0,1,0
+easy,0.013,eng,16,clean,Classic,Classic,1,0,1,0
+easy,0.013,eng,16,small,Classic,Classic,1,0,1,0
+easy,0.013,eng,16,blur,Classic,Classic,1,0,1,0
+easy,0.013,eng,16,clean,Clear,Clear,1,0,1,0
+easy,0.013,eng,16,small,Clear,Clear,1,0,1,0
+easy,0.013,eng,16,blur,Clear,Clear,1,0,1,0
+easy,0.013,codes,16,clean,0Oo,0Oo,1,0,1,0
+easy,0.013,codes,16,small,0Oo,00o,0,1,0,1
+easy,0.013,codes,16,blur,0Oo,0Oo,1,0,1,0
+easy,0.013,codes,16,clean,1Il,1IL,0,1,0,1
+easy,0.013,codes,16,small,1Il,1IL,0,1,0,1
+easy,0.013,codes,16,blur,1Il,1IL,0,1,0,1
+easy,0.013,codes,16,clean,B88B,B88B,1,0,1,0
+easy,0.013,codes,16,small,B88B,B888,0,1,0,1
+easy,0.013,codes,16,blur,B88B,B88B,1,0,1,0
+easy,0.013,codes,16,clean,S55S,S5sS,0,1,0,1
+easy,0.013,codes,16,small,S55S,S555,0,1,0,1
+easy,0.013,codes,16,blur,S55S,s555,0,2,0,2
+easy,0.013,codes,16,clean,01O8B5S,0108B5S,0,1,0,1
+easy,0.013,codes,16,small,01O8B5S,0108855,0,3,0,3
+easy,0.013,codes,16,blur,01O8B5S,0108B5S,0,1,0,1
+easy,0.013,codes,16,clean,lI11,(I11,0,1,0,1
+easy,0.013,codes,16,small,lI11,I11,0,1,0,1
+easy,0.013,codes,16,blur,lI11,UI11,0,1,0,1
+easy,0.013,timer,16,clean,00:17,00.17,0,1,0,1
+easy,0.013,timer,16,small,00:17,00.17,0,1,0,1
+easy,0.013,timer,16,blur,00:17,00.17,0,1,0,1
+easy,0.013,timer,16,clean,12:56,12.56,0,1,0,1
+easy,0.013,timer,16,small,12:56,"12,56",0,1,0,1
+easy,0.013,timer,16,blur,12:56,12.56,0,1,0,1
+easy,0.013,timer,16,clean,59:06,59.06,0,1,0,1
+easy,0.013,timer,16,small,59:06,"59,06",0,1,0,1
+easy,0.013,timer,16,blur,59:06,59.06,0,1,0,1
+easy,0.013,timer,16,clean,34:40,34.40,0,1,0,1
+easy,0.013,timer,16,small,34:40,"34,40",0,1,0,1
+easy,0.013,timer,16,blur,34:40,34.40,0,1,0,1
+easy,0.013,timer,16,clean,38:12,38.12,0,1,0,1
+easy,0.013,timer,16,small,38:12,38.12,0,1,0,1
+easy,0.013,timer,16,blur,38:12,38.12,0,1,0,1
+easy,0.013,timer,16,clean,53:19,53.19,0,1,0,1
+easy,0.013,timer,16,small,53:19,53.19,0,1,0,1
+easy,0.013,timer,16,blur,53:19,53.19,0,1,0,1
+easy,0.013,ukr,20,clean,Їжак і ґедзь,іжак і ґедзь,0,1,0,1
+easy,0.013,ukr,20,small,Їжак і ґедзь,Іжак і ґедзь,0,1,0,1
+easy,0.013,ukr,20,blur,Їжак і ґедзь,Іжак і ґедзь,0,1,0,1
+easy,0.013,ukr,20,clean,Єдність України,Єдність Украіни,0,1,0,1
+easy,0.013,ukr,20,small,Єдність України,Єдність Украіни,0,1,0,1
+easy,0.013,ukr,20,blur,Єдність України,Єдність Украіни,0,1,0,1
+easy,0.013,ukr,20,clean,Київ і Львів,Киів і Львів,0,1,0,1
+easy,0.013,ukr,20,small,Київ і Львів,Киів і Львів,0,1,0,1
+easy,0.013,ukr,20,blur,Київ і Львів,Киів і Львів,0,1,0,1
+easy,0.013,ukr,20,clean,Ще одна спроба,Ще одна спроба,1,0,1,0
+easy,0.013,ukr,20,small,Ще одна спроба,Ще одна спроба,1,0,1,0
+easy,0.013,ukr,20,blur,Ще одна спроба,Ще одна спроба,1,0,1,0
+easy,0.013,ukr,20,clean,Зберегти зміни,Зберегти зміни,1,0,1,0
+easy,0.013,ukr,20,small,Зберегти зміни,Зберегти зміни,1,0,1,0
+easy,0.013,ukr,20,blur,Зберегти зміни,Зберегти зміни,1,0,1,0
+easy,0.013,ukr,20,clean,Ігровий рахунок,Ігровий рахунок,1,0,1,0
+easy,0.013,ukr,20,small,Ігровий рахунок,Ігровий рахунок,1,0,1,0
+easy,0.013,ukr,20,blur,Ігровий рахунок,Ігровий рахунок,1,0,1,0
+easy,0.013,ukr,20,clean,Ґанок,Ґанок,1,0,1,0
+easy,0.013,ukr,20,small,Ґанок,Ґанок,1,0,1,0
+easy,0.013,ukr,20,blur,Ґанок,Ґанок,1,0,1,0
+easy,0.013,ukr,20,clean,Ганок,Ганок,1,0,1,0
+easy,0.013,ukr,20,small,Ганок,Ганок,1,0,1,0
+easy,0.013,ukr,20,blur,Ганок,Ганок,1,0,1,0
+easy,0.013,ukr,20,clean,ґрати,ґрати,1,0,1,0
+easy,0.013,ukr,20,small,ґрати,ґрати,1,0,1,0
+easy,0.013,ukr,20,blur,ґрати,ґрати,1,0,1,0
+easy,0.013,ukr,20,clean,грати,грати,1,0,1,0
+easy,0.013,ukr,20,small,грати,грати,1,0,1,0
+easy,0.013,ukr,20,blur,грати,грати,1,0,1,0
+easy,0.013,eng,20,clean,Little,Little,1,0,1,0
+easy,0.013,eng,20,small,Little,Little,1,0,1,0
+easy,0.013,eng,20,blur,Little,Little,1,0,1,0
+easy,0.013,eng,20,clean,Library,Library,1,0,1,0
+easy,0.013,eng,20,small,Library,Library,1,0,1,0
+easy,0.013,eng,20,blur,Library,Library,1,0,1,0
+easy,0.013,eng,20,clean,Clock,Clock,1,0,1,0
+easy,0.013,eng,20,small,Clock,Clock,1,0,1,0
+easy,0.013,eng,20,blur,Clock,Clock,1,0,1,0
+easy,0.013,eng,20,clean,Full,Full,1,0,1,0
+easy,0.013,eng,20,small,Full,Full,1,0,1,0
+easy,0.013,eng,20,blur,Full,Full,1,0,1,0
+easy,0.013,eng,20,clean,Classic,Classic,1,0,1,0
+easy,0.013,eng,20,small,Classic,Classic,1,0,1,0
+easy,0.013,eng,20,blur,Classic,Classic,1,0,1,0
+easy,0.013,eng,20,clean,Clear,Clear,1,0,1,0
+easy,0.013,eng,20,small,Clear,Clear,1,0,1,0
+easy,0.013,eng,20,blur,Clear,Clear,1,0,1,0
+easy,0.013,codes,20,clean,0Oo,OOo,0,1,0,1
+easy,0.013,codes,20,small,0Oo,OOo,0,1,0,1
+easy,0.013,codes,20,blur,0Oo,Ooo,0,2,0,2
+easy,0.013,codes,20,clean,1Il,1IL,0,1,0,1
+easy,0.013,codes,20,small,1Il,1IL,0,1,0,1
+easy,0.013,codes,20,blur,1Il,1IL,0,1,0,1
+easy,0.013,codes,20,clean,B88B,B88B,1,0,1,0
+easy,0.013,codes,20,small,B88B,B88B,1,0,1,0
+easy,0.013,codes,20,blur,B88B,B88B,1,0,1,0
+easy,0.013,codes,20,clean,S55S,S55S,1,0,1,0
+easy,0.013,codes,20,small,S55S,S555,0,1,0,1
+easy,0.013,codes,20,blur,S55S,S55S,1,0,1,0
+easy,0.013,codes,20,clean,01O8B5S,0108B5S,0,1,0,1
+easy,0.013,codes,20,small,01O8B5S,0108B5S,0,1,0,1
+easy,0.013,codes,20,blur,01O8B5S,O108B5S,0,2,0,2
+easy,0.013,codes,20,clean,lI11,UI11,0,1,0,1
+easy,0.013,codes,20,small,lI11,(I11,0,1,0,1
+easy,0.013,codes,20,blur,lI11,U11,0,2,0,2
+easy,0.013,timer,20,clean,00:17,00:17,1,0,1,0
+easy,0.013,timer,20,small,00:17,00:17,1,0,1,0
+easy,0.013,timer,20,blur,00:17,00.17,0,1,0,1
+easy,0.013,timer,20,clean,12:56,12.56,0,1,0,1
+easy,0.013,timer,20,small,12:56,12.56,0,1,0,1
+easy,0.013,timer,20,blur,12:56,12.56,0,1,0,1
+easy,0.013,timer,20,clean,59:06,59.06,0,1,0,1
+easy,0.013,timer,20,small,59:06,59.06,0,1,0,1
+easy,0.013,timer,20,blur,59:06,59.06,0,1,0,1
+easy,0.013,timer,20,clean,34:40,34.40,0,1,0,1
+easy,0.013,timer,20,small,34:40,34.40,0,1,0,1
+easy,0.013,timer,20,blur,34:40,34.40,0,1,0,1
+easy,0.013,timer,20,clean,38:12,38.12,0,1,0,1
+easy,0.013,timer,20,small,38:12,38.12,0,1,0,1
+easy,0.013,timer,20,blur,38:12,38.12,0,1,0,1
+easy,0.013,timer,20,clean,53:19,53.19,0,1,0,1
+easy,0.013,timer,20,small,53:19,53.19,0,1,0,1
+easy,0.013,timer,20,blur,53:19,53.19,0,1,0,1
+easy,0.013,ukr,28,clean,Їжак і ґедзь,іжак і ґедзь,0,1,0,1
+easy,0.013,ukr,28,small,Їжак і ґедзь,іжак і ґедзь,0,1,0,1
+easy,0.013,ukr,28,blur,Їжак і ґедзь,іжак і ґедзь,0,1,0,1
+easy,0.013,ukr,28,clean,Єдність України,Єдність Украіни,0,1,0,1
+easy,0.013,ukr,28,small,Єдність України,Єдність Украіни,0,1,0,1
+easy,0.013,ukr,28,blur,Єдність України,Єдність Украіни,0,1,0,1
+easy,0.013,ukr,28,clean,Київ і Львів,Киів і Львів,0,1,0,1
+easy,0.013,ukr,28,small,Київ і Львів,Киів і Львів,0,1,0,1
+easy,0.013,ukr,28,blur,Київ і Львів,Киів і Львів,0,1,0,1
+easy,0.013,ukr,28,clean,Ще одна спроба,Ще одна спроба,1,0,1,0
+easy,0.013,ukr,28,small,Ще одна спроба,Ще одна спроба,1,0,1,0
+easy,0.013,ukr,28,blur,Ще одна спроба,Ще одна спроба,1,0,1,0
+easy,0.013,ukr,28,clean,Зберегти зміни,Зберегти зміни,1,0,1,0
+easy,0.013,ukr,28,small,Зберегти зміни,Зберегти зміни,1,0,1,0
+easy,0.013,ukr,28,blur,Зберегти зміни,Зберегти зміни,1,0,1,0
+easy,0.013,ukr,28,clean,Ігровий рахунок,Ігровий рахунок,1,0,1,0
+easy,0.013,ukr,28,small,Ігровий рахунок,Ігровий рахунок,1,0,1,0
+easy,0.013,ukr,28,blur,Ігровий рахунок,Ігровий рахунок,1,0,1,0
+easy,0.013,ukr,28,clean,Ґанок,Ґанок,1,0,1,0
+easy,0.013,ukr,28,small,Ґанок,Ґанок,1,0,1,0
+easy,0.013,ukr,28,blur,Ґанок,Ґанок,1,0,1,0
+easy,0.013,ukr,28,clean,Ганок,Ганок,1,0,1,0
+easy,0.013,ukr,28,small,Ганок,Ганок,1,0,1,0
+easy,0.013,ukr,28,blur,Ганок,Ганок,1,0,1,0
+easy,0.013,ukr,28,clean,ґрати,ґрати,1,0,1,0
+easy,0.013,ukr,28,small,ґрати,ґрати,1,0,1,0
+easy,0.013,ukr,28,blur,ґрати,ґрати,1,0,1,0
+easy,0.013,ukr,28,clean,грати,грати,1,0,1,0
+easy,0.013,ukr,28,small,грати,грати,1,0,1,0
+easy,0.013,ukr,28,blur,грати,грати,1,0,1,0
+easy,0.013,eng,28,clean,Little,Little,1,0,1,0
+easy,0.013,eng,28,small,Little,Little,1,0,1,0
+easy,0.013,eng,28,blur,Little,Little,1,0,1,0
+easy,0.013,eng,28,clean,Library,Library,1,0,1,0
+easy,0.013,eng,28,small,Library,Library,1,0,1,0
+easy,0.013,eng,28,blur,Library,Library,1,0,1,0
+easy,0.013,eng,28,clean,Clock,Clock,1,0,1,0
+easy,0.013,eng,28,small,Clock,Clock,1,0,1,0
+easy,0.013,eng,28,blur,Clock,Clock,1,0,1,0
+easy,0.013,eng,28,clean,Full,Full,1,0,1,0
+easy,0.013,eng,28,small,Full,Full,1,0,1,0
+easy,0.013,eng,28,blur,Full,Full,1,0,1,0
+easy,0.013,eng,28,clean,Classic,Classic,1,0,1,0
+easy,0.013,eng,28,small,Classic,Classic,1,0,1,0
+easy,0.013,eng,28,blur,Classic,Classic,1,0,1,0
+easy,0.013,eng,28,clean,Clear,Clear,1,0,1,0
+easy,0.013,eng,28,small,Clear,Clear,1,0,1,0
+easy,0.013,eng,28,blur,Clear,Clear,1,0,1,0
+easy,0.013,codes,28,clean,0Oo,00o,0,1,0,1
+easy,0.013,codes,28,small,0Oo,00o,0,1,0,1
+easy,0.013,codes,28,blur,0Oo,0Oo,1,0,1,0
+easy,0.013,codes,28,clean,1Il,1IL,0,1,0,1
+easy,0.013,codes,28,small,1Il,1IL,0,1,0,1
+easy,0.013,codes,28,blur,1Il,1IL,0,1,0,1
+easy,0.013,codes,28,clean,B88B,B88B,1,0,1,0
+easy,0.013,codes,28,small,B88B,B88B,1,0,1,0
+easy,0.013,codes,28,blur,B88B,B88B,1,0,1,0
+easy,0.013,codes,28,clean,S55S,S55S,1,0,1,0
+easy,0.013,codes,28,small,S55S,S55S,1,0,1,0
+easy,0.013,codes,28,blur,S55S,S55S,1,0,1,0
+easy,0.013,codes,28,clean,01O8B5S,0108B5S,0,1,0,1
+easy,0.013,codes,28,small,01O8B5S,0108B5S,0,1,0,1
+easy,0.013,codes,28,blur,01O8B5S,01O8B5S,1,0,1,0
+easy,0.013,codes,28,clean,lI11,U11,0,2,0,2
+easy,0.013,codes,28,small,lI11,(I11,0,1,0,1
+easy,0.013,codes,28,blur,lI11,U11,0,2,0,2
+easy,0.013,timer,28,clean,00:17,00:17,1,0,1,0
+easy,0.013,timer,28,small,00:17,00.17,0,1,0,1
+easy,0.013,timer,28,blur,00:17,00:17,1,0,1,0
+easy,0.013,timer,28,clean,12:56,12.56,0,1,0,1
+easy,0.013,timer,28,small,12:56,12.56,0,1,0,1
+easy,0.013,timer,28,blur,12:56,12.56,0,1,0,1
+easy,0.013,timer,28,clean,59:06,59:06,1,0,1,0
+easy,0.013,timer,28,small,59:06,59.06,0,1,0,1
+easy,0.013,timer,28,blur,59:06,59:06,1,0,1,0
+easy,0.013,timer,28,clean,34:40,34.40,0,1,0,1
+easy,0.013,timer,28,small,34:40,34.40,0,1,0,1
+easy,0.013,timer,28,blur,34:40,34.40,0,1,0,1
+easy,0.013,timer,28,clean,38:12,38.12,0,1,0,1
+easy,0.013,timer,28,small,38:12,38.12,0,1,0,1
+easy,0.013,timer,28,blur,38:12,38.12,0,1,0,1
+easy,0.013,timer,28,clean,53:19,53.19,0,1,0,1
+easy,0.013,timer,28,small,53:19,53.19,0,1,0,1
+easy,0.013,timer,28,blur,53:19,53.19,0,1,0,1
+tesseract,0.013,ukr,12,clean,Їжак і ґедзь,Їжак і гедзь,0,1,1,0
+tesseract,0.013,ukr,12,small,Їжак і ґедзь,Їжак і гедь.,0,3,0,2
+tesseract,0.013,ukr,12,blur,Їжак і ґедзь,Іжак і гедь,0,3,0,2
+tesseract,0.013,ukr,12,clean,Єдність України,Єдність України,1,0,1,0
+tesseract,0.013,ukr,12,small,Єдність України,Єдність України,1,0,1,0
+tesseract,0.013,ukr,12,blur,Єдність України,Єдність України,1,0,1,0
+tesseract,0.013,ukr,12,clean,Київ і Львів,Київ і Львів,1,0,1,0
+tesseract,0.013,ukr,12,small,Київ і Львів,Київ і Львів.,0,1,0,1
+tesseract,0.013,ukr,12,blur,Київ і Львів,Київі Львів,0,1,0,1
+tesseract,0.013,ukr,12,clean,Ще одна спроба,Ще одна спроба,1,0,1,0
+tesseract,0.013,ukr,12,small,Ще одна спроба,Ще одна спроба,1,0,1,0
+tesseract,0.013,ukr,12,blur,Ще одна спроба,Ще одна спроба,1,0,1,0
+tesseract,0.013,ukr,12,clean,Зберегти зміни,Зберегти зміни,1,0,1,0
+tesseract,0.013,ukr,12,small,Зберегти зміни,зберегти зміни,0,1,0,1
+tesseract,0.013,ukr,12,blur,Зберегти зміни,Зберегти зміни,1,0,1,0
+tesseract,0.013,ukr,12,clean,Ігровий рахунок,Ігровий рахунок,1,0,1,0
+tesseract,0.013,ukr,12,small,Ігровий рахунок,Ігровий рахунок,1,0,1,0
+tesseract,0.013,ukr,12,blur,Ігровий рахунок,Ігровий рахунок,1,0,1,0
+tesseract,0.013,ukr,12,clean,Ґанок,Ганок,0,1,1,0
+tesseract,0.013,ukr,12,small,Ґанок,Ганок,0,1,1,0
+tesseract,0.013,ukr,12,blur,Ґанок,Ганок,0,1,1,0
+tesseract,0.013,ukr,12,clean,Ганок,Ганок,1,0,1,0
+tesseract,0.013,ukr,12,small,Ганок,,0,5,0,5
+tesseract,0.013,ukr,12,blur,Ганок,Ганок,1,0,1,0
+tesseract,0.013,ukr,12,clean,ґрати,грати,0,1,1,0
+tesseract,0.013,ukr,12,small,ґрати,грати,0,1,1,0
+tesseract,0.013,ukr,12,blur,ґрати,грати,0,1,1,0
+tesseract,0.013,ukr,12,clean,грати,трати,0,1,0,1
+tesseract,0.013,ukr,12,small,грати,грати,1,0,1,0
+tesseract,0.013,ukr,12,blur,грати,грати,1,0,1,0
+tesseract,0.013,eng,12,clean,Little,Little,1,0,1,0
+tesseract,0.013,eng,12,small,Little,Little:,0,1,0,1
+tesseract,0.013,eng,12,blur,Little,Little,1,0,1,0
+tesseract,0.013,eng,12,clean,Library,Library,1,0,1,0
+tesseract,0.013,eng,12,small,Library,Library,1,0,1,0
+tesseract,0.013,eng,12,blur,Library,Library,1,0,1,0
+tesseract,0.013,eng,12,clean,Clock,Clock,1,0,1,0
+tesseract,0.013,eng,12,small,Clock,Clock,1,0,1,0
+tesseract,0.013,eng,12,blur,Clock,‘Clock,0,1,0,1
+tesseract,0.013,eng,12,clean,Full,"Full,",0,1,0,1
+tesseract,0.013,eng,12,small,Full,Full,1,0,1,0
+tesseract,0.013,eng,12,blur,Full,Full,1,0,1,0
+tesseract,0.013,eng,12,clean,Classic,Classic,1,0,1,0
+tesseract,0.013,eng,12,small,Classic,Classic,1,0,1,0
+tesseract,0.013,eng,12,blur,Classic,‘Classic,0,1,0,1
+tesseract,0.013,eng,12,clean,Clear,Clear,1,0,1,0
+tesseract,0.013,eng,12,small,Clear,Clear,1,0,1,0
+tesseract,0.013,eng,12,blur,Clear,Clear,1,0,1,0
+tesseract,0.013,codes,12,clean,0Oo,000,0,2,0,2
+tesseract,0.013,codes,12,small,0Oo,On,0,2,0,2
+tesseract,0.013,codes,12,blur,0Oo,Oo,0,1,0,1
+tesseract,0.013,codes,12,clean,1Il,11l,0,1,0,1
+tesseract,0.013,codes,12,small,1Il,an,0,3,0,3
+tesseract,0.013,codes,12,blur,1Il,in,0,3,0,3
+tesseract,0.013,codes,12,clean,B88B,Bess,0,3,0,3
+tesseract,0.013,codes,12,small,B88B,6888,0,2,0,2
+tesseract,0.013,codes,12,blur,B88B,38,0,3,0,3
+tesseract,0.013,codes,12,clean,S55S,S55S,1,0,1,0
+tesseract,0.013,codes,12,small,S55S,ssss,0,4,0,4
+tesseract,0.013,codes,12,blur,S55S,ssss,0,4,0,4
+tesseract,0.013,codes,12,clean,01O8B5S,6108B5S,0,2,0,2
+tesseract,0.013,codes,12,small,01O8B5S,010885S,0,2,0,2
+tesseract,0.013,codes,12,blur,01O8B5S,e10885S,0,3,0,3
+tesseract,0.013,codes,12,clean,lI11,ui.,0,4,0,4
+tesseract,0.013,codes,12,small,lI11,uu,0,4,0,4
+tesseract,0.013,codes,12,blur,lI11,Wu,0,4,0,4
+tesseract,0.013,timer,12,clean,00:17,00:17,1,0,1,0
+tesseract,0.013,timer,12,small,00:17,06:17,0,1,0,1
+tesseract,0.013,timer,12,blur,00:17,00:17,1,0,1,0
+tesseract,0.013,timer,12,clean,12:56,12:56,1,0,1,0
+tesseract,0.013,timer,12,small,12:56,12:56,1,0,1,0
+tesseract,0.013,timer,12,blur,12:56,1256,0,1,0,1
+tesseract,0.013,timer,12,clean,59:06,59:06,1,0,1,0
+tesseract,0.013,timer,12,small,59:06,$9:06,0,1,0,1
+tesseract,0.013,timer,12,blur,59:06,59:06,1,0,1,0
+tesseract,0.013,timer,12,clean,34:40,34:40,1,0,1,0
+tesseract,0.013,timer,12,small,34:40,34:46,0,1,0,1
+tesseract,0.013,timer,12,blur,34:40,34:40,1,0,1,0
+tesseract,0.013,timer,12,clean,38:12,38:12,1,0,1,0
+tesseract,0.013,timer,12,small,38:12,36:12,0,1,0,1
+tesseract,0.013,timer,12,blur,38:12,3812,0,1,0,1
+tesseract,0.013,timer,12,clean,53:19,53:19,1,0,1,0
+tesseract,0.013,timer,12,small,53:19,$319,0,2,0,2
+tesseract,0.013,timer,12,blur,53:19,5319,0,1,0,1
+tesseract,0.013,ukr,16,clean,Їжак і ґедзь,Їжак і гедзь,0,1,1,0
+tesseract,0.013,ukr,16,small,Їжак і ґедзь,Їжак і гедзь,0,1,1,0
+tesseract,0.013,ukr,16,blur,Їжак і ґедзь,Їжак і гедзь,0,1,1,0
+tesseract,0.013,ukr,16,clean,Єдність України,Єдність України,1,0,1,0
+tesseract,0.013,ukr,16,small,Єдність України,Єдність України,1,0,1,0
+tesseract,0.013,ukr,16,blur,Єдність України,Єдність України,1,0,1,0
+tesseract,0.013,ukr,16,clean,Київ і Львів,Київ і Львів,1,0,1,0
+tesseract,0.013,ukr,16,small,Київ і Львів,Київі Львів,0,1,0,1
+tesseract,0.013,ukr,16,blur,Київ і Львів,Київі Львів,0,1,0,1
+tesseract,0.013,ukr,16,clean,Ще одна спроба,Ще однаспроба,0,1,0,1
+tesseract,0.013,ukr,16,small,Ще одна спроба,Ще однаспроба,0,1,0,1
+tesseract,0.013,ukr,16,blur,Ще одна спроба,Ще одна спроба,1,0,1,0
+tesseract,0.013,ukr,16,clean,Зберегти зміни,Зберегти зміни,1,0,1,0
+tesseract,0.013,ukr,16,small,Зберегти зміни,Зберегти зміни,1,0,1,0
+tesseract,0.013,ukr,16,blur,Зберегти зміни,Зберегти зміни,1,0,1,0
+tesseract,0.013,ukr,16,clean,Ігровий рахунок,Ігровий рахунок,1,0,1,0
+tesseract,0.013,ukr,16,small,Ігровий рахунок,Ігровий рахунок,1,0,1,0
+tesseract,0.013,ukr,16,blur,Ігровий рахунок,Ігровий рахунок,1,0,1,0
+tesseract,0.013,ukr,16,clean,Ґанок,Ганок,0,1,1,0
+tesseract,0.013,ukr,16,small,Ґанок,Ганок,0,1,1,0
+tesseract,0.013,ukr,16,blur,Ґанок,Ганок,0,1,1,0
+tesseract,0.013,ukr,16,clean,Ганок,Ганок,1,0,1,0
+tesseract,0.013,ukr,16,small,Ганок,Ганок,1,0,1,0
+tesseract,0.013,ukr,16,blur,Ганок,Ганок,1,0,1,0
+tesseract,0.013,ukr,16,clean,ґрати,грати,0,1,1,0
+tesseract,0.013,ukr,16,small,ґрати,грати,0,1,1,0
+tesseract,0.013,ukr,16,blur,ґрати,грати,0,1,1,0
+tesseract,0.013,ukr,16,clean,грати,грати,1,0,1,0
+tesseract,0.013,ukr,16,small,грати,грати,1,0,1,0
+tesseract,0.013,ukr,16,blur,грати,грати,1,0,1,0
+tesseract,0.013,eng,16,clean,Little,Little,1,0,1,0
+tesseract,0.013,eng,16,small,Little,Little,1,0,1,0
+tesseract,0.013,eng,16,blur,Little,Little,1,0,1,0
+tesseract,0.013,eng,16,clean,Library,Library,1,0,1,0
+tesseract,0.013,eng,16,small,Library,Library,1,0,1,0
+tesseract,0.013,eng,16,blur,Library,Library,1,0,1,0
+tesseract,0.013,eng,16,clean,Clock,Clock,1,0,1,0
+tesseract,0.013,eng,16,small,Clock,Clock,1,0,1,0
+tesseract,0.013,eng,16,blur,Clock,Clock,1,0,1,0
+tesseract,0.013,eng,16,clean,Full,Full,1,0,1,0
+tesseract,0.013,eng,16,small,Full,Full,1,0,1,0
+tesseract,0.013,eng,16,blur,Full,Full,1,0,1,0
+tesseract,0.013,eng,16,clean,Classic,Classic,1,0,1,0
+tesseract,0.013,eng,16,small,Classic,Classic,1,0,1,0
+tesseract,0.013,eng,16,blur,Classic,Classic,1,0,1,0
+tesseract,0.013,eng,16,clean,Clear,Clear,1,0,1,0
+tesseract,0.013,eng,16,small,Clear,Clear,1,0,1,0
+tesseract,0.013,eng,16,blur,Clear,Clear,1,0,1,0
+tesseract,0.013,codes,16,clean,0Oo,000,0,2,0,2
+tesseract,0.013,codes,16,small,0Oo,000,0,2,0,2
+tesseract,0.013,codes,16,blur,0Oo,000,0,2,0,2
+tesseract,0.013,codes,16,clean,1Il,1Il,1,0,1,0
+tesseract,0.013,codes,16,small,1Il,in,0,3,0,3
+tesseract,0.013,codes,16,blur,1Il,in,0,3,0,3
+tesseract,0.013,codes,16,clean,B88B,B88B,1,0,1,0
+tesseract,0.013,codes,16,small,B88B,BssB,0,2,0,2
+tesseract,0.013,codes,16,blur,B88B,Bss8B,0,2,0,2
+tesseract,0.013,codes,16,clean,S55S,S55S,1,0,1,0
+tesseract,0.013,codes,16,small,S55S,SS55S,0,1,0,1
+tesseract,0.013,codes,16,blur,S55S,ss5S,0,2,0,2
+tesseract,0.013,codes,16,clean,01O8B5S,0108B5S,0,1,0,1
+tesseract,0.013,codes,16,small,01O8B5S,6108B85S,0,3,0,3
+tesseract,0.013,codes,16,blur,01O8B5S,0108B5S,0,1,0,1
+tesseract,0.013,codes,16,clean,lI11,11,0,2,0,2
+tesseract,0.013,codes,16,small,lI11,im11,0,2,0,2
+tesseract,0.013,codes,16,blur,lI11,(m1,0,3,0,3
+tesseract,0.013,timer,16,clean,00:17,00:17,1,0,1,0
+tesseract,0.013,timer,16,small,00:17,00:17,1,0,1,0
+tesseract,0.013,timer,16,blur,00:17,00:17,1,0,1,0
+tesseract,0.013,timer,16,clean,12:56,12:56,1,0,1,0
+tesseract,0.013,timer,16,small,12:56,12:56,1,0,1,0
+tesseract,0.013,timer,16,blur,12:56,12:56,1,0,1,0
+tesseract,0.013,timer,16,clean,59:06,59:06,1,0,1,0
+tesseract,0.013,timer,16,small,59:06,59:06,1,0,1,0
+tesseract,0.013,timer,16,blur,59:06,59:06,1,0,1,0
+tesseract,0.013,timer,16,clean,34:40,34:40,1,0,1,0
+tesseract,0.013,timer,16,small,34:40,34:40,1,0,1,0
+tesseract,0.013,timer,16,blur,34:40,34:40,1,0,1,0
+tesseract,0.013,timer,16,clean,38:12,38:12,1,0,1,0
+tesseract,0.013,timer,16,small,38:12,38:12,1,0,1,0
+tesseract,0.013,timer,16,blur,38:12,38:12,1,0,1,0
+tesseract,0.013,timer,16,clean,53:19,53:19,1,0,1,0
+tesseract,0.013,timer,16,small,53:19,53:19,1,0,1,0
+tesseract,0.013,timer,16,blur,53:19,53:19,1,0,1,0
+tesseract,0.013,ukr,20,clean,Їжак і ґедзь,Їжак і гедзь,0,1,1,0
+tesseract,0.013,ukr,20,small,Їжак і ґедзь,Їжак і гедзь,0,1,1,0
+tesseract,0.013,ukr,20,blur,Їжак і ґедзь,Їжак і гедзь,0,1,1,0
+tesseract,0.013,ukr,20,clean,Єдність України,Єдність України,1,0,1,0
+tesseract,0.013,ukr,20,small,Єдність України,Єдність України,1,0,1,0
+tesseract,0.013,ukr,20,blur,Єдність України,Єдність України,1,0,1,0
+tesseract,0.013,ukr,20,clean,Київ і Львів,Київ і Львів,1,0,1,0
+tesseract,0.013,ukr,20,small,Київ і Львів,Київі Львів,0,1,0,1
+tesseract,0.013,ukr,20,blur,Київ і Львів,Київ і Львів,1,0,1,0
+tesseract,0.013,ukr,20,clean,Ще одна спроба,Ще одна спроба,1,0,1,0
+tesseract,0.013,ukr,20,small,Ще одна спроба,Ще одна спроба,1,0,1,0
+tesseract,0.013,ukr,20,blur,Ще одна спроба,Ще одна спроба,1,0,1,0
+tesseract,0.013,ukr,20,clean,Зберегти зміни,Зберегти зміни,1,0,1,0
+tesseract,0.013,ukr,20,small,Зберегти зміни,Зберегти зміни,1,0,1,0
+tesseract,0.013,ukr,20,blur,Зберегти зміни,Зберегти зміни,1,0,1,0
+tesseract,0.013,ukr,20,clean,Ігровий рахунок,Ігровий рахунок,1,0,1,0
+tesseract,0.013,ukr,20,small,Ігровий рахунок,Ігровий рахунок,1,0,1,0
+tesseract,0.013,ukr,20,blur,Ігровий рахунок,Ігровий рахунок,1,0,1,0
+tesseract,0.013,ukr,20,clean,Ґанок,Ганок,0,1,1,0
+tesseract,0.013,ukr,20,small,Ґанок,Ганок,0,1,1,0
+tesseract,0.013,ukr,20,blur,Ґанок,Ганок,0,1,1,0
+tesseract,0.013,ukr,20,clean,Ганок,Ганок,1,0,1,0
+tesseract,0.013,ukr,20,small,Ганок,Ганок,1,0,1,0
+tesseract,0.013,ukr,20,blur,Ганок,Ганок,1,0,1,0
+tesseract,0.013,ukr,20,clean,ґрати,грати,0,1,1,0
+tesseract,0.013,ukr,20,small,ґрати,грати,0,1,1,0
+tesseract,0.013,ukr,20,blur,ґрати,грати,0,1,1,0
+tesseract,0.013,ukr,20,clean,грати,грати,1,0,1,0
+tesseract,0.013,ukr,20,small,грати,грати,1,0,1,0
+tesseract,0.013,ukr,20,blur,грати,грати,1,0,1,0
+tesseract,0.013,eng,20,clean,Little,Little,1,0,1,0
+tesseract,0.013,eng,20,small,Little,Little,1,0,1,0
+tesseract,0.013,eng,20,blur,Little,Little,1,0,1,0
+tesseract,0.013,eng,20,clean,Library,Library,1,0,1,0
+tesseract,0.013,eng,20,small,Library,Library,1,0,1,0
+tesseract,0.013,eng,20,blur,Library,Library,1,0,1,0
+tesseract,0.013,eng,20,clean,Clock,Clock,1,0,1,0
+tesseract,0.013,eng,20,small,Clock,Clock,1,0,1,0
+tesseract,0.013,eng,20,blur,Clock,Clock,1,0,1,0
+tesseract,0.013,eng,20,clean,Full,Full,1,0,1,0
+tesseract,0.013,eng,20,small,Full,Full,1,0,1,0
+tesseract,0.013,eng,20,blur,Full,Full,1,0,1,0
+tesseract,0.013,eng,20,clean,Classic,Classic,1,0,1,0
+tesseract,0.013,eng,20,small,Classic,Classic,1,0,1,0
+tesseract,0.013,eng,20,blur,Classic,Classic,1,0,1,0
+tesseract,0.013,eng,20,clean,Clear,Clear,1,0,1,0
+tesseract,0.013,eng,20,small,Clear,Clear,1,0,1,0
+tesseract,0.013,eng,20,blur,Clear,Clear,1,0,1,0
+tesseract,0.013,codes,20,clean,0Oo,000,0,2,0,2
+tesseract,0.013,codes,20,small,0Oo,000,0,2,0,2
+tesseract,0.013,codes,20,blur,0Oo,000,0,2,0,2
+tesseract,0.013,codes,20,clean,1Il,LIL,0,2,0,2
+tesseract,0.013,codes,20,small,1Il,iit,0,3,0,3
+tesseract,0.013,codes,20,blur,1Il,1Il,1,0,1,0
+tesseract,0.013,codes,20,clean,B88B,B88B,1,0,1,0
+tesseract,0.013,codes,20,small,B88B,B88B,1,0,1,0
+tesseract,0.013,codes,20,blur,B88B,B88B,1,0,1,0
+tesseract,0.013,codes,20,clean,S55S,S55S,1,0,1,0
+tesseract,0.013,codes,20,small,S55S,S55S,1,0,1,0
+tesseract,0.013,codes,20,blur,S55S,s55S,0,1,0,1
+tesseract,0.013,codes,20,clean,01O8B5S,0108B5S,0,1,0,1
+tesseract,0.013,codes,20,small,01O8B5S,0108B5S,0,1,0,1
+tesseract,0.013,codes,20,blur,01O8B5S,0108B5S,0,1,0,1
+tesseract,0.013,codes,20,clean,lI11,11,0,2,0,2
+tesseract,0.013,codes,20,small,lI11,Ui.,0,4,0,4
+tesseract,0.013,codes,20,blur,lI11,ui1,0,3,0,3
+tesseract,0.013,timer,20,clean,00:17,00:17,1,0,1,0
+tesseract,0.013,timer,20,small,00:17,00:17,1,0,1,0
+tesseract,0.013,timer,20,blur,00:17,00:17,1,0,1,0
+tesseract,0.013,timer,20,clean,12:56,12:56,1,0,1,0
+tesseract,0.013,timer,20,small,12:56,12:56,1,0,1,0
+tesseract,0.013,timer,20,blur,12:56,12:56,1,0,1,0
+tesseract,0.013,timer,20,clean,59:06,59:06,1,0,1,0
+tesseract,0.013,timer,20,small,59:06,59:06,1,0,1,0
+tesseract,0.013,timer,20,blur,59:06,59:06,1,0,1,0
+tesseract,0.013,timer,20,clean,34:40,34:40,1,0,1,0
+tesseract,0.013,timer,20,small,34:40,34:40,1,0,1,0
+tesseract,0.013,timer,20,blur,34:40,34:40,1,0,1,0
+tesseract,0.013,timer,20,clean,38:12,38:12,1,0,1,0
+tesseract,0.013,timer,20,small,38:12,38:12,1,0,1,0
+tesseract,0.013,timer,20,blur,38:12,38:12,1,0,1,0
+tesseract,0.013,timer,20,clean,53:19,53:19,1,0,1,0
+tesseract,0.013,timer,20,small,53:19,53:19,1,0,1,0
+tesseract,0.013,timer,20,blur,53:19,53:19,1,0,1,0
+tesseract,0.013,ukr,28,clean,Їжак і ґедзь,Їжак і гедзь,0,1,1,0
+tesseract,0.013,ukr,28,small,Їжак і ґедзь,Їжак і гедзь,0,1,1,0
+tesseract,0.013,ukr,28,blur,Їжак і ґедзь,Їжак і гедзь,0,1,1,0
+tesseract,0.013,ukr,28,clean,Єдність України,Єдність України,1,0,1,0
+tesseract,0.013,ukr,28,small,Єдність України,Єдність України,1,0,1,0
+tesseract,0.013,ukr,28,blur,Єдність України,Єдність України,1,0,1,0
+tesseract,0.013,ukr,28,clean,Київ і Львів,Київ і Львів,1,0,1,0
+tesseract,0.013,ukr,28,small,Київ і Львів,Київ і Львів,1,0,1,0
+tesseract,0.013,ukr,28,blur,Київ і Львів,Київ і Львів,1,0,1,0
+tesseract,0.013,ukr,28,clean,Ще одна спроба,Ще одна спроба,1,0,1,0
+tesseract,0.013,ukr,28,small,Ще одна спроба,Ще одна спроба,1,0,1,0
+tesseract,0.013,ukr,28,blur,Ще одна спроба,Ще одна спроба,1,0,1,0
+tesseract,0.013,ukr,28,clean,Зберегти зміни,Зберегти зміни,1,0,1,0
+tesseract,0.013,ukr,28,small,Зберегти зміни,Зберегти зміни,1,0,1,0
+tesseract,0.013,ukr,28,blur,Зберегти зміни,Зберегти зміни,1,0,1,0
+tesseract,0.013,ukr,28,clean,Ігровий рахунок,Ігровий рахунок,1,0,1,0
+tesseract,0.013,ukr,28,small,Ігровий рахунок,Ігровий рахунок,1,0,1,0
+tesseract,0.013,ukr,28,blur,Ігровий рахунок,Ігровий рахунок,1,0,1,0
+tesseract,0.013,ukr,28,clean,Ґанок,Ганок,0,1,1,0
+tesseract,0.013,ukr,28,small,Ґанок,Ганок,0,1,1,0
+tesseract,0.013,ukr,28,blur,Ґанок,Ганок,0,1,1,0
+tesseract,0.013,ukr,28,clean,Ганок,Ганок,1,0,1,0
+tesseract,0.013,ukr,28,small,Ганок,Ганок,1,0,1,0
+tesseract,0.013,ukr,28,blur,Ганок,Ганок,1,0,1,0
+tesseract,0.013,ukr,28,clean,ґрати,грати,0,1,1,0
+tesseract,0.013,ukr,28,small,ґрати,грати,0,1,1,0
+tesseract,0.013,ukr,28,blur,ґрати,грати,0,1,1,0
+tesseract,0.013,ukr,28,clean,грати,грати,1,0,1,0
+tesseract,0.013,ukr,28,small,грати,грати,1,0,1,0
+tesseract,0.013,ukr,28,blur,грати,грати,1,0,1,0
+tesseract,0.013,eng,28,clean,Little,Little,1,0,1,0
+tesseract,0.013,eng,28,small,Little,Little,1,0,1,0
+tesseract,0.013,eng,28,blur,Little,Little,1,0,1,0
+tesseract,0.013,eng,28,clean,Library,Library,1,0,1,0
+tesseract,0.013,eng,28,small,Library,Library,1,0,1,0
+tesseract,0.013,eng,28,blur,Library,Library,1,0,1,0
+tesseract,0.013,eng,28,clean,Clock,Clock,1,0,1,0
+tesseract,0.013,eng,28,small,Clock,Clock,1,0,1,0
+tesseract,0.013,eng,28,blur,Clock,Clock,1,0,1,0
+tesseract,0.013,eng,28,clean,Full,Full,1,0,1,0
+tesseract,0.013,eng,28,small,Full,Full,1,0,1,0
+tesseract,0.013,eng,28,blur,Full,Full,1,0,1,0
+tesseract,0.013,eng,28,clean,Classic,Classic,1,0,1,0
+tesseract,0.013,eng,28,small,Classic,Classic,1,0,1,0
+tesseract,0.013,eng,28,blur,Classic,Classic,1,0,1,0
+tesseract,0.013,eng,28,clean,Clear,Clear,1,0,1,0
+tesseract,0.013,eng,28,small,Clear,Clear,1,0,1,0
+tesseract,0.013,eng,28,blur,Clear,Clear,1,0,1,0
+tesseract,0.013,codes,28,clean,0Oo,000,0,2,0,2
+tesseract,0.013,codes,28,small,0Oo,000,0,2,0,2
+tesseract,0.013,codes,28,blur,0Oo,000,0,2,0,2
+tesseract,0.013,codes,28,clean,1Il,1IL,0,1,0,1
+tesseract,0.013,codes,28,small,1Il,1Il,1,0,1,0
+tesseract,0.013,codes,28,blur,1Il,1Il,1,0,1,0
+tesseract,0.013,codes,28,clean,B88B,B88B,1,0,1,0
+tesseract,0.013,codes,28,small,B88B,B88B,1,0,1,0
+tesseract,0.013,codes,28,blur,B88B,B88sB,0,1,0,1
+tesseract,0.013,codes,28,clean,S55S,S55S,1,0,1,0
+tesseract,0.013,codes,28,small,S55S,S55S,1,0,1,0
+tesseract,0.013,codes,28,blur,S55S,S55S,1,0,1,0
+tesseract,0.013,codes,28,clean,01O8B5S,0108B5S,0,1,0,1
+tesseract,0.013,codes,28,small,01O8B5S,0108B5S,0,1,0,1
+tesseract,0.013,codes,28,blur,01O8B5S,0108B5S,0,1,0,1
+tesseract,0.013,codes,28,clean,lI11,lI11,1,0,1,0
+tesseract,0.013,codes,28,small,lI11,11,0,2,0,2
+tesseract,0.013,codes,28,blur,lI11,lI11,1,0,1,0
+tesseract,0.013,timer,28,clean,00:17,00:17,1,0,1,0
+tesseract,0.013,timer,28,small,00:17,00:17,1,0,1,0
+tesseract,0.013,timer,28,blur,00:17,00:17,1,0,1,0
+tesseract,0.013,timer,28,clean,12:56,12:56,1,0,1,0
+tesseract,0.013,timer,28,small,12:56,12:56,1,0,1,0
+tesseract,0.013,timer,28,blur,12:56,12:56,1,0,1,0
+tesseract,0.013,timer,28,clean,59:06,59:06,1,0,1,0
+tesseract,0.013,timer,28,small,59:06,59:06,1,0,1,0
+tesseract,0.013,timer,28,blur,59:06,59:06,1,0,1,0
+tesseract,0.013,timer,28,clean,34:40,34:40,1,0,1,0
+tesseract,0.013,timer,28,small,34:40,34:40,1,0,1,0
+tesseract,0.013,timer,28,blur,34:40,34:40,1,0,1,0
+tesseract,0.013,timer,28,clean,38:12,38:12,1,0,1,0
+tesseract,0.013,timer,28,small,38:12,38:12,1,0,1,0
+tesseract,0.013,timer,28,blur,38:12,38:12,1,0,1,0
+tesseract,0.013,timer,28,clean,53:19,53:19,1,0,1,0
+tesseract,0.013,timer,28,small,53:19,53:19,1,0,1,0
+tesseract,0.013,timer,28,blur,53:19,53:19,1,0,1,0

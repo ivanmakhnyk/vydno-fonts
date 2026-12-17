@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vydno · Geometry</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f6fb;color:#161c32;font:15px/1.5 Arial,sans-serif}
+main{width:min(1360px,95vw);margin:26px auto}header,.bar,nav,.legend{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+header{justify-content:space-between}h1{font-size:clamp(28px,4vw,47px);letter-spacing:-.05em;line-height:1;margin:7px 0 16px}
+small,.eyebrow{font-size:12px;color:#475577}.eyebrow{color:#294ace;font-weight:bold;letter-spacing:.14em}
+select,button,input{font:inherit;background:white;border:1px solid #d5daea;border-radius:8px;padding:8px 11px;color:inherit;max-width:100%}
+button,select{cursor:pointer}button:hover,tr:hover{background:#e8edff}button[aria-pressed=true]{color:white;background:#2647ce;border-color:#2647ce}
+label{display:grid;font-size:13px;font-weight:bold;gap:4px}select,input{font-weight:normal;font-size:15px}
+nav{margin:22px 0 16px;gap:6px}.layout{display:grid;grid-template-columns:minmax(0,1.48fr) minmax(0,1fr);gap:18px}
+section,aside{min-width:0;background:white;border:1px solid #d9deea;border-radius:14px;overflow:hidden}
+section .bar{padding:16px;justify-content:space-between}.panel{padding:20px}p{color:#4a5775;margin:8px 0 14px}
+#results{overflow:auto;max-height:62vh;border-top:1px solid #dce1ed}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;white-space:nowrap}
+td,th{padding:8px 14px;text-align:right;border-bottom:1px solid #ebedf4}td:first-child,th:first-child{text-align:left}
+th{background:#f5f7fc;position:sticky;top:0;font-size:12px;color:#465474}td:first-child{font-size:18px;font-weight:600}
+tbody tr{cursor:pointer}tr.selected{background:#e4ebff;color:#1439b9}h2{font-size:26px;letter-spacing:-.02em;margin:4px 0;overflow-wrap:anywhere}
+#preview{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;align-items:flex-end;background:#f3f5fb;border-radius:10px;padding:16px 8px}
+figure{margin:0;text-align:center;max-width:100%;min-width:24%}canvas{image-rendering:pixelated;max-width:100%;vertical-align:bottom;background:white}
+figcaption{font-size:13px;margin-top:8px;color:#4a5775}#stats{font-variant-numeric:tabular-nums}.legend{gap:10px;font-size:12px}.legend b{color:#1745d2}.legend i{font-style:normal;color:#b74517}
+footer{padding:16px 0;color:#596683;font-size:13px}.heat td,.heat th{font:12px Arial;padding:0;min-width:23px;height:23px;text-align:center}
+.heat td:first-child,.heat th:first-child{position:sticky;left:0;background:#f5f7fc;z-index:1}.heat th{z-index:2}.heat th:first-child{z-index:3}
+.heat td:hover,.heat .chosen{outline:2px solid #ed7a35;outline-offset:-2px}#query{width:160px}#more{margin:12px}
+[hidden]{display:none!important}@media(max-width:850px){.layout{grid-template-columns:1fr}aside{grid-row:1}#results{max-height:48vh}.panel{padding:14px}td,th{padding:7px}nav button{font-size:13px}#query{width:130px}}
+</style>
+<main>
+<header><div><div class="eyebrow">VYDNO / TYPE LAB</div><h1>Glyph geometry</h1></div>
+<div class="bar"><label>Typeface<select id="font"></select></label><label>Size<select id="size"></select></label></div></header>
+<div id="stats"></div>
+<nav id="tabs"></nav>
+<div class="layout">
+<section>
+<div class="bar"><select id="filter" aria-label="Filter results"></select><input id="query" type="search" placeholder="Find a glyph" aria-label="Find a glyph"><small id="count"></small></div>
+<div id="results"></div>
+</section>
+<aside><div class="panel">
+<div class="eyebrow">RASTER INSPECTOR</div><h2 id="title"></h2><small id="codes"></small>
+<p id="metrics"></p><div id="preview"></div>
+<p class="legend" id="legend"><b>Blue · first only</b><i>Orange · second only</i>Black · shared ink</p>
+<p id="hint"></p><small id="method"></small>
+</div></aside>
+</div>
+<footer>Measurements refer to this renderer and threshold. A similar shape or a contact flag is a reason to inspect the pair. Human reading accuracy and OCR require separate tests.</footer>
+</main>
+<script>
+const data=@DATA@;
+const $=id=>document.getElementById(id);
+const modes=['Similarity','Sequences','Spacing','Parts & counters','Matrix'];
+let mode=0, font, page, chosen, limit=120;
+function element(parent,type,text){
+ const e=document.createElement(type); parent.append(e); if(text!=null)e.textContent=text; return e;
+}
+function options(id,values){$(id).replaceChildren(...values.map((v,i)=>new Option(v,i)))}
+options('font',data.fonts.map(f=>f.name));
+options('size',data.fonts[0].results.map(r=>r.size+' px'));
+const code=t=>[...t].map(c=>'U+'+c.codePointAt(0).toString(16).toUpperCase().padStart(4,'0')).join(' ');
+function preview(names){
+ const images=names.map(n=>{const [w,y,pivot,s]=page.pixels[n],p=atob(s);return {w,y,pivot,p,h:p.length/w}});
+ const top=Math.min(...images.map(i=>i.y)),bottom=Math.max(...images.map(i=>i.y+i.h));
+ const origin=Math.max(...images.map(i=>i.pivot))+2;
+ const w=origin+Math.max(...images.map(i=>i.w-i.pivot))+2,h=bottom-top+4;
+ function value(i,x,y){
+  const img=images[i];x-=origin-img.pivot;y-=img.y-top+2;
+  return x>=0&&x<img.w&&y>=0&&y<img.h?img.p.charCodeAt(y*img.w+x):0;
+ }
+ $('preview').replaceChildren();
+ for(let k=0;k<(names.length===2?3:1);k++){
+  const fig=element($('preview'),'figure'),c=element(fig,'canvas');
+  c.width=w;c.height=h;c.style.width=Math.min(w*8,names.length===2?132:300)+'px';
+  const ctx=c.getContext('2d');
+  for(let y=0;y<h;y++)for(let x=0;x<w;x++){
+   if(k===2){
+    const a=value(0,x,y)>=data.threshold,b=value(1,x,y)>=data.threshold;
+    ctx.fillStyle=a?(b?'#131a30':'#2754e8'):(b?'#ef752b':'white');
+   }else{const level=255-value(k,x,y);ctx.fillStyle='rgb('+[level,level,level].join(',')+')'}
+   ctx.fillRect(x,y,1,1);
+  }
+  element(fig,'figcaption',k===2?'Overlap':names[k]);
+ }
+ $('legend').hidden=names.length!==2;
+}
+function inspect(row,node){
+ if(chosen)chosen.classList.remove('selected','chosen');
+ chosen=node;node.classList.add(mode===4?'chosen':'selected');
+ const [a,b,c,d,e,f,g,h,i]=row;
+ const names=mode===2||mode===3?[a]:[a,b];
+ $('title').textContent=names.join('  /  ');
+ $('codes').textContent=names.map(code).join('     ·     ');
+ preview(names);
+ if(mode===2){
+  $('metrics').textContent='Advance '+b+' px · Kerning '+c+' px · Gap '+(d??'n/a')+' px';
+  $('hint').textContent='Status: '+f+'. Parts lost: '+e+'. Inspect the actual shaped pair above.';
+  $('method').textContent='Gap estimates the narrowest horizontal separation on rows with ink from both glyphs. Edge contacts persist with four-way connectivity. Diagonal contacts need eight-way connectivity. A tiny disappearing detail can also reduce the part count.';
+ }else if(mode===3){
+  $('metrics').textContent='Parts '+h+' → '+f+' · Counters '+i+' → '+g;
+  $('hint').textContent='Advance '+c+' px · Ink margins '+d+' / '+e+' px';
+  $('method').textContent='The first count is measured at 128 px. Counters are enclosed areas of background. Compare the same symbol at other sizes.';
+ }else{
+  $('metrics').textContent='IoU '+(d??'n/a')+' · SSIM '+(e??'—')+' · Hausdorff '+(f==null?'—':f+' px');
+  $('hint').textContent=mode===4?'The matrix shows ink overlap rounded to whole percentages. Scores for selected neighbors include two additional measurements.':'Higher IoU and SSIM indicate greater similarity. Lower Hausdorff distance means the furthest ink pixel lies closer to the other mask.';
+  $('method').textContent='Grayscale rasters are horizontally centered on a shared baseline. Alignment uses the visible mask at a threshold of '+data.threshold+'/255. Shared shapes have identical tight ink at 128 px.';
+ }
+}
+function matrix(){
+ const chars=[...data.groups[$('filter').selectedOptions[0].text]].filter(c=>font.chars.includes(c));
+ const raw=atob(page.heat),table=element($('results'),'table'); table.className='heat';
+ const head=table.createTHead().insertRow();element(head,'th','%');chars.forEach(c=>element(head,'th',c));
+ const body=table.createTBody();$('count').textContent=chars.length+' × '+chars.length;
+ for(const a of chars){
+  const tr=body.insertRow();tr.insertCell().textContent=a;
+  for(const b of chars){
+   const cell=tr.insertCell(),v=raw.charCodeAt(font.chars.indexOf(a)*font.chars.length+font.chars.indexOf(b));
+   cell.textContent=v===255?'–':v;cell.title=a+' / '+b;cell.style.background=v===255?'#eee':'hsl(225 72% '+(98-v*.57)+'%)';
+   if(v>60&&v!==255)cell.style.color='white';
+   cell.onclick=()=>{
+    const r=page.pairs.find(r=>r[0]===a&&r[1]===b||r[0]===b&&r[1]===a);
+    inspect(r?[a,b,...r.slice(2)]:[a,b,'',v===255?null:v/100],cell);
+   };
+   if(!chosen&&a!==b)cell.click();
+  }
+ }
+}
+function render(){
+ const box=$('results');box.replaceChildren();chosen=null;
+ const filter=$('filter').selectedOptions[0].text,q=$('query').value;
+ let rows,head;
+ if(mode===4){matrix();if(!chosen){$('title').textContent='No pairs';$('preview').replaceChildren();$('legend').hidden=true;for(const id of ['metrics','hint','method','codes'])$(id).textContent=''}return}
+ if(mode<2){
+  rows=page.pairs.filter(([a,b,k])=>mode===1?k==='sequence':k!=='sequence'&&(filter==='Distinct at 128 px'?k!=='shared':k===filter));
+  head=['Pair','Class','IoU','SSIM','HD px'];
+ }else if(mode===2){
+  rows=page.spacing.filter(r=>filter==='Flagged & probes'||r[5]===filter.split(' ')[0]);
+  head=['Pair','Width','Kern','Gap','Lost','Status'];
+ }else{
+  rows=page.changes;head=['Glyph','Parts','Counters'];
+ }
+ rows=rows.filter(r=>!q||(mode<2?[r[0],r[1],r[0]+r[1],r[1]+r[0]]:[r[0]]).some(t=>t.includes(q)));
+ $('count').textContent=rows.length+' rows';
+ const table=element(box,'table'),tr=table.createTHead().insertRow();
+ head.forEach(label=>element(tr,'th',label));
+ const body=table.createTBody();
+ for(const r of rows.slice(0,limit)){
+  const item=body.insertRow(),values=mode<2?[r[0]+' / '+r[1],...r.slice(2)]:mode===2?r:[r[0],r[7]+' → '+r[5],r[8]+' → '+r[6]];
+  values.forEach(t=>item.insertCell().textContent=t??'—');
+  item.tabIndex=0;item.onclick=()=>inspect(r,item);
+  item.onkeydown=e=>{if(e.key==='Enter')item.click()};
+  if(!chosen)item.click();
+ }
+ if(rows.length>limit){const more=element(box,'button','Show more');more.id='more';more.onclick=()=>{limit+=120;render()}}
+ if(!chosen){$('title').textContent='No matches';$('preview').replaceChildren();$('legend').hidden=true;for(const id of ['metrics','hint','method','codes'])$(id).textContent=''}
+}
+function change(){
+ font=data.fonts[+$('font').value]; page=font.results[+$('size').value];
+ $('stats').textContent=font.count+' visible characters · '+font.missing+' missing · '+page.tested.toLocaleString('en-US')+' spacing pairs · '+page.spacing.filter(r=>['edge','diagonal'].includes(r[5])).length+' possible joins · '+page.changes.length+' changes in parts or counters';
+ limit=120;render();
+}
+function select(i){
+ mode=i;[...$('tabs').children].forEach((b,j)=>b.setAttribute('aria-pressed',j===i));
+ options('filter',[['Distinct at 128 px','watch','nearest','shared'],['Sequences'],['Flagged & probes','edge','diagonal','tight','clear probes'],['Changes'],Object.keys(data.groups)][i]);
+ $('filter').hidden=i===1||i===3;$('query').hidden=i===4;$('query').value='';change();
+}
+modes.forEach((name,i)=>element($('tabs'),'button',name).onclick=()=>select(i));
+for(const id of ['font','size','filter'])$(id).onchange=change;
+$('query').oninput=change;select(0);
+</script>
+</html>
