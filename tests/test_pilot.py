@@ -14,6 +14,13 @@ REQUIRED = " +-./0123456789:BHIOPVacdilnoxyІВНОРЧадикносухії"
 
 
 class PilotChecks(unittest.TestCase):
+    def test_spaces(self):
+        for path in (TTF, WOFF):
+            with TTFont(path) as font:
+                cmap = font.getBestCmap()
+                self.assertEqual([font["hmtx"][cmap[c]][0] for c in (32, 160, 8239)],
+                                 [320, 320, 225])
+
     def test_playground_catalog(self):
         data = (OUT / "fonts.js").read_text(encoding="utf-8")
         catalog = json.loads(data.removeprefix("const catalog = ").strip().removesuffix(";"))
@@ -122,6 +129,27 @@ class PilotChecks(unittest.TestCase):
                     width, left = font["hmtx"][name]
                     self.assertGreaterEqual(left, 44, ch)
                     self.assertGreaterEqual(width - font["glyf"][name].xMax, 44, ch)
+
+    @unittest.skipUnless(features.check("raqm"), "Requires RAQM")
+    def test_class_kerning(self):
+        face = ImageFont.truetype(str(TTF), 1000)
+        with TTFont(TTF) as font:
+            cmap = font.getBestCmap()
+            def gap(pair):
+                a, b = [font["glyf"][cmap[ord(c)]] for c in pair]
+                return face.getlength(pair) - face.getlength(pair[1]) - a.xMax + b.xMin
+
+            for pair, low, high in [
+                ("Ту", 25, 40), ("Уд", 25, 40), ("РА", 35, 50),
+                ("Гр", 60, 80), ("Т.", 20, 50), ("Г.", 20, 50), ("Tó", 27, 31),
+            ]:
+                self.assertTrue(low <= gap(pair) <= high, (pair, gap(pair)))
+            self.assertEqual(gap("To"), gap("Tó"))
+            for first in "ТГУРTVWYP":
+                for mark in ".,":
+                    self.assertLess(gap(first + mark), 50)
+            for pair in ("Tö", "Tō", "Tę", "Уг", "Уґ", "Уа", "Ур"):
+                self.assertLess(face.getlength(pair), face.getlength(pair, features=["-kern"]), pair)
 
     @unittest.skipUnless(features.check("raqm"), "Requires RAQM")
     def test_pair_adjustments_preserve_timer_widths(self):

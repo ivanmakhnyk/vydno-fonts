@@ -48,6 +48,10 @@ IoU divides shared ink pixels by the union. SSIM uses grayscale pixels with a 7 
 
 For spacing, the kerning column is the shaped advance minus the sum of individual advances. The minimum gap estimates blank pixels across shared scanlines using the rounded origin of the second glyph. A negative value indicates overlap of horizontal extents. A blank indicates no shared ink row. The count of lost parts uses the actual shaped pair. A loss with eight-way connectivity is labeled edge if it also occurs with four-way connectivity, or diagonal otherwise. A zero or negative gap without part loss is tight. Kerning, raster rounding and disappearing details can affect these flags. A diagonal contact can occur even with a positive horizontal gap. Treat flags as review candidates, not a measure of recognition accuracy.
 
+## Pilot 0.014
+
+The spacing set now includes pairs from the kerning classes and explicit accent checks. See the [spacing study](pilot-0.014.md) for counts and measurements.
+
 ## Pilot 0.013
 
 See the [comparison with 0.012](pilot-0.013.md) for updated contact counts, similarity scores, and OCR results.

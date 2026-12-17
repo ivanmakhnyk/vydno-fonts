@@ -75,13 +75,14 @@ class GeometryChecks(unittest.TestCase):
 
     @unittest.skipUnless(features.check("raqm"), "Requires RAQM")
     def test_pilot_small_size_separation(self):
-        pairs = "AA АА VV ТТ тт уу ff 44 8B 5S 2/".split()
+        pairs = "AA АА VV ТТ тт уу ff 44 8B 5S 2/ Ту Уд РА Гр Т. Г. To Tó Тї Гї Tï Tö Tō".split()
         for px in (12, 16, 20, 28):
             font = geo.ImageFont.truetype(str(geo.FONTS[0]), px)
             for pair in pairs:
                 with self.subTest(px=px, pair=pair):
                     image = geo.raster(font, pair)[0]
-                    self.assertEqual(geo.topology(image >= 128)[0], 2)
+                    expected = sum(geo.topology(geo.raster(font, c)[0] >= 128)[0] for c in pair)
+                    self.assertEqual(geo.topology(image >= 128)[0], expected)
 
     @unittest.skipUnless(features.check("raqm"), "Requires RAQM")
     def test_report_for_subset(self):
