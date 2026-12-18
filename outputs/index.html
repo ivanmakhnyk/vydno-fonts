@@ -5,15 +5,16 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Vydno · Type playground</title>
 <meta name="description" content="Compare Vydno families with open fonts for interface labels, timers and scores. Test size, spacing and contrast in your browser.">
-<link rel="stylesheet" href="playground.css?v=50">
-<script defer src="fonts.js?v=50"></script>
-<script defer src="playground.js?v=50"></script>
+<link rel="stylesheet" href="playground.css?v=50d">
+<script defer src="fonts.js?v=50d"></script>
+<script defer src="downloads/catalog.js?v=50d"></script>
+<script defer src="playground.js?v=50d"></script>
 </head>
 <body>
 <header class="wrap">
   <a class="brand" href="./"><span>0</span>Vydno</a>
   <nav><a href="Vydno.html">Specimen</a><a href="glyphs.html">Glyphs</a><a href="https://github.com/ivanmakhnyk/vydno-fonts">GitHub ↗</a>
-  <a class="download" href="VydnoPilot-Regular.ttf" download>↓ Pilot TTF</a></nav>
+  <button id="getFonts" class="download">↓ Download fonts</button></nav>
 </header>
 <main class="wrap">
   <section class="intro">
@@ -86,5 +87,24 @@
   <a href="reference/ptsans/OFL.txt">PT Sans</a>
   <a href="reference/ibmplexmono/OFL.txt">IBM Plex Mono</a>
 </footer>
+<dialog id="downloads" aria-labelledby="downloadTitle">
+  <form method="dialog"><button aria-label="Close downloads">×</button></form>
+  <h2 id="downloadTitle">Download fonts</h2>
+  <p>Get all four families and Pilot, or choose one file below.</p>
+  <a id="allZip" class="download" download>↓ Download all (.zip)</a>
+  <hr>
+  <label>Family<select id="familyChoice"></select></label>
+  <div class="fileOptions">
+    <label>Type<select id="fontType"><option>Variable</option><option>Static</option></select></label>
+    <label>Format<select id="fontFormat"><option>TTF</option><option>WOFF2</option></select></label>
+  </div>
+  <label>Style<select id="fontStyle"></select></label>
+  <p id="fileHint"></p>
+  <a id="singleFile" class="download" download></a>
+  <a id="familyZip" download></a>
+  <hr>
+  <p>Free for personal and commercial use under the <a href="https://openfontlicense.org/open-font-license-official-text/">SIL Open Font License 1.1</a>. Include <a href="OFL.txt">the license</a> when redistributing fonts.</p>
+  <a href="https://github.com/ivanmakhnyk/vydno-fonts/releases">GitHub Releases ↗</a>
+</dialog>
 </body>
 </html>

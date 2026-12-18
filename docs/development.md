@@ -98,3 +98,9 @@ Check the [live playground](https://ivanmakhnyk.github.io/vydno-fonts/) after th
 | Game HUD | Weight, background, video compression, and size | Measure human response time and errors separately from OCR and vision model accuracy |
 
 For human testing, we plan to show random values briefly, alternate between unlabeled fonts, and record accuracy and response time. We will also compare digits at equal visible heights. Include the new families in future human trials.
+
+## Font downloads
+
+Run `python src/build.py` to refresh the six reproducible ZIPs and the browser manifest in `outputs/downloads`. Commit them alongside the matching binaries. Each archive contains only Vydno fonts and the OFL. The family version and Pilot reference version are independent.
+
+After merging, pushing a new version tag such as `v0.051` triggers the release workflow. It checks the tagged archives against the fonts and drafts a GitHub Release. Review the assets and release notes before publishing. Pages deployment remains separate.
