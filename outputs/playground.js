@@ -95,7 +95,9 @@ function applyFace(row) {
   row.name.textContent = row.synthetic ? font.name :
     font.name.replace(/ Regular$/, "") + (style ? (bold ? " Bold" : "") + (italic ? " Italic" : "") : "");
   row.coverage = face.coverage || font.coverage;
-  preview.style.fontWeight = bold ? 700 : 400;
+  const weight = face.variable ? Number(byId("weight").value) : (bold ? 700 : 400);
+  if (weight > 400 && weight < 700) row.name.textContent += " · " + weight;
+  preview.style.fontWeight = weight;
   preview.style.fontStyle = italic ? "italic" : "normal";
   preview.style.fontSynthesis = row.synthetic ? "weight style" : "none";
   if (row.key === key) return updateStatus(row);
@@ -105,7 +107,7 @@ function applyFace(row) {
   updateStatus(row);
   if (!row.faces.has(key)) {
     const family = "Sample" + row.index + "_" + row.faces.size;
-    const resource = new FontFace(family, 'url("' + key + (font.vydno ? "?v=17" : "") + '")', {
+    const resource = new FontFace(family, 'url("' + key + (font.vydno ? "?v=50" : "") + '")', {
       weight: face.variable ? "400 700" : (bold && !row.synthetic ? "700" : "400"),
       style: italic && !row.synthetic ? "italic" : "normal"
     });
@@ -239,18 +241,25 @@ function setTheme(tone) {
 }
 
 const pressed = id => byId(id).getAttribute("aria-pressed") === "true";
+byId("weight").oninput = () => {
+  byId("bold").setAttribute("aria-pressed", String(byId("weight").value === "700"));
+  setStyles();
+};
 function setStyles() {
+  byId("weightValue").value = byId("weight").value;
   board.classList.toggle("underline", pressed("underline"));
   rows.forEach(applyFace);
 }
 for (const button of byId("styles").children) {
   button.onclick = () => {
     button.setAttribute("aria-pressed", String(!pressed(button.id)));
+    if (button.id === "bold") byId("weight").value = pressed("bold") ? 700 : 400;
     setStyles();
   };
 }
 
 function reset() {
+  byId("weight").value = 400;
   sample.value = presets.Digits;
   byId("size").value = Math.min(96, Math.floor((byId("rows").clientWidth - 54) / 6.5));
   byId("tracking").value = 0;

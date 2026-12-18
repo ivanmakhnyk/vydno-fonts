@@ -13,7 +13,7 @@ python -m venv .venv
 .\.venv\Scripts\python.exe -m unittest discover -s tests -v
 ```
 
-The build writes the Pilot TTF and WOFF2, copies the license, embeds the WOFF2 in `outputs/Vydno.html`, and generates the playground catalog in `outputs/fonts.js`. It reads the final WOFF2 to build `outputs/glyph-data.js` for the [Glyphs page](https://ivanmakhnyk.github.io/vydno-fonts/glyphs.html). It leaves the static site source files and reference fonts in place.
+The build generates [the four 0.050 families](family-050.md) under `outputs/family`. The build writes the Pilot TTF and WOFF2, copies the license, embeds the WOFF2 in `outputs/Vydno.html`, and generates the playground catalog in `outputs/fonts.js`. It reads the final WOFF2 to build `outputs/glyph-data.js` for the [Glyphs page](https://ivanmakhnyk.github.io/vydno-fonts/glyphs.html). It leaves the static site source files and reference fonts in place.
 
 ## Geometric analysis
 
@@ -90,10 +90,11 @@ Check the [live playground](https://ivanmakhnyk.github.io/vydno-fonts/) after th
 | 0.013 · complete | Letter spacing, pair kerning, digits and diacritics | [Geometry and recognition results](pilot-0.013.md) |
 | 0.014 · complete | Word spacing and [kerning classes](../src/kerning.py) | [Spacing study and held-out game lines](pilot-0.014.md) |
 | 0.015 · complete | Optional spacing profiles | [OCR and participant study](pilot-0.015.md) |
-| 0.017 · draft | Narrower code zero and distinct label digits | [OCR comparison](pilot-0.017.md) |
+| 0.050 · preview | Four families and six variable fonts | [Family comparison](family-050.md) |
+| 0.017 | Narrower code zero and distinct label digits | [OCR comparison](pilot-0.017.md) |
 | 0.016 · draft | Optional narrow zero and wider word spacing | [Paired challenge and regression checks](pilot-0.016.md) |
 | Ukrainian UI | Review spacing and punctuation in context | Check buttons, settings, and notifications for font fallback |
 | Latin | Review Polish accents and mixed-script identifiers | Test words and codes separately and group errors by character pair |
 | Game HUD | Weight, background, video compression, and size | Measure human response time and errors separately from OCR and vision model accuracy |
 
-For human testing, we plan to show random values briefly, alternate between unlabeled fonts, and record accuracy and response time. We will also compare digits at equal visible heights. Test results will guide whether to develop separate UI and HUD styles. Monospaced and variable versions are still under consideration.
+For human testing, we plan to show random values briefly, alternate between unlabeled fonts, and record accuracy and response time. We will also compare digits at equal visible heights. Include the new families in future human trials.

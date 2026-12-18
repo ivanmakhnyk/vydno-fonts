@@ -4,7 +4,22 @@ Vydno is a typeface for interfaces and games. It explores two questions. Can a p
 
 **[Try the font playground](https://ivanmakhnyk.github.io/vydno-fonts/)** · [Browse glyphs](https://ivanmakhnyk.github.io/vydno-fonts/glyphs.html) · [Download TTF](https://ivanmakhnyk.github.io/vydno-fonts/VydnoPilot-Regular.ttf) · [Download WOFF2](https://ivanmakhnyk.github.io/vydno-fonts/VydnoPilot-Regular.woff2)
 
-## Try Vydno Pilot 0.017
+## Vydno 0.050 family preview
+
+[View all styles and test results](docs/family-050.md) · [Download TTF and WOFF2](outputs/family)
+
+Choose [Sans](outputs/family/Sans) for reading, [UI](outputs/family/UI) for compact controls, [HUD](outputs/family/HUD) for game overlays or [Mono](outputs/family/Mono) for aligned code and data. Each includes Regular, Medium, SemiBold, Bold and a continuous weight range from 400 to 700. Sans and Mono also include italics across the same range.
+
+```css
+@font-face {
+  font-family: "Vydno UI";
+  src: url("family/UI/VydnoUI-Variable.woff2") format("woff2");
+  font-weight: 400 700;
+}
+button { font: 550 16px/1.3 "Vydno UI", sans-serif; }
+```
+
+## Pilot 0.017 reference
 
 The [optional spacing profiles](docs/pilot-0.017.md) target mixed identifiers, scaled timers and short labels. Enable one at a time in the playground or with CSS, for example `font-feature-settings: "ss03" 1` for timers. The default spacing remains unchanged.
 

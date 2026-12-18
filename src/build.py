@@ -16,6 +16,7 @@ from fontTools.pens.ttGlyphPen import TTGlyphPen
 from fontTools.svgLib.path import parse_path
 
 from outlines import GLYPHS, CAP, X_HEIGHT
+import family
 import cyrillic
 import symbols
 import western
@@ -67,6 +68,13 @@ def build_catalog():
     catalog = []
     references = sorted(OUT.glob("reference/*/regular.ttf"),
                         key=lambda p: (not p.parent.name.startswith("roboto"), p))
+    for kind, design in family.DESIGNS.items():
+        folder = OUT / "family" / kind
+        row = face_info(folder / f"Vydno{kind}-Variable.woff2")
+        row.update(vydno=True, styles={})
+        if design.italic:
+            row["styles"]["italic"] = face_info(folder / f"Vydno{kind}-ItalicVariable.woff2")
+        catalog.append(row)
     for path in [*sorted(OUT.glob("Vydno*.woff2")), *references]:
         row = face_info(path)
         row.update(vydno=path.parent == OUT, styles={})
@@ -201,6 +209,7 @@ def build():
     font.flavor = "woff2"
     web = OUT / "VydnoPilot-Regular.woff2"
     font.save(web)
+    family.generate(OUT, compile_outline, GLYPHS)
     build_inventory(web)
     template = Path(__file__).with_name("specimen.html")
     page = template.read_text(encoding="utf-8")
