@@ -6,6 +6,8 @@ Vydno is a typeface for interfaces and games. It explores two questions. Can a p
 
 ## Vydno 0.050 family preview
 
+[Download all fonts (ZIP)](https://github.com/ivanmakhnyk/vydno-fonts/releases/download/v0.050/Vydno-All-0.050.zip) · [Browse releases](https://github.com/ivanmakhnyk/vydno-fonts/releases)
+
 [View all styles and test results](docs/family-050.md) · [Download TTF and WOFF2](outputs/family)
 
 Choose [Sans](outputs/family/Sans) for reading, [UI](outputs/family/UI) for compact controls, [HUD](outputs/family/HUD) for game overlays or [Mono](outputs/family/Mono) for aligned code and data. Each includes Regular, Medium, SemiBold, Bold and a continuous weight range from 400 to 700. Sans and Mono also include italics across the same range.

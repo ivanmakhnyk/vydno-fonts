@@ -17,6 +17,7 @@ from fontTools.svgLib.path import parse_path
 
 from outlines import GLYPHS, CAP, X_HEIGHT
 import family
+from packages import package
 import cyrillic
 import symbols
 import western
@@ -210,6 +211,7 @@ def build():
     web = OUT / "VydnoPilot-Regular.woff2"
     font.save(web)
     family.generate(OUT, compile_outline, GLYPHS)
+    package(OUT, VERSION)
     build_inventory(web)
     template = Path(__file__).with_name("specimen.html")
     page = template.read_text(encoding="utf-8")

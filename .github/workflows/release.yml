@@ -1,0 +1,32 @@
+name: Prepare font release
+on:
+  push:
+    tags: ['v[0-9]*']
+permissions:
+  contents: write
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify the tagged archives
+        run: |
+          test -f "outputs/downloads/Vydno-All-${GITHUB_REF_NAME#v}.zip"
+          python3 -m unittest discover -s tests -p test_downloads.py
+      - name: Draft release for review
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 - <<'PY'
+          import json, os, pathlib, subprocess
+          folder = pathlib.Path("outputs/downloads")
+          data = json.loads((folder/"catalog.js").read_text().strip().split("=", 1)[1][:-1])
+          files = [data["all"], *(f["zip"] for f in data["families"].values())]
+          tag = os.environ["GITHUB_REF_NAME"]
+          assert files[0] == "Vydno-All-" + tag[1:] + ".zip"
+          subprocess.run(["gh", "release", "create", tag, "--verify-tag", "--draft",
+                          "--title", "Vydno " + tag, "--generate-notes",
+                          *(str(folder/name) for name in files)], check=True)
+          PY
