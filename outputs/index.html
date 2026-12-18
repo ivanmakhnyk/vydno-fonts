@@ -4,16 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Vydno · Type playground</title>
-<meta name="description" content="Compare Vydno Pilot with open fonts for interface labels, timers and scores. Test size, spacing and contrast in your browser.">
-<link rel="stylesheet" href="playground.css?v=17">
-<script defer src="fonts.js?v=17"></script>
-<script defer src="playground.js?v=17"></script>
+<meta name="description" content="Compare Vydno families with open fonts for interface labels, timers and scores. Test size, spacing and contrast in your browser.">
+<link rel="stylesheet" href="playground.css?v=50">
+<script defer src="fonts.js?v=50"></script>
+<script defer src="playground.js?v=50"></script>
 </head>
 <body>
 <header class="wrap">
   <a class="brand" href="./"><span>0</span>Vydno</a>
   <nav><a href="Vydno.html">Specimen</a><a href="glyphs.html">Glyphs</a><a href="https://github.com/ivanmakhnyk/vydno-fonts">GitHub ↗</a>
-  <a class="download" href="VydnoPilot-Regular.ttf" download>↓ Download TTF</a></nav>
+  <a class="download" href="VydnoPilot-Regular.ttf" download>↓ Pilot TTF</a></nav>
 </header>
 <main class="wrap">
   <section class="intro">
@@ -31,6 +31,8 @@
         <button id="italic" aria-pressed="false"><i>I</i> Italic</button>
         <button id="underline" aria-pressed="false"><u>U</u> Underline</button>
       </div>
+      <div class="line"><label for="weight">Variable weight</label><output id="weightValue" for="weight">400</output></div>
+      <input id="weight" type="range" min="400" max="700" value="400">
       <div class="controls">
         <div><div class="line"><label for="size">Font size</label><output id="px" for="size"></output></div>
         <input id="size" type="range" min="10" max="140" value="80"></div>
@@ -68,10 +70,14 @@
   </div>
 </main>
 <footer class="wrap">
-  <div><strong>Vydno Pilot</strong> · 0.017 · 798 characters</div>
-  <a href="VydnoPilot-Regular.ttf" download>TTF ↓</a>
+  <div><strong>Vydno 0.050</strong> · Pilot 0.017 · 798 characters</div>
+  <a href="family/Sans/VydnoSans-Variable.ttf" download>Sans VF ↓</a>
+  <a href="family/UI/VydnoUI-Variable.ttf" download>UI VF ↓</a>
+  <a href="family/HUD/VydnoHUD-Variable.ttf" download>HUD VF ↓</a>
+  <a href="family/Mono/VydnoMono-Variable.ttf" download>Mono VF ↓</a>
+  <a href="VydnoPilot-Regular.ttf" download>Pilot TTF ↓</a>
   <a href="Vydno.html">Interactive specimen</a>
-  <a href="VydnoPilot-Regular.woff2" download>WOFF2 ↓</a>
+  <a href="VydnoPilot-Regular.woff2" download>Pilot WOFF2 ↓</a>
   <a href="OFL.txt">Vydno license</a>
   <a href="reference/roboto/OFL.txt">Roboto</a>
   <a href="reference/robotomono/OFL.txt">Roboto Mono</a>

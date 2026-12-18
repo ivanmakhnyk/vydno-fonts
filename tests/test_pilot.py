@@ -52,7 +52,8 @@ class PilotChecks(unittest.TestCase):
         data = (OUT / "fonts.js").read_text(encoding="utf-8")
         catalog = json.loads(data.removeprefix("const catalog = ").strip().removesuffix(";"))
         self.assertEqual({row["file"] for row in catalog if row["vydno"]},
-                         {file.name for file in OUT.glob("Vydno*.woff2")})
+                         {file.relative_to(OUT).as_posix() for file in
+                          [*OUT.glob("Vydno*.woff2"), *OUT.glob("family/*/*-Variable.woff2")]})
         references = [row["file"] for row in catalog if not row["vydno"]]
         self.assertEqual(references[0], "reference/roboto/regular.ttf")
         for family in ("roboto", "robotomono", "robotocondensed", "inter", "ptsans", "ibmplexmono"):

@@ -1,0 +1,41 @@
+engine,font,group,attempts,exact,edits,characters,cer,accepted,adjusted_edits,adjusted_cer
+tesseract,Vydno HUD Regular,ukr,160,100,69,1632,0.042279,143,21,0.012868
+tesseract,Vydno HUD Regular,eng,96,94,2,544,0.003676,94,2,0.003676
+tesseract,Vydno HUD Regular,codes,96,19,158,400,0.395,19,158,0.395
+tesseract,Vydno HUD Regular,timer,96,88,16,480,0.033333,88,16,0.033333
+tesseract,Vydno Mono Regular,ukr,160,109,57,1632,0.034926,155,9,0.005515
+tesseract,Vydno Mono Regular,eng,96,94,2,544,0.003676,94,2,0.003676
+tesseract,Vydno Mono Regular,codes,96,20,143,400,0.3575,20,143,0.3575
+tesseract,Vydno Mono Regular,timer,96,89,12,480,0.025,89,12,0.025
+tesseract,Vydno Sans Regular,ukr,160,104,62,1632,0.03799,151,14,0.008578
+tesseract,Vydno Sans Regular,eng,96,90,6,544,0.011029,90,6,0.011029
+tesseract,Vydno Sans Regular,codes,96,24,157,400,0.3925,24,157,0.3925
+tesseract,Vydno Sans Regular,timer,96,88,9,480,0.01875,88,9,0.01875
+tesseract,Vydno UI Regular,ukr,160,100,71,1632,0.043505,145,23,0.014093
+tesseract,Vydno UI Regular,eng,96,90,6,544,0.011029,90,6,0.011029
+tesseract,Vydno UI Regular,codes,96,20,154,400,0.385,20,154,0.385
+tesseract,Vydno UI Regular,timer,96,80,26,480,0.054167,80,26,0.054167
+tesseract,Vydno Pilot Regular,ukr,160,103,68,1632,0.041667,150,20,0.012255
+tesseract,Vydno Pilot Regular,eng,96,91,5,544,0.009191,91,5,0.009191
+tesseract,Vydno Pilot Regular,codes,96,27,145,400,0.3625,27,145,0.3625
+tesseract,Vydno Pilot Regular,timer,96,88,9,480,0.01875,88,9,0.01875
+tesseract,Roboto Regular,ukr,160,102,79,1632,0.048407,135,33,0.020221
+tesseract,Roboto Regular,eng,96,84,24,544,0.044118,84,24,0.044118
+tesseract,Roboto Regular,codes,96,24,162,400,0.405,24,162,0.405
+tesseract,Roboto Regular,timer,96,79,23,480,0.047917,79,23,0.047917
+tesseract,Inter Regular,ukr,160,98,92,1632,0.056373,135,45,0.027574
+tesseract,Inter Regular,eng,96,87,19,544,0.034926,87,19,0.034926
+tesseract,Inter Regular,codes,96,19,185,400,0.4625,19,185,0.4625
+tesseract,Inter Regular,timer,96,82,22,480,0.045833,82,22,0.045833
+tesseract,Roboto Mono Regular,ukr,160,106,61,1632,0.037377,151,13,0.007966
+tesseract,Roboto Mono Regular,eng,96,96,0,544,0.0,96,0,0.0
+tesseract,Roboto Mono Regular,codes,96,18,188,400,0.47,18,188,0.47
+tesseract,Roboto Mono Regular,timer,96,67,31,480,0.064583,67,31,0.064583
+tesseract,JetBrains Mono Regular,ukr,160,109,55,1632,0.033701,155,7,0.004289
+tesseract,JetBrains Mono Regular,eng,96,95,1,544,0.001838,95,1,0.001838
+tesseract,JetBrains Mono Regular,codes,96,20,144,400,0.36,20,144,0.36
+tesseract,JetBrains Mono Regular,timer,96,87,13,480,0.027083,87,13,0.027083
+tesseract,IBM Plex Sans Regular,ukr,160,99,90,1632,0.055147,134,44,0.026961
+tesseract,IBM Plex Sans Regular,eng,96,86,10,544,0.018382,86,10,0.018382
+tesseract,IBM Plex Sans Regular,codes,96,20,158,400,0.395,20,158,0.395
+tesseract,IBM Plex Sans Regular,timer,96,90,8,480,0.016667,90,8,0.016667
