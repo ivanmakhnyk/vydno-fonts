@@ -72,6 +72,12 @@ function addFont(font, index) {
   const head = element("div", article, "rowHead");
   const number = element("span", head, "number", String(index + 1).padStart(2,"0"));
   const name = element("span", head, "", font.name);
+  if (font.vydno) {
+    const kind = font.name.split(" ")[1];
+    const get = element("button", head, "rowDownload", "↓ Download");
+    get.setAttribute("aria-label", "Download Vydno " + kind);
+    get.onclick = () => openDownloads(kind);
+  }
   const badge = element("span", head, "badge");
   const scroll = element("div", article, "scroll");
   const preview = element("div", scroll, "preview");
@@ -276,6 +282,53 @@ function reset() {
   setStyles();
   updateText();
 }
+
+const familyChoice = byId("familyChoice");
+const fontType = byId("fontType");
+const fontStyle = byId("fontStyle");
+const fontFormat = byId("fontFormat");
+byId("allZip").href = "downloads/" + downloads.all;
+for (const kind of Object.keys(downloads.families)) {
+  familyChoice.add(new Option("Vydno " + kind, kind));
+}
+
+function showFile() {
+  const kind = familyChoice.value;
+  const format = fontFormat.value;
+  const prefix = kind === "Pilot" ? "" : "family/" + kind + "/";
+  const file = "Vydno" + kind + "-" + fontStyle.value + "." + format.toLowerCase();
+  byId("singleFile").href = prefix + file;
+  byId("singleFile").textContent = "↓ " + file;
+  byId("fileHint").textContent = (format === "TTF" ? "Install on your device." : "Use on your website.") +
+    (fontType.value === "Variable" ? " Adjustable weight from 400 to 700." : " One fixed weight.");
+}
+
+function showStyles() {
+  const kind = familyChoice.value;
+  const data = downloads.families[kind];
+  fontType.disabled = kind === "Pilot";
+  if (fontType.disabled) fontType.value = "Static";
+  fontStyle.replaceChildren();
+  for (const style of data.styles) {
+    if (style.endsWith("Variable") !== (fontType.value === "Variable")) continue;
+    const label = style === "Variable" ? "Upright" : style.replace("Variable", "").replace(/(.)Italic$/, "$1 Italic");
+    fontStyle.add(new Option(label, style));
+  }
+  byId("familyZip").href = "downloads/" + data.zip;
+  byId("familyZip").textContent = "↓ Vydno " + kind + " " + data.version + " · all files (.zip)";
+  showFile();
+}
+
+function openDownloads(kind) {
+  familyChoice.value = kind;
+  fontType.value = "Variable";
+  showStyles();
+  byId("downloads").showModal();
+}
+
+familyChoice.onchange = fontType.onchange = showStyles;
+fontStyle.onchange = fontFormat.onchange = showFile;
+byId("getFonts").onclick = () => openDownloads("Sans");
 
 catalog.forEach(addFont);
 for (const [label, value] of Object.entries(presets)) {
